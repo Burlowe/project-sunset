@@ -1,0 +1,34 @@
+{
+ "id": "gate_picket",
+ "team": "props",
+ "tris": 864,
+ "size": [
+  0.15,
+  1.36,
+  1.43
+ ],
+ "min": [
+  -0.08,
+  -0.68,
+  0.0
+ ],
+ "max": [
+  0.08,
+  0.68,
+  1.43
+ ],
+ "materials": [
+  "Metal_Dark",
+  "Pr_WoodWhite"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "white garden gate 1.1 m with an arch, closed",
+ "breakable": false,
+ "instances": 36
+}

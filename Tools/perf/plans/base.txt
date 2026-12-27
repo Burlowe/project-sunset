@@ -1,0 +1,55 @@
+# where the time goes: all three places, passes switched off one by one
+quality 2
+pictures 1
+scene coast
+ready 60
+count
+run base 6
+run res67 4 r.ScreenPercentage=67
+run res75 4 r.ScreenPercentage=75
+run noshadows 4 ShowFlag.DynamicShadows=0
+run nogi 4 r.Lumen.DiffuseIndirect.Allow=0
+run norefl 4 r.Lumen.Reflections.Allow=0
+run nononanite 4 ShowFlag.NaniteMeshes=0
+run noism 4 ShowFlag.InstancedStaticMeshes=0
+run nodecals 4 ShowFlag.Decals=0
+run notranslucent 4 ShowFlag.Translucency=0
+run nopeople 4 ShowFlag.SkeletalMeshes=0
+run smrt4 4 r.Shadow.Virtual.SMRT.RayCountDirectional=4 r.Shadow.Virtual.SMRT.SamplesPerRayDirectional=2
+run coarse0 4 r.Shadow.Virtual.NonNanite.IncludeInCoarsePages=0
+run nofog 4 r.VolumetricFog=0
+run noclouds 4 r.VolumetricCloud=0
+run base2 5
+mesh SM_G_* shadow=0
+mesh SM_S_* shadow=0
+run noground 4
+mesh SM_G_* shadow=1
+mesh SM_S_* shadow=1
+scene downtown
+ready 25
+count
+run base 6
+run res67 4 r.ScreenPercentage=67
+run res75 4 r.ScreenPercentage=75
+run noshadows 4 ShowFlag.DynamicShadows=0
+run lampshadow0 4 sunset.LampShadows=0
+run lamps0 4 sunset.LampDistance=0
+run nogi 4 r.Lumen.DiffuseIndirect.Allow=0
+run norefl 4 r.Lumen.Reflections.Allow=0
+run notranslucent 4 ShowFlag.Translucency=0
+run noism 4 ShowFlag.InstancedStaticMeshes=0
+run nopeople 4 ShowFlag.SkeletalMeshes=0
+run base2 5
+scene beach
+ready 25
+count
+run base 6
+run res67 4 r.ScreenPercentage=67
+run noshadows 4 ShowFlag.DynamicShadows=0
+run noism 4 ShowFlag.InstancedStaticMeshes=0
+run nogi 4 r.Lumen.DiffuseIndirect.Allow=0
+run notranslucent 4 ShowFlag.Translucency=0
+run base2 5
+scene downtown 0
+wait 6
+run empty 5

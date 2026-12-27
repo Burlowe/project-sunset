@@ -1,0 +1,652 @@
+{
+ "id": "condo_azure",
+ "team": "downtown",
+ "tris": 157909,
+ "size": [
+  22.56,
+  34.08,
+  55.79
+ ],
+ "min": [
+  -11.21,
+  -17.04,
+  -0.01
+ ],
+ "max": [
+  11.35,
+  17.04,
+  55.78
+ ],
+ "materials": [
+  "Clutter_Downtown",
+  "Glass_Railing",
+  "Glass_Window",
+  "Lamp_Inside",
+  "Lamp_Warm",
+  "Neon_Cyan",
+  "Roof_Gravel",
+  "Stucco_Aqua",
+  "Stucco_White",
+  "Tile_Pool",
+  "Trim_Aluminium",
+  "Water_Pool",
+  "Wood_Deck"
+ ],
+ "points": {
+  "door": [
+   6.2,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "valet": [
+   9.2,
+   -2.7,
+   0.0,
+   0.0
+  ],
+  "garage": [
+   -5.4,
+   18.6,
+   0.0,
+   90.0
+  ],
+  "roof_bar": [
+   2.6,
+   -7.4,
+   45.82,
+   180.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "rect",
+   "p": [
+    8.3,
+    0.0,
+    3.2
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1600,
+   "color": "ffdcaa",
+   "radius": 10,
+   "cone": 60,
+   "size": [
+    3,
+    3
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    8.0,
+    -9.0,
+    4.6
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1000,
+   "color": "ffdcaa",
+   "radius": 10,
+   "cone": 60,
+   "size": [
+    1,
+    6
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    8.0,
+    9.0,
+    4.6
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1000,
+   "color": "ffdcaa",
+   "radius": 10,
+   "cone": 60,
+   "size": [
+    1,
+    6
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    3.0,
+    -5.0,
+    50.96
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1200,
+   "color": "ffdcaa",
+   "radius": 14,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    3.0,
+    7.0,
+    50.96
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1200,
+   "color": "cfeeff",
+   "radius": 14,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [
+  {
+   "mesh": "dumpster",
+   "p": [
+    -11.1,
+    -11.0,
+    0.0
+   ],
+   "yaw": 180.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "bin_wheelie_green",
+   "p": [
+    -10.5,
+    -2.2,
+    0.0
+   ],
+   "yaw": 181.5,
+   "scale": 1.0
+  },
+  {
+   "mesh": "bin_wheelie_blue",
+   "p": [
+    -10.5,
+    -2.9,
+    0.0
+   ],
+   "yaw": 180.9,
+   "scale": 1.0
+  },
+  {
+   "mesh": "flowers_lantana",
+   "p": [
+    6.436,
+    -5.941,
+    5.503
+   ],
+   "yaw": 107.0,
+   "scale": 1.226
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    6.288,
+    -4.967,
+    5.578
+   ],
+   "yaw": 312.0,
+   "scale": 0.547
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    7.107,
+    -3.241,
+    5.484
+   ],
+   "yaw": 287.0,
+   "scale": 0.333
+  },
+  {
+   "mesh": "flowers_yellow",
+   "p": [
+    6.758,
+    3.894,
+    5.53
+   ],
+   "yaw": 324.0,
+   "scale": 1.203
+  },
+  {
+   "mesh": "grass_muhly",
+   "p": [
+    6.868,
+    4.778,
+    5.534
+   ],
+   "yaw": 302.0,
+   "scale": 0.593
+  },
+  {
+   "mesh": "grass_muhly",
+   "p": [
+    6.639,
+    10.148,
+    5.479
+   ],
+   "yaw": 88.0,
+   "scale": 0.401
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    4.4,
+    -5.5,
+    0.382
+   ],
+   "yaw": 180.0,
+   "scale": 0.763
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    4.4,
+    3.1,
+    0.382
+   ],
+   "yaw": 331.0,
+   "scale": 0.768
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    -1.909,
+    -15.649,
+    0.55
+   ],
+   "yaw": 172.0,
+   "scale": 0.611
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    -1.327,
+    -15.576,
+    0.55
+   ],
+   "yaw": 225.0,
+   "scale": 0.727
+  },
+  {
+   "mesh": "bush_seagrape",
+   "p": [
+    -0.745,
+    -15.624,
+    0.55
+   ],
+   "yaw": -32.0,
+   "scale": 0.451
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    -0.164,
+    -15.627,
+    0.55
+   ],
+   "yaw": 9.0,
+   "scale": 0.519
+  },
+  {
+   "mesh": "grass_muhly",
+   "p": [
+    0.418,
+    -15.555,
+    0.55
+   ],
+   "yaw": 189.0,
+   "scale": 0.427
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    1.0,
+    -15.609,
+    0.55
+   ],
+   "yaw": 60.0,
+   "scale": 0.48
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    1.582,
+    -15.549,
+    0.55
+   ],
+   "yaw": 138.0,
+   "scale": 0.742
+  },
+  {
+   "mesh": "flowers_lantana",
+   "p": [
+    2.164,
+    -15.609,
+    0.55
+   ],
+   "yaw": 82.0,
+   "scale": 1.211
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    2.745,
+    -15.617,
+    0.55
+   ],
+   "yaw": 96.0,
+   "scale": 0.486
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    3.327,
+    -15.621,
+    0.55
+   ],
+   "yaw": -37.0,
+   "scale": 0.54
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    3.909,
+    -15.663,
+    0.55
+   ],
+   "yaw": 65.0,
+   "scale": 0.362
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    3.909,
+    15.632,
+    0.55
+   ],
+   "yaw": 442.0,
+   "scale": 0.518
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    3.327,
+    15.637,
+    0.55
+   ],
+   "yaw": 320.0,
+   "scale": 0.358
+  },
+  {
+   "mesh": "bush_seagrape",
+   "p": [
+    2.745,
+    15.667,
+    0.55
+   ],
+   "yaw": 431.0,
+   "scale": 0.266
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    2.164,
+    15.661,
+    0.55
+   ],
+   "yaw": 194.0,
+   "scale": 0.343
+  },
+  {
+   "mesh": "bush_hibiscus",
+   "p": [
+    1.582,
+    15.666,
+    0.55
+   ],
+   "yaw": 121.0,
+   "scale": 0.453
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    1.0,
+    15.667,
+    0.55
+   ],
+   "yaw": 329.0,
+   "scale": 0.573
+  },
+  {
+   "mesh": "flowers_lantana",
+   "p": [
+    0.418,
+    15.61,
+    0.55
+   ],
+   "yaw": 134.0,
+   "scale": 1.201
+  },
+  {
+   "mesh": "grass_muhly",
+   "p": [
+    -0.164,
+    15.538,
+    0.55
+   ],
+   "yaw": 196.0,
+   "scale": 0.459
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    -0.745,
+    15.601,
+    0.55
+   ],
+   "yaw": 126.0,
+   "scale": 0.376
+  },
+  {
+   "mesh": "bush_seagrape",
+   "p": [
+    -1.327,
+    15.643,
+    0.55
+   ],
+   "yaw": 283.0,
+   "scale": 0.355
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    -1.909,
+    15.593,
+    0.55
+   ],
+   "yaw": 430.0,
+   "scale": 0.543
+  },
+  {
+   "mesh": "grass_muhly",
+   "p": [
+    9.122,
+    -6.45,
+    0.5
+   ],
+   "yaw": 100.0,
+   "scale": 0.404
+  },
+  {
+   "mesh": "flowers_pink",
+   "p": [
+    9.224,
+    -5.75,
+    0.5
+   ],
+   "yaw": 165.0,
+   "scale": 1.255
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    9.153,
+    -5.05,
+    0.5
+   ],
+   "yaw": 357.0,
+   "scale": 0.637
+  },
+  {
+   "mesh": "bush_hibiscus",
+   "p": [
+    9.284,
+    -4.35,
+    0.5
+   ],
+   "yaw": 86.0,
+   "scale": 0.306
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    9.2,
+    -6.4,
+    0.5
+   ],
+   "yaw": 47.0,
+   "scale": 1.094
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    9.2,
+    -4.6,
+    0.5
+   ],
+   "yaw": 70.0,
+   "scale": 0.953
+  },
+  {
+   "mesh": "planter_long",
+   "p": [
+    10.2,
+    -13.4,
+    0.0
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "flowers_yellow",
+   "p": [
+    9.178,
+    4.35,
+    0.5
+   ],
+   "yaw": 341.0,
+   "scale": 1.144
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    9.258,
+    5.05,
+    0.5
+   ],
+   "yaw": 120.0,
+   "scale": 0.42
+  },
+  {
+   "mesh": "flowers_pink",
+   "p": [
+    9.141,
+    5.75,
+    0.5
+   ],
+   "yaw": 243.0,
+   "scale": 1.282
+  },
+  {
+   "mesh": "flowers_yellow",
+   "p": [
+    9.255,
+    6.45,
+    0.5
+   ],
+   "yaw": 135.0,
+   "scale": 1.091
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    9.2,
+    6.4,
+    0.5
+   ],
+   "yaw": 189.0,
+   "scale": 1.062
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    9.2,
+    4.6,
+    0.5
+   ],
+   "yaw": 11.0,
+   "scale": 0.918
+  },
+  {
+   "mesh": "planter_long",
+   "p": [
+    10.2,
+    13.4,
+    0.0
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  }
+ ],
+ "glass": true,
+ "problems": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": "sat_dish",
+ "team": "props",
+ "tris": 1166,
+ "size": [
+  0.68,
+  0.81,
+  1.08
+ ],
+ "min": [
+  -0.3,
+  -0.41,
+  0.0
+ ],
+ "max": [
+  0.38,
+  0.41,
+  1.08
+ ],
+ "materials": [
+  "Metal_Grey",
+  "Metal_White",
+  "Plastic_Black",
+  "Plastic_Grey",
+  "Plastic_White"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "satellite dish 80 cm, looks to +X and up; origin on the roof or balcony floor",
+ "breakable": false,
+ "instances": 90
+}

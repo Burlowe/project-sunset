@@ -1,0 +1,36 @@
+{
+ "id": "bin_wheelie_green",
+ "team": "props",
+ "tris": 1058,
+ "size": [
+  0.72,
+  0.62,
+  1.1
+ ],
+ "min": [
+  -0.37,
+  -0.31,
+  0.0
+ ],
+ "max": [
+  0.34,
+  0.31,
+  1.1
+ ],
+ "materials": [
+  "Metal_Dark",
+  "Plastic_Grey",
+  "Pr_BinGreen",
+  "Rubber"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "wheelie bin, green",
+ "breakable": true,
+ "instances": 50
+}

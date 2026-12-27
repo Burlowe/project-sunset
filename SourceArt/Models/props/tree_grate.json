@@ -1,0 +1,34 @@
+{
+ "id": "tree_grate",
+ "team": "props",
+ "tris": 1618,
+ "size": [
+  1.5,
+  1.5,
+  0.02
+ ],
+ "min": [
+  -0.75,
+  -0.75,
+  0.0
+ ],
+ "max": [
+  0.75,
+  0.75,
+  0.02
+ ],
+ "materials": [
+  "Ground_Soil",
+  "Pr_CastIron"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "cast iron tree grate 1.5 x 1.5 m with a 70 cm hole",
+ "breakable": false,
+ "instances": 150
+}

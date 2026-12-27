@@ -1,0 +1,78 @@
+{
+ "id": "planter_agave",
+ "team": "props",
+ "ai": "Pixal3D",
+ "tris": 12000,
+ "size": [
+  0.7,
+  0.71,
+  1.05
+ ],
+ "min": [
+  -0.35,
+  -0.35,
+  -0.0
+ ],
+ "max": [
+  0.35,
+  0.35,
+  1.05
+ ],
+ "materials": [
+  "AI_planter_agave"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "solid": [
+  [
+   -0.03,
+   0.004,
+   0.199,
+   0.536,
+   0.529,
+   0.398
+  ]
+ ],
+ "what": "terracotta pot with agave",
+ "breakable": true,
+ "instances": 60,
+ "texture_size": {
+  "color": [
+   2048,
+   2048
+  ],
+  "orm": [
+   2048,
+   2048
+  ],
+  "normal": [
+   2048,
+   2048
+  ]
+ },
+ "raw": {
+  "tris": 12000,
+  "size": [
+   0.59,
+   0.607,
+   0.93
+  ],
+  "bytes": 9165040
+ },
+ "cleaned": {
+  "floating_parts": 0,
+  "floating_area": 0.0,
+  "islands": 1,
+  "level_deg": 9.1,
+  "turn_deg": 90,
+  "scale": 1.2,
+  "flipped": 0
+ },
+ "rejected": false,
+ "bytes": 5040276
+}

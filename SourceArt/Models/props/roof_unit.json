@@ -1,0 +1,39 @@
+{
+ "id": "roof_unit",
+ "team": "props",
+ "tris": 4546,
+ "size": [
+  3.08,
+  2.03,
+  1.6
+ ],
+ "min": [
+  -1.85,
+  -0.96,
+  -0.12
+ ],
+ "max": [
+  1.23,
+  1.07,
+  1.47
+ ],
+ "materials": [
+  "Metal_Corrugated",
+  "Metal_Dark",
+  "Metal_Grey",
+  "Metal_Rust",
+  "Plastic_Black",
+  "Plastic_Yellow",
+  "Pr_CreamPaint"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "large roof air conditioner 2.4 x 1.5 m with a duct",
+ "breakable": false,
+ "instances": 45
+}

@@ -1,0 +1,36 @@
+{
+ "id": "letter_box",
+ "team": "props",
+ "tris": 404,
+ "size": [
+  0.54,
+  0.19,
+  1.41
+ ],
+ "min": [
+  -0.26,
+  -0.1,
+  0.0
+ ],
+ "max": [
+  0.28,
+  0.09,
+  1.41
+ ],
+ "materials": [
+  "Metal_White",
+  "Pr_WoodWhite",
+  "Trim_Chrome",
+  "Trim_Red"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "letter box with a round top on a wooden post, red flag, door to +X",
+ "breakable": true,
+ "instances": 40
+}

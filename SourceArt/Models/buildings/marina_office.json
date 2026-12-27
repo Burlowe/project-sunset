@@ -1,0 +1,188 @@
+{
+ "id": "marina_office",
+ "team": "homes",
+ "tris": 38956,
+ "size": [
+  10.25,
+  14.21,
+  9.17
+ ],
+ "min": [
+  -4.95,
+  -6.95,
+  0.0
+ ],
+ "max": [
+  5.3,
+  7.27,
+  9.17
+ ],
+ "materials": [
+  "Glass_Store",
+  "Glass_Window",
+  "Lamp_Warm",
+  "Leaf_Green",
+  "Metal_Blue",
+  "Metal_Dark",
+  "Metal_Yellow",
+  "Paint_DeepBlue",
+  "Paint_Red",
+  "Paint_White",
+  "Plank_Brown",
+  "Plank_Grey",
+  "Sign_Homes",
+  "Timber_Teak"
+ ],
+ "points": {
+  "door": [
+   3.0,
+   -3.22,
+   0.16,
+   0.0
+  ],
+  "counter": [
+   3.35,
+   2.65,
+   0.16,
+   180.0
+  ],
+  "terrace": [
+   1.8,
+   2.8,
+   3.55,
+   0.0
+  ],
+  "back": [
+   -4.8,
+   1.0,
+   0.16,
+   180.0
+  ],
+  "stairs": [
+   2.4,
+   -5.0,
+   0.16,
+   180.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "spot",
+   "p": [
+    3.6,
+    1.15,
+    5.05
+   ],
+   "dir": [
+    -0.753,
+    0.0,
+    -0.659
+   ],
+   "lumens": 420,
+   "color": "ffd9a0",
+   "radius": 5,
+   "cone": 100,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    2.82,
+    -2.45,
+    2.29
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 520,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    2.82,
+    4.05,
+    2.29
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 520,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    -0.85,
+    6.888,
+    2.592
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 420,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    -4.82,
+    2.55,
+    2.29
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 420,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": true,
+ "problems": []
+}

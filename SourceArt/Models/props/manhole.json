@@ -1,0 +1,34 @@
+{
+ "id": "manhole",
+ "team": "props",
+ "tris": 4328,
+ "size": [
+  0.75,
+  0.75,
+  0.01
+ ],
+ "min": [
+  -0.38,
+  -0.38,
+  0.0
+ ],
+ "max": [
+  0.38,
+  0.38,
+  0.01
+ ],
+ "materials": [
+  "Plastic_Black",
+  "Pr_CastIron"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "manhole cover 0.75 m, stands 1 cm out of the asphalt",
+ "breakable": false,
+ "instances": 60
+}

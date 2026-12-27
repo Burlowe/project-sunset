@@ -1,0 +1,34 @@
+{
+ "id": "tree_ficus",
+ "team": "props",
+ "tris": 213762,
+ "size": [
+  10.57,
+  11.17,
+  9.99
+ ],
+ "min": [
+  -5.66,
+  -5.64,
+  -0.12
+ ],
+ "max": [
+  4.9,
+  5.53,
+  9.87
+ ],
+ "materials": [
+  "Bark_Ficus",
+  "Foliage_Broad"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "hull",
+ "what": "banyan fig street tree, 9 m, air roots",
+ "breakable": false,
+ "instances": 70
+}

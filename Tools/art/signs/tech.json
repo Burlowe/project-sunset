@@ -1,0 +1,115 @@
+{
+ "_doc": "Technical artist: billboards 8 x 4 m and posters 1 x 1.5 m for the brands of the town. Drawn by Tools/art/tech/signs.py.",
+ "ad_velapop": {
+  "text": "Vela Pop",
+  "w": 8,
+  "h": 4,
+  "style": "billboard, own layout",
+  "lit": true
+ },
+ "ad_nubesol": {
+  "text": "nubesol SPF 50+",
+  "w": 8,
+  "h": 4,
+  "style": "billboard, own layout",
+  "lit": true
+ },
+ "ad_aerovela": {
+  "text": "AEROVELA",
+  "w": 8,
+  "h": 4,
+  "style": "billboard, own layout",
+  "lit": true
+ },
+ "ad_marea": {
+  "text": "Radio Marea 97.3 FM",
+  "w": 8,
+  "h": 4,
+  "style": "billboard, own layout",
+  "lit": true
+ },
+ "ad_lawyer": {
+  "text": "RICO MONTARO, abogado",
+  "w": 8,
+  "h": 4,
+  "style": "billboard, own layout",
+  "lit": true
+ },
+ "ad_rayo": {
+  "text": "RAYO AZUL energy drink",
+  "w": 8,
+  "h": 4,
+  "style": "billboard, own layout",
+  "lit": true
+ },
+ "ad_crane": {
+  "text": "CRANE COAST RESIDENCES",
+  "w": 8,
+  "h": 4,
+  "style": "billboard, own layout",
+  "lit": true
+ },
+ "ad_burger": {
+  "text": "Pelican Diner, DOBLE PELICANO",
+  "w": 8,
+  "h": 4,
+  "style": "billboard, own layout",
+  "lit": true
+ },
+ "ad_halcyon": {
+  "text": "HALCYON MOTORS Meridian",
+  "w": 8,
+  "h": 4,
+  "style": "billboard, own layout",
+  "lit": true
+ },
+ "ad_boxing": {
+  "text": "NOCHE DE BOXEO",
+  "w": 1,
+  "h": 1.5,
+  "style": "poster, own layout",
+  "lit": false
+ },
+ "ad_surf": {
+  "text": "SANTA VELA SURF OPEN",
+  "w": 1,
+  "h": 1.5,
+  "style": "poster, own layout",
+  "lit": false
+ },
+ "ad_film": {
+  "text": "LA ULTIMA MAREA",
+  "w": 1,
+  "h": 1.5,
+  "style": "poster, own layout",
+  "lit": true
+ },
+ "ad_pulsar": {
+  "text": "PULSAR",
+  "w": 1,
+  "h": 1.5,
+  "style": "poster, own layout",
+  "lit": true
+ },
+ "ad_boat": {
+  "text": "Vela Marina tours",
+  "w": 1,
+  "h": 1.5,
+  "style": "poster, own layout",
+  "lit": false
+ },
+ "ad_heladeria": {
+  "text": "Heladeria LUNA",
+  "w": 1,
+  "h": 1.5,
+  "style": "poster, own layout",
+  "lit": false
+ },
+ "ad_mural_wave": {
+  "text": "",
+  "w": 8,
+  "h": 4,
+  "style": "mural, no text",
+  "lit": false
+ }
+}

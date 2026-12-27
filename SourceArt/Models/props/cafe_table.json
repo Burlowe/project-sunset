@@ -1,0 +1,94 @@
+{
+ "id": "cafe_table",
+ "team": "props",
+ "ai": "Pixal3D",
+ "tris": 18998,
+ "size": [
+  0.75,
+  1.47,
+  0.95
+ ],
+ "min": [
+  -0.38,
+  -0.74,
+  -0.0
+ ],
+ "max": [
+  0.38,
+  0.74,
+  0.95
+ ],
+ "materials": [
+  "AI_cafe_table"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "solid": [
+  [
+   -0.065,
+   -0.573,
+   0.461,
+   0.485,
+   0.302,
+   0.922
+  ],
+  [
+   -0.026,
+   -0.0,
+   0.398,
+   0.655,
+   0.703,
+   0.795
+  ],
+  [
+   0.097,
+   0.574,
+   0.468,
+   0.536,
+   0.304,
+   0.937
+  ]
+ ],
+ "what": "bistro table with two chairs",
+ "breakable": true,
+ "instances": 80,
+ "texture_size": {
+  "color": [
+   2048,
+   2048
+  ],
+  "orm": [
+   2048,
+   2048
+  ],
+  "normal": [
+   2048,
+   2048
+  ]
+ },
+ "raw": {
+  "tris": 18998,
+  "size": [
+   0.921,
+   0.818,
+   0.754
+  ],
+  "bytes": 12674072
+ },
+ "cleaned": {
+  "floating_parts": 0,
+  "floating_area": 0.0,
+  "islands": 1,
+  "level_deg": 17.8,
+  "turn_deg": 57.5,
+  "scale": 1.569,
+  "flipped": 0
+ },
+ "rejected": false,
+ "bytes": 6726432
+}

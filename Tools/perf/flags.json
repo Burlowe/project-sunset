@@ -1,0 +1,1 @@
+{"level": [{"mesh": "SM_G_*", "set": {"cast_shadow": false}}], "why": {"SM_G_*": "flat ground only shades itself but filled every page of the shadow map"}}

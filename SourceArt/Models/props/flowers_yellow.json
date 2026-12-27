@@ -1,0 +1,35 @@
+{
+ "id": "flowers_yellow",
+ "team": "props",
+ "tris": 10380,
+ "size": [
+  0.78,
+  0.79,
+  0.32
+ ],
+ "min": [
+  -0.4,
+  -0.39,
+  -0.02
+ ],
+ "max": [
+  0.38,
+  0.39,
+  0.3
+ ],
+ "materials": [
+  "Foliage_Blade",
+  "Foliage_Broad",
+  "Foliage_Petal"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "none",
+ "what": "beach sunflowers, bed of 70 cm",
+ "breakable": false,
+ "instances": 260
+}

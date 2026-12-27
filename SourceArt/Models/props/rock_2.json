@@ -1,0 +1,33 @@
+{
+ "id": "rock_2",
+ "team": "props",
+ "tris": 5120,
+ "size": [
+  1.16,
+  1.18,
+  0.72
+ ],
+ "min": [
+  -0.59,
+  -0.54,
+  -0.22
+ ],
+ "max": [
+  0.57,
+  0.64,
+  0.51
+ ],
+ "materials": [
+  "Rock_Coral"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "hull",
+ "what": "weathered limestone rock, about 1.2 m",
+ "breakable": false,
+ "instances": 110
+}

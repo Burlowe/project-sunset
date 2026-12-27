@@ -1,0 +1,69 @@
+{
+ "id": "cone",
+ "team": "props",
+ "ai": "Pixal3D",
+ "tris": 3772,
+ "size": [
+  0.43,
+  0.43,
+  0.72
+ ],
+ "min": [
+  -0.22,
+  -0.22,
+  0.0
+ ],
+ "max": [
+  0.22,
+  0.22,
+  0.72
+ ],
+ "materials": [
+  "AI_cone"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "hull",
+ "solid": [],
+ "what": "traffic cone",
+ "breakable": true,
+ "instances": 90,
+ "texture_size": {
+  "color": [
+   2048,
+   1024
+  ],
+  "orm": [
+   2048,
+   1024
+  ],
+  "normal": [
+   2048,
+   1024
+  ]
+ },
+ "raw": {
+  "tris": 4000,
+  "size": [
+   0.589,
+   0.562,
+   0.913
+  ],
+  "bytes": 5983752
+ },
+ "cleaned": {
+  "floating_parts": 1,
+  "floating_area": 0.0165,
+  "islands": 1,
+  "level_deg": 17.1,
+  "turn_deg": 90,
+  "scale": 0.903,
+  "flipped": 0
+ },
+ "rejected": false,
+ "bytes": 1891120
+}

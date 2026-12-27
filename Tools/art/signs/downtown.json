@@ -1,0 +1,8 @@
+{
+"dt_laundry": {"text": "LAVANDERÍA LUNA", "sub": "COIN LAUNDRY  OPEN 24 H", "w": 5.2, "h": 0.8, "style": "lightbox, clean white background, navy blue bold capitals, small yellow crescent moon and three soap bubbles on the left", "lit": true},
+"dt_bakery": {"text": "Pan y Sol", "sub": "PANADERÍA  CAFÉ", "w": 4.4, "h": 0.8, "style": "lightbox, warm cream background, terracotta brown friendly script, small half sun with rays above a loaf on the left", "lit": true},
+"dt_barber": {"text": "BARBERÍA NICO", "sub": "CUTS  SHAVES  SINCE 1974", "w": 4.4, "h": 0.75, "style": "painted, deep navy background, cream condensed capitals, thin red and cream double border, crossed scissors on the left", "lit": true},
+"dt_parking": {"text": "PARK", "sub": "", "w": 1.5, "h": 6.0, "style": "tall vertical lightbox, bright blue background, big white capital P in a circle at the top, below it the word PARK written vertically letter under letter, white", "lit": true},
+"dt_vacancy": {"text": "VACANCY", "sub": "WEEKLY RATES  AC  POOL  TV", "w": 2.6, "h": 0.9, "style": "neon on dark: VACANCY in glowing pink tubes on a dark teal panel, sub line in small cream capitals", "lit": true},
+"dt_cafe": {"text": "CAFÉ OCHO", "sub": "", "w": 3.6, "h": 0.6, "style": "lightbox, black background, thin wide warm white capitals, small coffee cup outline on the left", "lit": true}
+}

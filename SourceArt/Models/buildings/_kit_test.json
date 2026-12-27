@@ -1,0 +1,47 @@
+{
+ "id": "_kit_test",
+ "team": "test",
+ "tris": 1147,
+ "size": [
+  15.8,
+  18.6,
+  9.4
+ ],
+ "min": [
+  -7.3,
+  -9.3,
+  0.0
+ ],
+ "max": [
+  8.5,
+  9.3,
+  9.4
+ ],
+ "materials": [
+  "Awning_Red",
+  "Brick_Red",
+  "Concrete_Slab",
+  "Glass_Railing",
+  "Glass_Store",
+  "Glass_Window",
+  "Metal_Dark",
+  "Neon_Cyan",
+  "Roof_Gravel",
+  "Stucco_Cream",
+  "Stucco_Flamingo",
+  "Trim_Chrome",
+  "Trim_White"
+ ],
+ "points": {
+  "door": [
+   7.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "lights": [],
+ "props": [],
+ "glass": true,
+ "problems": []
+}

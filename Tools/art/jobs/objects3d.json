@@ -1,0 +1,218 @@
+{
+ "defaults": {
+  "faces": 10000,
+  "texture": 2048
+ },
+ "jobs": [
+  {
+   "id": "vending_soda",
+   "faces": 9000,
+   "keep_high": true
+  },
+  {
+   "id": "vending_snack",
+   "faces": 10000
+  },
+  {
+   "id": "trash_bin",
+   "faces": 9000,
+   "seed": 7
+  },
+  {
+   "id": "trash_beach",
+   "faces": 8000
+  },
+  {
+   "id": "dumpster",
+   "faces": 11000
+  },
+  {
+   "id": "bench_deco",
+   "faces": 8000
+  },
+  {
+   "id": "hydrant",
+   "faces": 9000,
+   "keep_high": true
+  },
+  {
+   "id": "parking_meter",
+   "faces": 6000
+  },
+  {
+   "id": "newspaper_box",
+   "faces": 5000
+  },
+  {
+   "id": "mailbox",
+   "faces": 8000,
+   "seed": 7
+  },
+  {
+   "id": "cooler",
+   "faces": 5000
+  },
+  {
+   "id": "cafe_table",
+   "faces": 19000
+  },
+  {
+   "id": "patio_heater",
+   "faces": 10000
+  },
+  {
+   "id": "planter_big",
+   "faces": 20000
+  },
+  {
+   "id": "planter_agave",
+   "faces": 12000
+  },
+  {
+   "id": "gas_pump",
+   "faces": 10000
+  },
+  {
+   "id": "atm",
+   "faces": 10000
+  },
+  {
+   "id": "hotdog_cart",
+   "faces": 16000
+  },
+  {
+   "id": "icecream_cart",
+   "faces": 16000
+  },
+  {
+   "id": "fountain",
+   "faces": 16000
+  },
+  {
+   "id": "statue_marlin",
+   "faces": 14000,
+   "keep_high": true
+  },
+  {
+   "id": "flamingo",
+   "faces": 10000
+  },
+  {
+   "id": "tool_chest",
+   "faces": 10000
+  },
+  {
+   "id": "engine_stand",
+   "faces": 16000,
+   "keep_high": true
+  },
+  {
+   "id": "tyre_stack",
+   "faces": 11000
+  },
+  {
+   "id": "oil_drum",
+   "faces": 7000
+  },
+  {
+   "id": "jukebox",
+   "faces": 14000
+  },
+  {
+   "id": "arcade",
+   "faces": 10000
+  },
+  {
+   "id": "dj_booth",
+   "faces": 14000
+  },
+  {
+   "id": "sofa_club",
+   "faces": 10000
+  },
+  {
+   "id": "cash_register",
+   "faces": 10000
+  },
+  {
+   "id": "shopping_cart",
+   "faces": 10000
+  },
+  {
+   "id": "fridge_shop",
+   "faces": 10000
+  },
+  {
+   "id": "shelf_shop",
+   "faces": 16000
+  },
+  {
+   "id": "clothes_rack",
+   "faces": 16000
+  },
+  {
+   "id": "mannequin",
+   "faces": 14000
+  },
+  {
+   "id": "sunlounger",
+   "faces": 12000
+  },
+  {
+   "id": "beach_umbrella",
+   "faces": 10000
+  },
+  {
+   "id": "surfboards",
+   "faces": 10000
+  },
+  {
+   "id": "kayak",
+   "faces": 10000
+  },
+  {
+   "id": "crab_traps",
+   "faces": 16000
+  },
+  {
+   "id": "boat_engine",
+   "faces": 14000
+  },
+  {
+   "id": "ac_unit",
+   "faces": 7000
+  },
+  {
+   "id": "roof_vent",
+   "faces": 10000
+  },
+  {
+   "id": "bus_shelter",
+   "faces": 14000
+  },
+  {
+   "id": "barrier",
+   "faces": 8000
+  },
+  {
+   "id": "cone",
+   "faces": 4000
+  },
+  {
+   "id": "bbq",
+   "faces": 10000
+  },
+  {
+   "id": "garden_set",
+   "faces": 10000
+  },
+  {
+   "id": "suitcase",
+   "faces": 4000
+  },
+  {
+   "id": "parcel",
+   "faces": 5000
+  }
+ ]
+}

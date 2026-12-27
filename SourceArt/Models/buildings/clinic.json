@@ -1,0 +1,147 @@
+{
+ "id": "clinic",
+ "team": "services",
+ "tris": 45415,
+ "size": [
+  25.04,
+  34.91,
+  17.95
+ ],
+ "min": [
+  -13.1,
+  -18.11,
+  -0.29
+ ],
+ "max": [
+  11.94,
+  16.8,
+  17.66
+ ],
+ "materials": [
+  "Concrete_Slab",
+  "Floor_Polished",
+  "Glass_Office",
+  "Glass_Store",
+  "Glass_Window",
+  "Lamp_Inside",
+  "Neon_Cyan",
+  "Neon_Red",
+  "Paving_Deco",
+  "Roof_Gravel",
+  "Stucco_White",
+  "Svc_Atlas",
+  "Svc_Lit",
+  "Tile_Teal",
+  "Tile_White",
+  "Trim_Chrome"
+ ],
+ "points": {
+  "door": [
+   11.2,
+   -0.3,
+   0.0,
+   0.0
+  ],
+  "ambulance": [
+   6.6,
+   12.8,
+   0.02,
+   0.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    6.5,
+    12.75,
+    3.4
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 400,
+   "color": "fff0dc",
+   "radius": 9,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    11.0,
+    -0.4,
+    3.2
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 325,
+   "color": "ffe9cc",
+   "radius": 9,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    7.4,
+    -0.4,
+    3.4
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 550,
+   "color": "fff0dc",
+   "radius": 8,
+   "cone": 80,
+   "size": [
+    2,
+    8
+   ],
+   "night": false,
+   "flicker": 0.0
+  }
+ ],
+ "props": [
+  {
+   "mesh": "bench_deco",
+   "p": [
+    10.6,
+    -8.9,
+    0.022
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "trash_bin",
+   "p": [
+    10.3,
+    -7.4,
+    0.022
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  }
+ ],
+ "glass": true,
+ "problems": []
+}

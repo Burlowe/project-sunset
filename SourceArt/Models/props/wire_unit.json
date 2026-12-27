@@ -1,0 +1,33 @@
+{
+ "id": "wire_unit",
+ "team": "props",
+ "tris": 200,
+ "size": [
+  1.02,
+  0.02,
+  1.01
+ ],
+ "min": [
+  -0.01,
+  -0.01,
+  -1.01
+ ],
+ "max": [
+  1.01,
+  0.01,
+  0.0
+ ],
+ "materials": [
+  "Plastic_Black"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "hanging wire of length 1 along +X with sag 1: scale it (distance, 1, sag) and turn it from pole to pole",
+ "breakable": false,
+ "instances": 260
+}

@@ -1,0 +1,15 @@
+# does the test itself work; also game thread numbers without a GPU
+quality 2
+scene coast
+wait 8
+count
+run base 6
+mesh SM_G_* shadow=0
+scene downtown
+wait 6
+run base 6
+scene downtown 0
+wait 6
+run empty 4
+scene coast
+drive sunset 110 100

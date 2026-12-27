@@ -1,0 +1,67 @@
+PROJECT SUNSET
+==============
+Santa Vela adlı hayalî sahil kasabasında geçen üçüncü şahıs açık dünya aksiyon oyunu. Ücretsizdir.
+Yapan: Pronalt. Oyunun büyük bölümü (kod, görseller, modeller, hareketler, müzik ve sesler) yapay zekâ ile üretildi.
+
+
+NASIL BAŞLATILIR
+----------------
+1. İndirdiğin bütün zip parçalarını AYNI klasöre çıkar (sağ tık > "Tümünü ayıkla"). Parçalar birbirini tamamlar; biri eksikse oyun açılmaz.
+2. "Project Sunset" klasöründeki Sunset.exe dosyasını çalıştır. Kurulum yoktur.
+3. Windows "bilgisayarınızı korudu" derse: "Ek bilgi" > "Yine de çalıştır". Uyarı, oyunun ücretli bir imza sertifikası olmadığı için çıkar.
+4. Microsoft Visual C++ eksik uyarısı gelirse kurulumuna izin ver; kurucusu oyunun klasöründedir.
+İlk açılış uzun sürebilir: ekran kartı için hazırlık yapılır. Sonraki açılışlar daha hızlıdır.
+
+
+TUŞLAR
+------
+Yaya
+  W A S D             Hareket
+  Fare                Etrafa bak
+  Shift (basılı tut)  Depar
+  Alt                 Yürü / koş
+  Boşluk              Zıpla, engelden atla, tırman
+  Ctrl                Çömel
+  Sol fare            Vur
+  Sağ fare            Savun (savunurken vur: ağır darbe)
+  E                   Kullan, konuş
+  F                   Arabaya bin / in
+
+Araba
+  W, S, A D           Gaz, fren ve geri, direksiyon
+  Boşluk              El freni
+  H                   Korna
+  L                   Farlar
+  C                   Kamera uzaklığı
+  Q (basılı tut)      Arkaya bak
+  R                   Radyo kanalı
+
+Her zaman
+  M                   Harita
+  Esc veya P          Duraklat
+Tuş listesi oyunun içinde de var: Kontroller.
+
+
+BİLGİSAYAR
+----------
+Windows 10 ya da 11 (64 bit), DirectX 12, SSD ve @GB@ GB boş yer gerekir.
+Denendiği bilgisayar: GeForce RTX 4080 (16 GB), 32 GB bellek, Windows 11.
+Daha zayıf bilgisayarda denenmedi. Tahminî en az: 8 GB bellekli, ışın izleme destekli bir ekran kartı (RTX 2070 ya da RX 6700 düzeyi) ve
+16 GB bellek. Takılırsa: Ayarlar > Görüntü > Grafik kalitesi değerini düşür.
+
+
+KAYITLAR
+--------
+Kayıtlar ve ayarlar oyunun klasöründe değil, burada durur:
+  %LOCALAPPDATA%\ProjectSunset\Saved
+Bu adresi Dosya Gezgini'nin adres çubuğuna yapıştırabilirsin. Oyunu kaldırmak için klasörünü sil; kayıtlar da gitsin istersen bu klasörü de sil.
+Oyun internete bağlanmaz ve hiçbir bilgi göndermez.
+
+
+SESLER VE KAYNAKLAR
+-------------------
+Benny Ortega'yı Pronalt seslendirdi. Bu sesin kopyası üretilemez, yapay zekâ eğitiminde kullanılamaz.
+@VOICES@Radio songs made with ACE Music — https://acemusic.ai
+Bütün kaynaklar: oyunda "Emeği Geçenler" sayfası ve ThirdPartyNotices.txt. Kullanım koşulları: LICENSE.txt
+Kısaca: oyun ücretsizdir ve satılamaz. Videosunu çekebilir, oyunu değiştirip ücretsiz paylaşabilirsin; ikisinde de "Project Sunset" ve "Pronalt" adı
+görünür olmalı.

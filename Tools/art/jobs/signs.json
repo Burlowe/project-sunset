@@ -1,0 +1,137 @@
+{
+ "prefix": "",
+ "suffix": " Absolutely no text, no letters, no numbers, no logo, no watermark, no frame, no border.",
+ "defaults": {
+  "out": "signs/_art",
+  "size": [
+   1024,
+   1536
+  ]
+ },
+ "jobs": [
+  {
+   "id": "ad_velapop",
+   "size": [
+    1792,
+    896
+   ],
+   "prompt": "1980s inspired advertising photograph of an ice-cold turquoise aluminium soda can with a plain coral wave stripe, standing in wet sand at the right third, splash of water drops, slices of mango and passion fruit, bright sunny beach and turquoise sea out of focus behind, big empty sky area on the left side, saturated summer colours, commercial product photography."
+  },
+  {
+   "id": "ad_nubesol",
+   "size": [
+    1792,
+    896
+   ],
+   "prompt": "summer advertising photograph, a plain white and orange sunscreen bottle lying on a coral pink beach towel beside white sunglasses and a straw hat, seen from above, hard sunlight, crisp palm leaf shadow, large empty pastel towel area on the left, clean commercial product photography."
+  },
+  {
+   "id": "ad_aerovela",
+   "size": [
+    1792,
+    896
+   ],
+   "prompt": "retro travel poster illustration, a white passenger jet with a coral and teal tail flying over a pastel art deco seaside town and turquoise sea at golden hour, big soft clouds, flat gouache shapes with fine grain, large empty sky in the upper left."
+  },
+  {
+   "id": "ad_marea",
+   "size": [
+    1792,
+    896
+   ],
+   "prompt": "synthwave advertising illustration, a chrome vintage microphone in front of a huge striped setting sun over dark ocean waves, palm silhouettes, magenta, orange and deep violet, subtle film grain, empty dark area on the left half."
+  },
+  {
+   "id": "ad_lawyer",
+   "size": [
+    1792,
+    896
+   ],
+   "prompt": "local billboard photograph of a confident moustached lawyer in his fifties in a shiny light grey suit and gold tie, arms crossed, broad smile, waist-up at the right side, plain saturated royal blue studio background, slightly over-lit, cheap local TV advertising look, large empty blue area on the left."
+  },
+  {
+   "id": "ad_rayo",
+   "size": [
+    1792,
+    896
+   ],
+   "prompt": "energy drink advertising image, a tall slim matte black can with an electric yellow lightning shape and no lettering, surrounded by dramatic blue electric arcs and exploding ice, black background, high contrast, can on the right third, empty dark area on the left."
+  },
+  {
+   "id": "ad_crane",
+   "size": [
+    1792,
+    896
+   ],
+   "prompt": "luxury real estate advertising visualisation, slender white glass condominium towers with curved balconies on a tropical waterfront at blue hour, infinity pool in the foreground, warm lights in the windows, yachts, elegant and cold, large calm sky on the left."
+  },
+  {
+   "id": "ad_boxing",
+   "prompt": "vintage boxing night poster illustration, two heavyweight boxers face to face in profile, bare-chested with red and blue gloves raised, gritty screen print texture, limited palette of cream, red and black, the lower third is plain cream."
+  },
+  {
+   "id": "ad_surf",
+   "prompt": "surf contest poster illustration, a surfer carving a giant stylised turquoise wave under a big coral sun, bold flat shapes, 1970s screen print style, palms, sand coloured paper texture, calm sky in the upper third."
+  },
+  {
+   "id": "ad_burger",
+   "size": [
+    1792,
+    896
+   ],
+   "prompt": "mouth-watering advertising photograph of a towering double cheeseburger with crispy bacon, melted cheese, lettuce and tomato, golden fries, on a red and white checked paper, right side of the picture, deep red plain background, studio food photography, steam, empty red area on the left."
+  },
+  {
+   "id": "ad_film",
+   "prompt": "dramatic 1980s crime film poster painting, a man in a white linen suit and a woman in a red dress stand back to back before a sunset city skyline, a speedboat racing across the bay below, neon pink and orange rim light, painted airbrush style, dark plain lower quarter."
+  },
+  {
+   "id": "ad_pulsar",
+   "prompt": "night club poster, abstract glossy liquid chrome sphere with violet, cyan and magenta laser light, dark background, soft haze, 3D render, minimal, empty dark area at the bottom."
+  },
+  {
+   "id": "ad_boat",
+   "prompt": "travel poster illustration, a white and mint sightseeing boat passing a red and white striped lighthouse, leaping dolphins, turquoise shallow sea, gouache painting, warm afternoon light, calm sky in the upper third."
+  },
+  {
+   "id": "ad_heladeria",
+   "prompt": "pastel poster photograph of three big scoops of ice cream in a waffle cone, mango, strawberry and pistachio, melting slightly, plain mint green background, hard sunlight and crisp shadow, empty space at the top."
+  },
+  {
+   "id": "ad_halcyon",
+   "size": [
+    1792,
+    896
+   ],
+   "prompt": "advertising photograph of a sleek unbranded coral red sports coupe with a generic original design, no badges, driving along a palm-lined seaside road at sunset, motion blur of the road, low angle three-quarter front view, car on the right half, open glowing sky on the left."
+  },
+  {
+   "id": "ad_mural_wave",
+   "size": [
+    1792,
+    896
+   ],
+   "prompt": "huge street art mural painted on a stucco wall, a pink flamingo and a marlin among giant hibiscus flowers and monstera leaves, bold graphic shapes, turquoise, coral, yellow and navy, slight paint texture, straight frontal view, fills the whole picture."
+  },
+  {
+   "id": "ad_menu_photo",
+   "size": [
+    1536,
+    768
+   ],
+   "prompt": "flat lay photograph for a cafe menu, Cuban coffee in a small glass, pressed sandwich, croissant, sliced papaya and orange juice on a white marble table, bright morning light, seen exactly from above, centre left empty."
+  },
+  {
+   "id": "po_sol",
+   "prompt": "hand painted 1940s cinema poster illustration, a huge glowing orange sun behind tall black palm trees, a dancing couple in silhouette on a wooden pier, warm red and gold sky, gouache on paper, fine paper grain, dramatic and romantic."
+  },
+  {
+   "id": "po_luna",
+   "prompt": "hand painted 1940s cinema poster illustration, a large silver moon over a dark blue sea, an elegant singer in a long white evening dress at a vintage microphone, thin art deco lines, deep blue and silver, gouache on paper."
+  },
+  {
+   "id": "po_tesoro",
+   "prompt": "hand painted 1950s adventure film poster illustration, a deep sea diver with a brass helmet above a coral reef, open treasure chest with gold, big octopus arms, yellow and teal, bold brush strokes, gouache on paper."
+  }
+ ]
+}

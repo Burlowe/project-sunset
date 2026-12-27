@@ -1,0 +1,57 @@
+{
+ "id": "signal_pole",
+ "team": "props",
+ "tris": 582,
+ "size": [
+  0.46,
+  0.46,
+  6.4
+ ],
+ "min": [
+  -0.23,
+  -0.23,
+  0.0
+ ],
+ "max": [
+  0.23,
+  0.23,
+  6.4
+ ],
+ "materials": [
+  "Metal_Grey",
+  "Plastic_Black",
+  "Plastic_Yellow",
+  "Signal_Walk",
+  "Trim_Aluminium",
+  "Trim_Chrome"
+ ],
+ "points": {
+  "arm": [
+   0.0,
+   0.0,
+   5.75,
+   0.0
+  ],
+  "head": [
+   0.0,
+   0.0,
+   3.35,
+   0.0
+  ],
+  "ped": [
+   0.0,
+   0.0,
+   2.75,
+   0.0
+  ]
+ },
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "traffic light mast 6.4 m, octagonal; points: arm (z 5.75), head (side head), ped (pedestrian head)",
+ "breakable": false,
+ "instances": 33
+}

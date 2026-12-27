@@ -1,0 +1,36 @@
+{
+ "id": "gate_iron",
+ "team": "props",
+ "tris": 7144,
+ "size": [
+  0.58,
+  4.7,
+  2.49
+ ],
+ "min": [
+  -0.29,
+  -2.35,
+  0.0
+ ],
+ "max": [
+  0.29,
+  2.35,
+  2.49
+ ],
+ "materials": [
+  "Concrete_White",
+  "Metal_Dark",
+  "Stucco_White",
+  "Trim_Brass"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "mesh",
+ "what": "double drive gate 3.6 m, closed, iron with a curved top, between two stucco piers",
+ "breakable": false,
+ "instances": 14
+}

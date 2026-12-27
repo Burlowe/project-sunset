@@ -1,0 +1,26 @@
+# Unreal build and cache output
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Builds/
+Build/Windows/FileOpenOrder/
+.vs/
+*.sln
+*.slnx
+# Generated Unreal assets: rebuilt from SourceArt + Tools
+Content/*
+!Content/Data/
+# Locks and scratch output
+.wt/
+.locks/
+SourceArt/**/_raw/
+SourceArt/**/_tmp/
+*.blend1
+__pycache__/
+*.pyc
+*.log
+.env
+Oyun/
+Yayin/
+Video_Materials/11_test_goruntuleri/

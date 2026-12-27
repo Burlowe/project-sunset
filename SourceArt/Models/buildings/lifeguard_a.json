@@ -1,0 +1,111 @@
+{
+ "id": "lifeguard_a",
+ "team": "homes",
+ "tris": 9176,
+ "size": [
+  6.69,
+  4.8,
+  6.76
+ ],
+ "min": [
+  -3.82,
+  -2.4,
+  -0.6
+ ],
+ "max": [
+  2.87,
+  2.4,
+  6.16
+ ],
+ "materials": [
+  "Concrete_Smooth",
+  "Lamp_Warm",
+  "Metal_Dark",
+  "Metal_Yellow",
+  "Paint_Butter",
+  "Paint_Coral",
+  "Paint_Pink",
+  "Paint_Red",
+  "Pile_Wood",
+  "Plank_Grey",
+  "Sign_Homes",
+  "Trim_White"
+ ],
+ "points": {
+  "door": [
+   -1.05,
+   0.0,
+   1.55,
+   180.0
+  ],
+  "chair": [
+   0.15,
+   0.0,
+   2.2,
+   0.0
+  ],
+  "deck": [
+   2.1,
+   0.0,
+   1.55,
+   0.0
+  ],
+  "ramp": [
+   -4.1,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    0.2,
+    0.0,
+    3.4
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 320,
+   "color": "ffcf98",
+   "radius": 5,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    2.01,
+    0.0,
+    3.6
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 260,
+   "color": "ffcf98",
+   "radius": 4,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": false,
+ "problems": []
+}

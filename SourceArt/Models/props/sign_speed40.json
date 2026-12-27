@@ -1,0 +1,35 @@
+{
+ "id": "sign_speed40",
+ "team": "props",
+ "tris": 518,
+ "size": [
+  0.26,
+  0.6,
+  2.86
+ ],
+ "min": [
+  -0.13,
+  -0.3,
+  0.0
+ ],
+ "max": [
+  0.13,
+  0.3,
+  2.86
+ ],
+ "materials": [
+  "Concrete_Smooth",
+  "Sign_PrSpeed40",
+  "Trim_Aluminium"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "speed limit 40",
+ "breakable": true,
+ "instances": 14
+}

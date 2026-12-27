@@ -1,0 +1,3 @@
+[
+ {"kind": "e-mail address", "file": "*ThirdPartyNotices.txt", "why": "Addresses of authors inside the licence texts of OpenSSL, libpng, zlib and others. The file is put together by Tools/release/finish.py from the engine's licence folder only."}
+]

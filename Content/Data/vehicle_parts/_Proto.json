@@ -1,0 +1,30 @@
+{
+ "_doc": "Metres; origin on the ground in the middle of the car, X forward, Y right, Z up. Each part's mesh origin is its pivot. rot = [roll, pitch, yaw] degrees. Every key except parts.Wheel_* is optional. The wheel mesh shows its outer side to -Y (left wheels as they are, right wheels are turned by the code).",
+ "size": [4.36, 1.8, 1.44],
+ "wheel_radius": 0.335,
+ "wheel_width": 0.225,
+ "parts": {
+  "Wheel_FL": [1.3, -0.785, 0.335],
+  "Wheel_FR": [1.3, 0.785, 0.335],
+  "Wheel_RL": [-1.3, -0.785, 0.335],
+  "Wheel_RR": [-1.3, 0.785, 0.335],
+  "Door_FL": [0.7, -0.84, 0.6],
+  "Door_FR": [0.7, 0.84, 0.6],
+  "Door_RL": [-0.3, -0.86, 0.6],
+  "Door_RR": [-0.3, 0.86, 0.6],
+  "Hood": [0.99, 0, 0.84],
+  "Trunk": [-1.665, 0, 0.9],
+  "SteeringWheel": {
+   "pos": [0.38, -0.34, 0.945],
+   "rot": [0, 66, 0]
+  }
+ },
+ "seats": [[-0.06, -0.34, 0.66], [-0.06, 0.34, 0.66], [-0.7, -0.34, 0.68], [-0.7, 0.34, 0.68]],
+ "stand": [[0.1, -1.45, 0], [0.1, 1.45, 0], [-0.75, -1.45, 0], [-0.75, 1.45, 0]],
+ "lights": {
+  "head": [[2.02, -0.62, 0.6], [2.02, 0.62, 0.6]],
+  "tail": [[-2.12, -0.6, 0.77], [-2.12, 0.6, 0.77]],
+  "bar": [-0.1, 0, 1.425],
+  "exhaust": [[-2.12, 0.5, 0.335]]
+ }
+}

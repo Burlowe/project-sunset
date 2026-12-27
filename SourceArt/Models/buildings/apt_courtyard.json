@@ -1,0 +1,454 @@
+{
+ "id": "apt_courtyard",
+ "team": "downtown",
+ "tris": 127578,
+ "size": [
+  28.21,
+  32.76,
+  13.6
+ ],
+ "min": [
+  -13.76,
+  -16.38,
+  -0.06
+ ],
+ "max": [
+  14.45,
+  16.38,
+  13.54
+ ],
+ "materials": [
+  "Clutter_Downtown",
+  "Concrete_Slab",
+  "Glass_Store",
+  "Glass_Window",
+  "Lamp_Warm",
+  "Neon_Cyan",
+  "Neon_Pink",
+  "Roof_Gravel",
+  "Sign_DT_Vacancy",
+  "StuccoOld_Aqua",
+  "StuccoOld_Cream",
+  "Tile_Pool",
+  "Water_Pool"
+ ],
+ "points": {
+  "door": [
+   14.2,
+   -12.6,
+   0.0,
+   0.0
+  ],
+  "yard": [
+   10.0,
+   -0.4,
+   0.0,
+   180.0
+  ],
+  "stairs": [
+   3.77,
+   -5.25,
+   0.0,
+   180.0
+  ],
+  "pool_1": [
+   3.6,
+   -0.75,
+   0.0,
+   90.0
+  ],
+  "pool_2": [
+   5.4,
+   -0.75,
+   0.0,
+   90.0
+  ],
+  "room_101": [
+   -3.6,
+   -7.6,
+   0.0,
+   0.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    5.7,
+    2.5,
+    1.2
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 500,
+   "color": "7fe8ff",
+   "radius": 6,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    4.0,
+    0.0,
+    5.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1100,
+   "color": "ffcf90",
+   "radius": 12,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    13.8,
+    -13.2,
+    2.9
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 700,
+   "color": "ffdcaa",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    3
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    14.0,
+    12.3,
+    4.6
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 700,
+   "color": "ff8fc0",
+   "radius": 8,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    -3.8,
+    1.0,
+    2.85
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 600,
+   "color": "ffcf90",
+   "radius": 8,
+   "cone": 60,
+   "size": [
+    0.3,
+    6
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [
+  {
+   "mesh": "flowers_lantana",
+   "p": [
+    0.33,
+    -8.32,
+    0.246
+   ],
+   "yaw": 194.0,
+   "scale": 1.096
+  },
+  {
+   "mesh": "bin_wheelie_green",
+   "p": [
+    -13.5,
+    -4.0,
+    0.0
+   ],
+   "yaw": 178.4,
+   "scale": 1.0
+  },
+  {
+   "mesh": "bin_wheelie_blue",
+   "p": [
+    -13.5,
+    -4.7,
+    0.0
+   ],
+   "yaw": 180.6,
+   "scale": 1.0
+  },
+  {
+   "mesh": "bin_wheelie_green",
+   "p": [
+    -13.5,
+    -5.4,
+    0.0
+   ],
+   "yaw": 179.8,
+   "scale": 1.0
+  },
+  {
+   "mesh": "dumpster",
+   "p": [
+    -14.1,
+    -8.4,
+    0.0
+   ],
+   "yaw": 180.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "bush_hibiscus",
+   "p": [
+    13.591,
+    10.05,
+    0.55
+   ],
+   "yaw": 275.0,
+   "scale": 0.329
+  },
+  {
+   "mesh": "flowers_pink",
+   "p": [
+    13.671,
+    10.95,
+    0.55
+   ],
+   "yaw": 267.0,
+   "scale": 1.106
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    13.573,
+    11.85,
+    0.55
+   ],
+   "yaw": 268.0,
+   "scale": 0.397
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    13.669,
+    12.75,
+    0.55
+   ],
+   "yaw": 349.0,
+   "scale": 0.56
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    13.539,
+    13.65,
+    0.55
+   ],
+   "yaw": 194.0,
+   "scale": 0.631
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    13.57,
+    14.55,
+    0.55
+   ],
+   "yaw": 267.0,
+   "scale": 0.296
+  },
+  {
+   "mesh": "pool_chair",
+   "p": [
+    3.6,
+    -0.75,
+    0.0
+   ],
+   "yaw": 90.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "pool_chair",
+   "p": [
+    5.4,
+    -0.75,
+    0.0
+   ],
+   "yaw": 90.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "pool_chair",
+   "p": [
+    7.2,
+    -0.75,
+    0.0
+   ],
+   "yaw": 90.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "umbrella_coral",
+   "p": [
+    4.5,
+    -1.7,
+    0.0
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "patio_set",
+   "p": [
+    0.3,
+    3.6,
+    0.0
+   ],
+   "yaw": 20.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "palm_fan_l",
+   "p": [
+    11.0,
+    3.2,
+    0.35
+   ],
+   "yaw": 40.0,
+   "scale": 0.85
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    10.6,
+    4.5,
+    0.38
+   ],
+   "yaw": 10.0,
+   "scale": 0.55
+  },
+  {
+   "mesh": "flowers_pink",
+   "p": [
+    11.6,
+    1.9,
+    0.38
+   ],
+   "yaw": 0.0,
+   "scale": 1.1
+  },
+  {
+   "mesh": "flowers_lantana",
+   "p": [
+    10.5,
+    1.7,
+    0.38
+   ],
+   "yaw": 90.0,
+   "scale": 1.1
+  },
+  {
+   "mesh": "flowers_yellow",
+   "p": [
+    11.7,
+    4.4,
+    0.38
+   ],
+   "yaw": 50.0,
+   "scale": 1.1
+  },
+  {
+   "mesh": "palm_cluster",
+   "p": [
+    -0.4,
+    -1.2,
+    0.35
+   ],
+   "yaw": 0.0,
+   "scale": 0.9
+  },
+  {
+   "mesh": "flowers_pink",
+   "p": [
+    0.2,
+    -2.1,
+    0.38
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "bush_bougainvillea",
+   "p": [
+    11.9,
+    -5.2,
+    0.0
+   ],
+   "yaw": 0.0,
+   "scale": 0.62
+  },
+  {
+   "mesh": "vending_soda",
+   "p": [
+    -4.1,
+    6.5,
+    0.0
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "picnic_table",
+   "p": [
+    9.8,
+    -2.2,
+    0.0
+   ],
+   "yaw": 15.0,
+   "scale": 1.0
+  }
+ ],
+ "glass": true,
+ "problems": []
+}

@@ -1,0 +1,333 @@
+{
+ "id": "ridgeback",
+ "wheels": [
+  {
+   "p": [
+    1.48,
+    -0.8,
+    0.405
+   ],
+   "radius": 0.405,
+   "width": 0.275,
+   "front": true
+  },
+  {
+   "p": [
+    1.48,
+    0.8,
+    0.405
+   ],
+   "radius": 0.405,
+   "width": 0.275,
+   "front": true
+  },
+  {
+   "p": [
+    -1.37,
+    -0.8,
+    0.405
+   ],
+   "radius": 0.405,
+   "width": 0.275,
+   "front": false
+  },
+  {
+   "p": [
+    -1.37,
+    0.8,
+    0.405
+   ],
+   "radius": 0.405,
+   "width": 0.275,
+   "front": false
+  }
+ ],
+ "wheel_mesh": "the outer face of SM_*_Wheel looks to -Y (left side of the car); turn it 180 degrees round Z on the right side. SM_*_Caliper: same place and steering, does not spin",
+ "doors": [
+  {
+   "part": "Door_FL",
+   "hinge": [
+    0.82,
+    -0.87,
+    0.9
+   ],
+   "seat": 0,
+   "open_deg": 62
+  },
+  {
+   "part": "Door_FR",
+   "hinge": [
+    0.82,
+    0.87,
+    0.9
+   ],
+   "seat": 1,
+   "open_deg": -62
+  },
+  {
+   "part": "Door_RL",
+   "hinge": [
+    -0.31,
+    -0.87,
+    0.9
+   ],
+   "seat": 2,
+   "open_deg": 58
+  },
+  {
+   "part": "Door_RR",
+   "hinge": [
+    -0.31,
+    0.87,
+    0.9
+   ],
+   "seat": 3,
+   "open_deg": -58
+  }
+ ],
+ "seats": [
+  {
+   "p": [
+    -0.2,
+    -0.38,
+    0.725
+   ],
+   "yaw": 0
+  },
+  {
+   "p": [
+    -0.2,
+    0.38,
+    0.725
+   ],
+   "yaw": 0
+  },
+  {
+   "p": [
+    -1.06,
+    -0.36,
+    0.76
+   ],
+   "yaw": 0
+  },
+  {
+   "p": [
+    -1.06,
+    0.36,
+    0.76
+   ],
+   "yaw": 0
+  }
+ ],
+ "steering_wheel": {
+  "p": [
+   0.27,
+   -0.38,
+   1.075
+  ],
+  "tilt": 30,
+  "note": "mesh stands upright and faces -X; rotation: pitch -tilt, roll = steering"
+ },
+ "head_lights": [
+  [
+   2.249,
+   -0.64,
+   0.897
+  ],
+  [
+   2.249,
+   0.64,
+   0.897
+  ]
+ ],
+ "tail_lights": [
+  [
+   -2.24,
+   -0.77,
+   1.02
+  ],
+  [
+   -2.24,
+   0.77,
+   1.02
+  ]
+ ],
+ "turn_lights": [
+  [
+   0.6,
+   -1.075,
+   1.235,
+   "left"
+  ],
+  [
+   0.6,
+   1.075,
+   1.235,
+   "right"
+  ],
+  [
+   2.17,
+   -0.86,
+   0.9,
+   "left"
+  ],
+  [
+   2.17,
+   0.86,
+   0.9,
+   "right"
+  ],
+  [
+   -2.23,
+   -0.79,
+   0.93,
+   "left"
+  ],
+  [
+   -2.23,
+   0.79,
+   0.93,
+   "right"
+  ]
+ ],
+ "reverse_lights": [
+  [
+   -2.24,
+   -0.77,
+   0.87
+  ],
+  [
+   -2.24,
+   0.77,
+   0.87
+  ]
+ ],
+ "exhausts": [
+  [
+   -2.131,
+   0.62,
+   0.44
+  ]
+ ],
+ "siren": [],
+ "plate": [
+  {
+   "p": [
+    2.425,
+    -0.0,
+    0.6
+   ],
+   "side": "front"
+  },
+  {
+   "p": [
+    -2.39,
+    -0.0,
+    0.585
+   ],
+   "side": "rear"
+  }
+ ],
+ "dims": {
+  "length": 4.855,
+  "width": 2.084,
+  "height": 2.012,
+  "x_front": 2.445,
+  "x_rear": -2.41,
+  "clearance": 0.203,
+  "wheelbase": 2.85,
+  "track": 1.6
+ },
+ "hinges": {
+  "Hood": [
+   0.89,
+   -0.0,
+   1.17
+  ],
+  "Trunk": [
+   -2.19,
+   -0.67,
+   1.2
+  ]
+ },
+ "triangles": {
+  "Body": 75214,
+  "Glass": 5692,
+  "Interior": 22586,
+  "Wheel": 19638,
+  "Caliper": 848,
+  "SteeringWheel": 2160,
+  "Door_FL": 9088,
+  "Door_FR": 9088,
+  "Door_RL": 6201,
+  "Door_RR": 6201,
+  "Hood": 4092,
+  "Trunk": 8648
+ },
+ "hood": {
+  "rot": "pitch",
+  "open_deg": 50
+ },
+ "trunk": {
+  "rot": "yaw",
+  "open_deg": 100,
+  "note": "tail gate swings sideways, hinge on the left"
+ },
+ "paint": [
+  0.0742,
+  0.147,
+  0.0953
+ ],
+ "colors": [
+  [
+   0.0742,
+   0.147,
+   0.0953
+  ],
+  [
+   0.5841,
+   0.4678,
+   0.2623
+  ],
+  [
+   0.0232,
+   0.0252,
+   0.0284
+  ],
+  [
+   0.6867,
+   0.6724,
+   0.624
+  ],
+  [
+   0.2542,
+   0.0437,
+   0.016
+  ],
+  [
+   0.0497,
+   0.1144,
+   0.2159
+  ],
+  [
+   0.6939,
+   0.3231,
+   0.0242
+  ]
+ ],
+ "belt": 1.14,
+ "hood_cam": {
+  "p": [
+   0.55,
+   0,
+   1.42
+  ]
+ },
+ "driver_cam": {
+  "p": [
+   -0.28,
+   -0.38,
+   1.43
+  ]
+ }
+}

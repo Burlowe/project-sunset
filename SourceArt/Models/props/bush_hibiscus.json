@@ -1,0 +1,35 @@
+{
+ "id": "bush_hibiscus",
+ "team": "props",
+ "tris": 37696,
+ "size": [
+  2.15,
+  1.92,
+  1.75
+ ],
+ "min": [
+  -1.07,
+  -0.99,
+  -0.13
+ ],
+ "max": [
+  1.08,
+  0.93,
+  1.62
+ ],
+ "materials": [
+  "Bark_Tree",
+  "Foliage_Broad",
+  "Foliage_Petal"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "none",
+ "what": "hibiscus bush in bloom, 1.5 m",
+ "breakable": false,
+ "instances": 160
+}

@@ -1,0 +1,35 @@
+{
+ "id": "patio_chair",
+ "team": "props",
+ "tris": 936,
+ "size": [
+  0.6,
+  0.52,
+  0.94
+ ],
+ "min": [
+  -0.35,
+  -0.26,
+  -0.0
+ ],
+ "max": [
+  0.25,
+  0.26,
+  0.94
+ ],
+ "materials": [
+  "Fabric_Teal",
+  "Metal_White",
+  "Plastic_Black"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "single white garden chair, front to +X",
+ "breakable": true,
+ "instances": 60
+}

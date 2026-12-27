@@ -1,0 +1,35 @@
+{
+ "id": "sign_oneway_l",
+ "team": "props",
+ "tris": 518,
+ "size": [
+  0.26,
+  0.9,
+  2.62
+ ],
+ "min": [
+  -0.13,
+  -0.45,
+  0.0
+ ],
+ "max": [
+  0.13,
+  0.45,
+  2.62
+ ],
+ "materials": [
+  "Concrete_Smooth",
+  "Sign_PrOnewayL",
+  "Trim_Aluminium"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "one way, arrow to the left of the reader",
+ "breakable": true,
+ "instances": 10
+}

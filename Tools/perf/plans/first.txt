@@ -1,0 +1,6 @@
+# the very first start: no waiting, the first forty seconds, then straight through the town
+quality 2
+scene coast
+run start 40
+ready 60
+drive sunset 110 110

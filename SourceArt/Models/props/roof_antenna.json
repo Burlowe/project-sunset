@@ -1,0 +1,34 @@
+{
+ "id": "roof_antenna",
+ "team": "props",
+ "tris": 554,
+ "size": [
+  1.7,
+  1.04,
+  3.4
+ ],
+ "min": [
+  -0.75,
+  -0.52,
+  -0.0
+ ],
+ "max": [
+  0.95,
+  0.52,
+  3.4
+ ],
+ "materials": [
+  "Plastic_Black",
+  "Trim_Aluminium"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "old roof antenna on a tripod, 3.4 m",
+ "breakable": true,
+ "instances": 45
+}

@@ -1,0 +1,33 @@
+{
+ "id": "agave",
+ "team": "props",
+ "tris": 10640,
+ "size": [
+  1.78,
+  1.81,
+  0.85
+ ],
+ "min": [
+  -0.86,
+  -0.91,
+  0.01
+ ],
+ "max": [
+  0.92,
+  0.89,
+  0.87
+ ],
+ "materials": [
+  "Foliage_Broad"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "none",
+ "what": "blue agave with spines, 1.7 m wide",
+ "breakable": false,
+ "instances": 140
+}

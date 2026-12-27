@@ -1,0 +1,52 @@
+{
+ "id": "dock_segment",
+ "team": "homes",
+ "tris": 4122,
+ "size": [
+  6.0,
+  3.15,
+  4.82
+ ],
+ "min": [
+  -3.0,
+  -1.57,
+  -3.6
+ ],
+ "max": [
+  3.0,
+  1.57,
+  1.22
+ ],
+ "materials": [
+  "Lamp_Warm",
+  "Metal_Blue",
+  "Metal_Dark",
+  "Metal_White",
+  "Metal_Yellow",
+  "Pile_Wood",
+  "Plank_Brown",
+  "Plank_Grey",
+  "Rope"
+ ],
+ "points": {
+  "cleat_l": [
+   0.0,
+   1.1,
+   0.0,
+   90.0
+  ],
+  "cleat_r": [
+   0.0,
+   -1.1,
+   0.0,
+   -90.0
+  ]
+ },
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "problems": [
+  "goes 3.60 m below the ground"
+ ],
+ "collision": "mesh"
+}

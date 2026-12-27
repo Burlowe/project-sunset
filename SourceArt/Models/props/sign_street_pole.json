@@ -1,0 +1,48 @@
+{
+ "id": "sign_street_pole",
+ "team": "props",
+ "tris": 762,
+ "size": [
+  0.26,
+  0.26,
+  3.15
+ ],
+ "min": [
+  -0.13,
+  -0.13,
+  0.0
+ ],
+ "max": [
+  0.13,
+  0.13,
+  3.15
+ ],
+ "materials": [
+  "Concrete_Smooth",
+  "Metal_Dark",
+  "Trim_Brass"
+ ],
+ "points": {
+  "plate_a": [
+   0.0,
+   0.0,
+   2.86,
+   0.0
+  ],
+  "plate_b": [
+   0.0,
+   0.0,
+   2.61,
+   0.0
+  ]
+ },
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "holder for two street name plates; points plate_a (upper) and plate_b (lower): put street_plate_<street> there, turned so that its long side runs along its street",
+ "breakable": true,
+ "instances": 50
+}

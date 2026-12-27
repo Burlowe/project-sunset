@@ -1,0 +1,35 @@
+{
+ "id": "palm_coco_a",
+ "team": "props",
+ "tris": 89604,
+ "size": [
+  8.7,
+  8.91,
+  13.34
+ ],
+ "min": [
+  -3.23,
+  -4.34,
+  -0.07
+ ],
+ "max": [
+  5.48,
+  4.56,
+  13.27
+ ],
+ "materials": [
+  "Bark_Coco",
+  "Foliage_Palm",
+  "Palm_Fibre"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "hull",
+ "what": "coconut palm, 10 m, gentle lean (promenade, beach edge)",
+ "breakable": false,
+ "instances": 70
+}

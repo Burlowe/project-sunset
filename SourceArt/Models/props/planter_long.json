@@ -1,0 +1,39 @@
+{
+ "id": "planter_long",
+ "team": "props",
+ "tris": 83960,
+ "size": [
+  1.2,
+  2.49,
+  1.13
+ ],
+ "min": [
+  -0.59,
+  -1.24,
+  0.0
+ ],
+ "max": [
+  0.6,
+  1.24,
+  1.13
+ ],
+ "materials": [
+  "Concrete_Smooth",
+  "Concrete_White",
+  "Foliage_Blade",
+  "Foliage_Broad",
+  "Foliage_Petal",
+  "Ground_Soil",
+  "Trim_Coral"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "box",
+ "what": "long concrete planter 2.2 x 0.6 m along Y, planted with agave, muhly grass and periwinkle",
+ "breakable": false,
+ "instances": 70
+}

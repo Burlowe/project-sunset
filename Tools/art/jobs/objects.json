@@ -1,0 +1,218 @@
+{
+ "prefix": "Product photograph of a single ",
+ "suffix": " The complete object is visible, centred, three-quarter view from slightly above, on a plain light grey seamless background, flat diffuse light from all sides, no cast shadow, no glare, no other objects, no people. Photorealistic real world object with believable materials, sharp focus everywhere, high detail. All surfaces are unbranded: no text, no letters, no logos.",
+ "defaults": {
+  "out": "models",
+  "size": [
+   1024,
+   1024
+  ],
+  "model": "krea2"
+ },
+ "jobs": [
+  {
+   "id": "vending_soda",
+   "prompt": "tall soft drink vending machine for the street, painted steel housing with a turquoise and coral wave design, front window with six neat rows of plain solid coloured cans, coin panel with keypad on the right side of the front, pick-up flap at the bottom, sun faded paint, light scratches."
+  },
+  {
+   "id": "vending_snack",
+   "prompt": "snack vending machine, dark blue painted steel housing, front window with rows of plain colourful bags and bars, keypad panel on the right, pick-up flap at the bottom, lightly scratched."
+  },
+  {
+   "id": "trash_bin",
+   "prompt": "round municipal street rubbish bin, vertical dark green painted steel slats around a closed dark inner bin, domed steel lid with one wide opening at the side, solid round base ring, worn paint with small rust spots."
+  },
+  {
+   "id": "trash_beach",
+   "prompt": "beach rubbish barrel, blue painted steel oil drum with a yellow domed lid with a round opening, paint sun faded and chipped, a little rust along the rims."
+  },
+  {
+   "id": "dumpster",
+   "prompt": "large dark green steel waste container with vertical ribs and two closed black plastic lids, side pockets for the truck forks, small wheels, dents, scratches and rust streaks."
+  },
+  {
+   "id": "bench_deco",
+   "prompt": "park bench with two massive cast concrete Art Deco end pieces with rounded streamlined steps, thick pastel pink painted wooden slats for seat and backrest, weathered."
+  },
+  {
+   "id": "hydrant",
+   "prompt": "fire hydrant, chunky cast iron, weathered yellow body, red domed cap and red side caps with bolts, flange with bolts at the bottom, chipped paint, short stout shape."
+  },
+  {
+   "id": "parking_meter",
+   "prompt": "parking pay station, slim square grey-blue painted steel pillar with a small tilted solar panel on top, small dark screen, buttons and card slot at chest height, foot plate with bolts, lightly weathered."
+  },
+  {
+   "id": "newspaper_box",
+   "prompt": "free newspaper dispenser box, faded red painted sheet metal cabinet with a front door with a large dark window and a pull handle, sloped top, standing on a thick short pedestal with a square foot plate, chipped paint."
+  },
+  {
+   "id": "mailbox",
+   "prompt": "street post box, deep teal painted cast steel with a rounded barrel top, pull-down hatch at the front, rivets, four short thick legs, chipped paint."
+  },
+  {
+   "id": "cooler",
+   "prompt": "beach cool box, blue plastic body with a white lid, closed, thick white carrying handle folded down, lightly scuffed."
+  },
+  {
+   "id": "cafe_table",
+   "prompt": "round bistro cafe table with a white marble top on a black cast iron column foot, with exactly two wicker bistro chairs facing each other on opposite sides, chairs with thick dark wooden frames and closed woven seats and closed woven backs."
+  },
+  {
+   "id": "patio_heater",
+   "prompt": "open white cafe parasol, thick canvas cloth with a scalloped edge, sturdy white pole, heavy round concrete base."
+  },
+  {
+   "id": "planter_big",
+   "prompt": "big square light concrete street planter with a lush dense tropical plant arrangement, large monstera leaves and red bromeliads, dark soil."
+  },
+  {
+   "id": "planter_agave",
+   "prompt": "round weathered terracotta pot with one big blue-green agave with thick pointed leaves."
+  },
+  {
+   "id": "gas_pump",
+   "prompt": "modern fuel pump, white and orange painted housing with a blue wave stripe, dark display, two black hoses with nozzles hung in their holders close to the housing."
+  },
+  {
+   "id": "atm",
+   "prompt": "free standing street cash machine kiosk, dark blue housing with a gold band, dark screen, keypad, card slot and cash slot, small hood above the screen."
+  },
+  {
+   "id": "hotdog_cart",
+   "prompt": "street food cart with a closed red and yellow striped umbrella roof, stainless steel counter with a grill, red painted body, two thick spoked wheels and a push handle."
+  },
+  {
+   "id": "icecream_cart",
+   "prompt": "vintage ice cream cart, pastel pink and mint painted wooden body, round steel lids on the top, two big thick spoked wheels, small scalloped striped awning on four posts."
+  },
+  {
+   "id": "fountain",
+   "prompt": "round three-tier stone park fountain with Art Deco shell ornaments and a wide low round basin, weathered light limestone, completely dry, without water."
+  },
+  {
+   "id": "statue_marlin",
+   "prompt": "public bronze sculpture of a leaping marlin fish with a raised sail fin and a long pointed bill, green-brown patina, on a square light stone pedestal."
+  },
+  {
+   "id": "flamingo",
+   "prompt": "large flamingo sculpture, painted glossy pink fibreglass, stylised and smooth, two thick legs close together, standing on a round white base, black beak tip."
+  },
+  {
+   "id": "tool_chest",
+   "prompt": "tall mechanic's tool chest, red painted steel, many flat drawers with chrome handles, on four thick wheels, used, scratches and oil stains."
+  },
+  {
+   "id": "engine_stand",
+   "prompt": "old car engine block with cylinder heads, pulleys, belt and thick hoses, mounted on a red painted steel engine stand with four wheels."
+  },
+  {
+   "id": "tyre_stack",
+   "prompt": "stack of four used black car tyres lying flat on top of each other, slightly shifted, dusty rubber with worn tread."
+  },
+  {
+   "id": "oil_drum",
+   "prompt": "blue painted steel oil drum with two rolled ribs, closed top with two bungs, dents, scratches and rust."
+  },
+  {
+   "id": "jukebox",
+   "prompt": "classic 1950s jukebox with a rounded arch top, wide glowing orange and turquoise tubes at the sides, chrome grille, walnut wood."
+  },
+  {
+   "id": "arcade",
+   "prompt": "upright arcade game cabinet, black sides with a colourful neon space pattern, control panel with two joysticks and buttons, dark screen, glowing purple blank marquee at the top."
+  },
+  {
+   "id": "dj_booth",
+   "prompt": "DJ table, solid black front with purple light strips, on top two flat turntable decks and a mixer between them and a pair of headphones."
+  },
+  {
+   "id": "sofa_club",
+   "prompt": "long curved club sofa, deep button tufted dark purple velvet, low back, black plinth."
+  },
+  {
+   "id": "cash_register",
+   "prompt": "shop counter with light wood front panels and a white top, on it a black cash register with a small screen and a card reader."
+  },
+  {
+   "id": "shopping_cart",
+   "prompt": "supermarket shopping trolley with a dense chrome wire basket, red push handle, four wheels, empty."
+  },
+  {
+   "id": "fridge_shop",
+   "prompt": "tall drinks fridge for a shop, white housing, one closed door with a window, behind it five shelves full of plain coloured bottles."
+  },
+  {
+   "id": "shelf_shop",
+   "prompt": "double sided supermarket shelf unit, white metal, five shelves completely filled with plain colourful food boxes and tins."
+  },
+  {
+   "id": "clothes_rack",
+   "prompt": "chrome clothes rail packed densely with fifteen colourful summer shirts and dresses on hangers, sturdy foot frame with wheels."
+  },
+  {
+   "id": "mannequin",
+   "prompt": "white shop window mannequin without face details, wearing a floral summer dress and a wide straw hat, arms close to the body, on a round white base plate."
+  },
+  {
+   "id": "sunlounger",
+   "prompt": "wooden sun lounger with a raised backrest, thick white cushion and a rolled striped towel at the foot end, solid teak frame."
+  },
+  {
+   "id": "beach_umbrella",
+   "prompt": "open beach umbrella with wide coral and white stripes, short hanging edge, thick wooden pole, standing in a small mound of sand."
+  },
+  {
+   "id": "surfboards",
+   "prompt": "sturdy wooden rack with four colourful surfboards standing upright side by side, tips up, each in one or two plain colours with a stripe."
+  },
+  {
+   "id": "kayak",
+   "prompt": "orange plastic sea kayak with a black cockpit rim and black deck lines, lying on two low wooden blocks."
+  },
+  {
+   "id": "crab_traps",
+   "prompt": "stack of three weathered wooden lobster traps made of thick slats, with a coil of thick rope and one red and white buoy on top."
+  },
+  {
+   "id": "boat_engine",
+   "prompt": "outboard boat motor with a white and black cowling, long shaft and propeller, clamped upright on a simple wooden stand."
+  },
+  {
+   "id": "ac_unit",
+   "prompt": "outdoor air conditioning unit, beige painted metal box with a round black fan grille at the front, side vents, slightly rusty screws and streaks."
+  },
+  {
+   "id": "roof_vent",
+   "prompt": "compact group of galvanised steel rooftop ventilation boxes with louvres, connected by a thick round duct with an elbow, on a low frame."
+  },
+  {
+   "id": "bus_shelter",
+   "prompt": "small bus shelter with a curved white roof, closed light grey back wall, wooden bench inside and a solid poster box with a plain turquoise picture at one side, Art Deco influence."
+  },
+  {
+   "id": "barrier",
+   "prompt": "orange plastic road barrier with a white stripe, chunky water filled type with a wide foot, scratched and dirty."
+  },
+  {
+   "id": "cone",
+   "prompt": "orange traffic cone with two white reflective bands and a square black rubber foot, dirty and scuffed."
+  },
+  {
+   "id": "bbq",
+   "prompt": "black kettle barbecue grill with a closed round lid with a wooden handle, three sturdy legs, two wheels, ash tray below."
+  },
+  {
+   "id": "garden_set",
+   "prompt": "pink plastic garden flamingo with thick legs standing directly beside a small round stone bird bath, both on one small oval patch of short grass."
+  },
+  {
+   "id": "suitcase",
+   "prompt": "old brown leather suitcase with brass corners and two straps, standing upright, closed, scuffed."
+  },
+  {
+   "id": "parcel",
+   "prompt": "stack of three brown cardboard parcels of different size with brown tape and small blank white labels, slightly dented corners."
+  }
+ ]
+}

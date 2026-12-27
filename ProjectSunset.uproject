@@ -1,0 +1,30 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.9",
+	"Category": "Games",
+	"Description": "Project Sunset - open world action game set in the fictional city of Santa Vela",
+	"DisableEnginePluginsByDefault": true,
+	"Modules": [ { "Name": "Sunset", "Type": "Runtime", "LoadingPhase": "Default" } ],
+	"Plugins": [
+		{ "Name": "EnhancedInput", "Enabled": true },
+		{ "Name": "Niagara", "Enabled": true },
+		{ "Name": "Cascade", "Enabled": true },
+		{ "Name": "ControlRig", "Enabled": true },
+		{ "Name": "ControlRigSpline", "Enabled": true },
+		{ "Name": "FullBodyIK", "Enabled": true },
+		{ "Name": "IKRig", "Enabled": true },
+		{ "Name": "AnimationData", "Enabled": true },
+		{ "Name": "ACLPlugin", "Enabled": true },
+		{ "Name": "AnimationWarping", "Enabled": true },
+		{ "Name": "MotionWarping", "Enabled": true },
+		{ "Name": "SunPosition", "Enabled": true },
+		{ "Name": "Volumetrics", "Enabled": true },
+		{ "Name": "Interchange", "Enabled": true },
+		{ "Name": "InterchangeAssets", "Enabled": true },
+		{ "Name": "InterchangeEditor", "Enabled": true, "TargetAllowList": [ "Editor" ] },
+		{ "Name": "PythonScriptPlugin", "Enabled": true, "TargetAllowList": [ "Editor" ] },
+		{ "Name": "EditorScriptingUtilities", "Enabled": true, "TargetAllowList": [ "Editor" ] },
+		{ "Name": "SequencerScripting", "Enabled": true, "TargetAllowList": [ "Editor" ] },
+		{ "Name": "GeometryScripting", "Enabled": true }
+	]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "pier_pavilion",
+ "team": "homes",
+ "tris": 22914,
+ "size": [
+  9.43,
+  9.19,
+  7.95
+ ],
+ "min": [
+  -4.71,
+  -4.6,
+  -0.0
+ ],
+ "max": [
+  4.71,
+  4.6,
+  7.95
+ ],
+ "materials": [
+  "Glass_Yacht",
+  "Lamp_Warm",
+  "Metal_Blue",
+  "Metal_Dark",
+  "Paint_Teal",
+  "Paint_White",
+  "Sign_Homes",
+  "Timber_Teak",
+  "Tin_Grey"
+ ],
+ "points": {
+  "seat_1": [
+   0.0,
+   -3.3,
+   0.48,
+   90.0
+  ],
+  "seat_2": [
+   2.3,
+   -2.4,
+   0.48,
+   135.0
+  ],
+  "view": [
+   0.0,
+   2.4,
+   0.0,
+   90.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    0.0,
+    0.0,
+    2.9
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1100,
+   "color": "ffc98a",
+   "radius": 9,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": false,
+ "problems": [],
+ "collision": "mesh"
+}

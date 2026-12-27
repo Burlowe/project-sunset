@@ -1,0 +1,205 @@
+{
+ "id": "theater_sol",
+ "team": "deco",
+ "tris": 94152,
+ "size": [
+  28.68,
+  24.92,
+  19.1
+ ],
+ "min": [
+  -15.08,
+  -12.45,
+  0.0
+ ],
+ "max": [
+  13.6,
+  12.47,
+  19.1
+ ],
+ "materials": [
+  "Awning_Red",
+  "Brick_Red",
+  "Deco_Lightbox",
+  "Glass_Store",
+  "Glass_Window",
+  "Lamp_Warm",
+  "Metal_Dark",
+  "Metal_Grey",
+  "Neon_Orange",
+  "Neon_Yellow",
+  "Roof_Gravel",
+  "Sign_deco_poster_a",
+  "Sign_deco_poster_b",
+  "Sign_deco_poster_c",
+  "Stucco_Sand",
+  "Stucco_Terracotta",
+  "Terrazzo_Pink",
+  "Trim_Brass",
+  "Trim_Cream",
+  "Trim_Red"
+ ],
+ "points": {
+  "ticket": [
+   10.75,
+   0.0,
+   0.02,
+   180.0
+  ],
+  "door": [
+   7.4,
+   0.0,
+   0.02,
+   0.0
+  ],
+  "queue": [
+   11.8,
+   -1.8,
+   0.0,
+   180.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "spot",
+   "p": [
+    12.4,
+    0.0,
+    4.1
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1800,
+   "color": "ffd9a0",
+   "radius": 8,
+   "cone": 75,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    8.2,
+    -3.6,
+    3.5
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1100,
+   "color": "ffcf90",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    8.2,
+    3.6,
+    3.5
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1100,
+   "color": "ffcf90",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    12.2,
+    0.0,
+    8.4
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1300,
+   "color": "ff9a3c",
+   "radius": 10,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    12.6,
+    7.4,
+    11.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 800,
+   "color": "ffd23f",
+   "radius": 9,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    12.4,
+    -7.4,
+    3.2
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 700,
+   "color": "ffd9a0",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": true,
+ "problems": []
+}

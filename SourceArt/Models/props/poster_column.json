@@ -1,0 +1,38 @@
+{
+ "id": "poster_column",
+ "team": "props",
+ "tris": 4032,
+ "size": [
+  1.52,
+  1.52,
+  3.6
+ ],
+ "min": [
+  -0.76,
+  -0.76,
+  0.0
+ ],
+ "max": [
+  0.76,
+  0.76,
+  3.6
+ ],
+ "materials": [
+  "Metal_Teal",
+  "Sign_PrPosterJazz",
+  "Sign_PrPosterMango",
+  "Sign_PrPosterMarket",
+  "Sign_PrPosterRegatta",
+  "Trim_Brass"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "advertising column, 3.6 m, four posters",
+ "breakable": false,
+ "instances": 12
+}

@@ -1,0 +1,299 @@
+{
+ "id": "hauler",
+ "wheels": [
+  {
+   "p": [
+    1.86,
+    -0.855,
+    0.345
+   ],
+   "radius": 0.345,
+   "width": 0.225,
+   "front": true
+  },
+  {
+   "p": [
+    1.86,
+    0.855,
+    0.345
+   ],
+   "radius": 0.345,
+   "width": 0.225,
+   "front": true
+  },
+  {
+   "p": [
+    -1.59,
+    -0.855,
+    0.345
+   ],
+   "radius": 0.345,
+   "width": 0.225,
+   "front": false
+  },
+  {
+   "p": [
+    -1.59,
+    0.855,
+    0.345
+   ],
+   "radius": 0.345,
+   "width": 0.225,
+   "front": false
+  }
+ ],
+ "wheel_mesh": "the outer face of SM_*_Wheel looks to -Y (left side of the car); turn it 180 degrees round Z on the right side. SM_*_Caliper: same place and steering, does not spin",
+ "doors": [
+  {
+   "part": "Door_FL",
+   "hinge": [
+    1.35,
+    -0.92,
+    0.85
+   ],
+   "seat": 0,
+   "open_deg": 62
+  },
+  {
+   "part": "Door_FR",
+   "hinge": [
+    1.35,
+    0.92,
+    0.85
+   ],
+   "seat": 1,
+   "open_deg": -62
+  }
+ ],
+ "seats": [
+  {
+   "p": [
+    0.58,
+    -0.46,
+    0.9
+   ],
+   "yaw": 0
+  },
+  {
+   "p": [
+    0.58,
+    0.46,
+    0.9
+   ],
+   "yaw": 0
+  }
+ ],
+ "steering_wheel": {
+  "p": [
+   1.045,
+   -0.46,
+   1.215
+  ],
+  "tilt": 42,
+  "note": "mesh stands upright and faces -X; rotation: pitch -tilt, roll = steering"
+ },
+ "head_lights": [
+  [
+   2.63,
+   -0.631,
+   0.865
+  ],
+  [
+   2.63,
+   0.631,
+   0.865
+  ],
+  [
+   2.525,
+   -0.766,
+   0.905
+  ],
+  [
+   2.525,
+   0.766,
+   0.905
+  ]
+ ],
+ "tail_lights": [
+  [
+   -2.68,
+   -0.81,
+   1.33
+  ],
+  [
+   -2.68,
+   0.81,
+   1.33
+  ]
+ ],
+ "turn_lights": [
+  [
+   1.115,
+   -1.16,
+   1.475,
+   "left"
+  ],
+  [
+   1.115,
+   1.16,
+   1.475,
+   "right"
+  ],
+  [
+   2.42,
+   -0.86,
+   0.98,
+   "left"
+  ],
+  [
+   2.42,
+   0.86,
+   0.98,
+   "right"
+  ],
+  [
+   -2.68,
+   -0.82,
+   1.14,
+   "left"
+  ],
+  [
+   -2.68,
+   0.82,
+   1.14,
+   "right"
+  ]
+ ],
+ "reverse_lights": [
+  [
+   -2.68,
+   -0.81,
+   1.04
+  ],
+  [
+   -2.68,
+   0.81,
+   1.04
+  ]
+ ],
+ "exhausts": [
+  [
+   -2.43,
+   0.62,
+   0.4
+  ]
+ ],
+ "siren": [],
+ "plate": [
+  {
+   "p": [
+    2.797,
+    -0.0,
+    0.555
+   ],
+   "side": "front"
+  },
+  {
+   "p": [
+    -2.727,
+    -0.0,
+    1.215
+   ],
+   "side": "rear"
+  }
+ ],
+ "dims": {
+  "length": 5.666,
+  "width": 2.056,
+  "height": 2.455,
+  "x_front": 2.801,
+  "x_rear": -2.866,
+  "clearance": 0.174,
+  "wheelbase": 3.45,
+  "track": 1.71
+ },
+ "hinges": {
+  "Hood": [
+   1.93,
+   -0.0,
+   1.28
+  ],
+  "Trunk": [
+   -2.5,
+   -0.0,
+   2.34
+  ]
+ },
+ "triangles": {
+  "Body": 91424,
+  "Glass": 6222,
+  "Interior": 18677,
+  "Wheel": 21824,
+  "Caliper": 788,
+  "SteeringWheel": 2160,
+  "Door_FL": 11421,
+  "Door_FR": 11421,
+  "Hood": 2208,
+  "Trunk": 9164
+ },
+ "hood": {
+  "rot": "pitch",
+  "open_deg": 50
+ },
+ "trunk": {
+  "rot": "pitch",
+  "open_deg": -65
+ },
+ "paint": [
+  0.8148,
+  0.7991,
+  0.7454
+ ],
+ "colors": [
+  [
+   0.8148,
+   0.7991,
+   0.7454
+  ],
+  [
+   0.5841,
+   0.6038,
+   0.6172
+  ],
+  [
+   0.0284,
+   0.107,
+   0.2747
+  ],
+  [
+   0.0137,
+   0.016,
+   0.0194
+  ],
+  [
+   0.4621,
+   0.063,
+   0.0284
+  ],
+  [
+   0.7454,
+   0.4452,
+   0.0423
+  ]
+ ],
+ "belt": 1.28,
+ "hood_cam": {
+  "p": [
+   1.55,
+   0,
+   1.62
+  ]
+ },
+ "driver_cam": {
+  "p": [
+   0.5,
+   -0.46,
+   1.64
+  ]
+ }
+}

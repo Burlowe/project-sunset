@@ -1,0 +1,34 @@
+{
+ "id": "hedge_straight",
+ "team": "props",
+ "tris": 46760,
+ "size": [
+  1.05,
+  2.1,
+  1.36
+ ],
+ "min": [
+  -0.52,
+  -1.05,
+  -0.05
+ ],
+ "max": [
+  0.53,
+  1.05,
+  1.31
+ ],
+ "materials": [
+  "Foliage_Broad",
+  "Hedge_Core"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "box",
+ "what": "clipped hedge, 2 m along Y, 0.8 deep, 1.2 high; both ends open so pieces join",
+ "breakable": false,
+ "instances": 260
+}

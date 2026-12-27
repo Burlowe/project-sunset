@@ -1,0 +1,50 @@
+{
+ "id": "volleyball_net",
+ "team": "homes",
+ "tris": 1904,
+ "size": [
+  1.57,
+  11.95,
+  3.05
+ ],
+ "min": [
+  -0.16,
+  -5.98,
+  0.0
+ ],
+ "max": [
+  1.41,
+  5.98,
+  3.05
+ ],
+ "materials": [
+  "Fabric_Blue",
+  "Fabric_White",
+  "Metal_Blue",
+  "Metal_Dark",
+  "Metal_Red",
+  "Metal_White",
+  "Metal_Yellow",
+  "Pile_Wood",
+  "Rope"
+ ],
+ "points": {
+  "side_a": [
+   4.0,
+   0.0,
+   0.0,
+   180.0
+  ],
+  "side_b": [
+   -4.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "problems": [],
+ "collision": "mesh"
+}

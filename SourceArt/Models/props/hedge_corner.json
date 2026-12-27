@@ -1,0 +1,34 @@
+{
+ "id": "hedge_corner",
+ "team": "props",
+ "tris": 19880,
+ "size": [
+  0.97,
+  0.99,
+  1.36
+ ],
+ "min": [
+  -0.45,
+  -0.46,
+  -0.04
+ ],
+ "max": [
+  0.52,
+  0.54,
+  1.32
+ ],
+ "materials": [
+  "Foliage_Broad",
+  "Hedge_Core"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "box",
+ "what": "hedge corner 0.8 x 0.8; hedges join at its -Y side and at its -X side",
+ "breakable": false,
+ "instances": 50
+}

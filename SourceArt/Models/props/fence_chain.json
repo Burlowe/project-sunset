@@ -1,0 +1,34 @@
+{
+ "id": "fence_chain",
+ "team": "props",
+ "tris": 2264,
+ "size": [
+  0.2,
+  2.69,
+  2.1
+ ],
+ "min": [
+  -0.1,
+  -1.35,
+  0.0
+ ],
+ "max": [
+  0.1,
+  1.35,
+  2.1
+ ],
+ "materials": [
+  "Concrete_Smooth",
+  "Trim_Aluminium"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "chain-link fence panel 2.5 x 2.0 m, real wire mesh",
+ "breakable": true,
+ "instances": 160
+}

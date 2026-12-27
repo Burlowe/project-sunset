@@ -1,0 +1,234 @@
+{
+ "id": "boat_shed",
+ "team": "homes",
+ "tris": 99844,
+ "size": [
+  15.37,
+  20.33,
+  8.52
+ ],
+ "min": [
+  -7.47,
+  -10.17,
+  -0.03
+ ],
+ "max": [
+  7.9,
+  10.17,
+  8.5
+ ],
+ "materials": [
+  "Board_White",
+  "Boards_Brown",
+  "Floor_Epoxy",
+  "Glass_Window",
+  "Lamp_Inside",
+  "Metal_Dark",
+  "Metal_Yellow",
+  "Paint_DeepBlue",
+  "Paint_Red",
+  "Pile_Wood",
+  "Sign_Homes",
+  "Timber_Teak",
+  "Tin_Grey",
+  "Tin_Rust"
+ ],
+ "points": {
+  "door": [
+   -7.3,
+   3.98,
+   0.03,
+   180.0
+  ],
+  "front": [
+   7.8,
+   0.0,
+   0.03,
+   0.0
+  ],
+  "work": [
+   -3.0,
+   -8.0,
+   0.03,
+   -90.0
+  ],
+  "boat": [
+   -0.6,
+   0.0,
+   1.7,
+   0.0
+  ],
+  "ladder": [
+   3.0,
+   1.9,
+   0.03,
+   -140.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    7.5,
+    0.0,
+    5.9
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 700,
+   "color": "ffcf98",
+   "radius": 8,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    -3.0,
+    -8.5,
+    2.35
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 650,
+   "color": "ffe6c4",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "spot",
+   "p": [
+    -4.9,
+    -2.6,
+    4.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1500,
+   "color": "ffe0b4",
+   "radius": 9,
+   "cone": 110,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "spot",
+   "p": [
+    -4.9,
+    2.6,
+    4.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1500,
+   "color": "ffe0b4",
+   "radius": 9,
+   "cone": 110,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "spot",
+   "p": [
+    1.6,
+    -2.6,
+    4.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1500,
+   "color": "ffe0b4",
+   "radius": 9,
+   "cone": 110,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "spot",
+   "p": [
+    1.6,
+    2.6,
+    4.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1500,
+   "color": "ffe0b4",
+   "radius": 9,
+   "cone": 110,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    -7.152,
+    3.98,
+    2.778
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 520,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": false,
+ "problems": []
+}

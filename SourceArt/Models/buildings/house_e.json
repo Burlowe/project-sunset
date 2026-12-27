@@ -1,0 +1,172 @@
+{
+ "id": "house_e",
+ "team": "homes",
+ "tris": 156402,
+ "size": [
+  15.24,
+  17.02,
+  8.44
+ ],
+ "min": [
+  -7.55,
+  -8.49,
+  -0.19
+ ],
+ "max": [
+  7.69,
+  8.53,
+  8.25
+ ],
+ "materials": [
+  "Clay_A",
+  "Clay_B",
+  "Concrete_Smooth",
+  "Flower_Magenta",
+  "Glass_Window",
+  "Lamp_Warm",
+  "Leaf_Green",
+  "Leaf_Light",
+  "Metal_Dark",
+  "Metal_Grey",
+  "Paint_Teal",
+  "StuccoOld_Cream",
+  "Tiles_Luna",
+  "Timber_Dark",
+  "Water_Pool"
+ ],
+ "points": {
+  "door": [
+   2.95,
+   -0.9,
+   0.15,
+   0.0
+  ],
+  "gate": [
+   7.9,
+   -0.75,
+   0.0,
+   0.0
+  ],
+  "car_in": [
+   4.9,
+   5.7,
+   0.04,
+   0.0
+  ],
+  "back": [
+   -6.6,
+   0.75,
+   0.15,
+   180.0
+  ],
+  "seat_1": [
+   3.05,
+   1.2,
+   0.15,
+   0.0
+  ],
+  "save": [
+   3.5,
+   -0.9,
+   0.15,
+   180.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    3.6,
+    -0.8,
+    2.35
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 650,
+   "color": "ffc07a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    4.756,
+    -4.72,
+    4.884
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 300,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    4.752,
+    3.77,
+    1.978
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 420,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    -6.188,
+    -3.3,
+    1.982
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 380,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": true,
+ "problems": []
+}

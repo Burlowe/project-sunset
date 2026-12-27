@@ -1,0 +1,41 @@
+{
+ "id": "boat_row",
+ "team": "homes",
+ "tris": 6872,
+ "size": [
+  3.68,
+  1.43,
+  0.73
+ ],
+ "min": [
+  -1.82,
+  -0.71,
+  -0.14
+ ],
+ "max": [
+  1.85,
+  0.72,
+  0.59
+ ],
+ "materials": [
+  "Metal_Dark",
+  "Metal_Grey",
+  "Paint_Teal",
+  "Paint_White",
+  "Rope",
+  "Timber_Teak"
+ ],
+ "points": {
+  "seat_1": [
+   -0.35,
+   0.0,
+   0.28,
+   180.0
+  ]
+ },
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "problems": [],
+ "collision": "mesh"
+}

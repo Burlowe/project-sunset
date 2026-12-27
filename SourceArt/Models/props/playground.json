@@ -1,0 +1,41 @@
+{
+ "id": "playground",
+ "team": "props",
+ "tris": 11508,
+ "size": [
+  7.04,
+  6.0,
+  4.08
+ ],
+ "min": [
+  -3.38,
+  -1.91,
+  -0.02
+ ],
+ "max": [
+  3.66,
+  4.09,
+  4.06
+ ],
+ "materials": [
+  "Metal_Teal",
+  "Plastic_Blue",
+  "Plastic_Red",
+  "Plastic_Yellow",
+  "Pr_PlasticPink",
+  "Pr_PlasticTeal",
+  "Pr_Teak",
+  "Rubber",
+  "Trim_Chrome"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "mesh",
+ "what": "playground: tower with roof, slide, climbing wall, bridge, second tower, swings; 9.4 x 6.3 m",
+ "breakable": false,
+ "instances": 2
+}

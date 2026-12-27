@@ -1,0 +1,69 @@
+{
+ "id": "vending_snack",
+ "team": "props",
+ "ai": "Pixal3D",
+ "tris": 9937,
+ "size": [
+  0.8,
+  0.95,
+  1.83
+ ],
+ "min": [
+  -0.4,
+  -0.48,
+  -0.0
+ ],
+ "max": [
+  0.4,
+  0.48,
+  1.83
+ ],
+ "materials": [
+  "AI_vending_snack"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "solid": [],
+ "what": "snack machine",
+ "breakable": false,
+ "instances": 14,
+ "texture_size": {
+  "color": [
+   2048,
+   2048
+  ],
+  "orm": [
+   2048,
+   2048
+  ],
+  "normal": [
+   2048,
+   2048
+  ]
+ },
+ "raw": {
+  "tris": 9937,
+  "size": [
+   0.605,
+   0.621,
+   0.887
+  ],
+  "bytes": 11346336
+ },
+ "cleaned": {
+  "floating_parts": 0,
+  "floating_area": 0.0,
+  "islands": 1,
+  "level_deg": 4.7,
+  "turn_deg": 65.5,
+  "scale": 2.143,
+  "flipped": 0
+ },
+ "rejected": false,
+ "bytes": 6331404
+}

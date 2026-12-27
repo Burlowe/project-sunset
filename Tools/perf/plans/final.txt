@@ -1,0 +1,34 @@
+# the settings as delivered, then ideas for the highest level
+quality 2
+cvar r.MaxAnisotropy 8
+mesh SM_G_* shadow=0
+pictures 1
+scene coast
+ready 30
+run q2 8
+run aniso4 5 r.MaxAnisotropy=4
+run q2again 8
+scene downtown
+ready 15
+run q2 8
+run q2again 8
+scene beach
+ready 15
+run q2 8
+run q2again 8
+quality 3
+wait 3
+run q3 5
+run q3tuned 5 r.Lumen.Reflections.DownsampleFactor=2 r.Shadow.Virtual.ResolutionLodBiasDirectional=-0.5 r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving=-0.5
+scene downtown
+wait 5
+run q3 5
+run q3refl2 5 r.Lumen.Reflections.DownsampleFactor=2
+run q3tuned 5 r.Lumen.Reflections.DownsampleFactor=2 r.Shadow.Virtual.ResolutionLodBiasDirectional=-0.5 r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving=-0.5
+run q3tuned6 5 r.Lumen.Reflections.DownsampleFactor=2 r.Shadow.Virtual.ResolutionLodBiasDirectional=-0.5 r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving=-0.5 sunset.LampShadows=6 r.TSR.History.ScreenPercentage=100
+quality 2
+cvar r.MaxAnisotropy 8
+pictures 0
+scene downtown
+wait 4
+drive night 110 100

@@ -1,0 +1,40 @@
+# the packaged game: places at both high settings, then the town by night
+quality 2
+pictures 1
+scene coast
+ready 40
+run q2 6
+run nogi 4 r.Lumen.DiffuseIndirect.Allow=0
+run noshadows 4 ShowFlag.DynamicShadows=0
+mesh SM_G_* shadow=0
+run noground 5
+run q2b 6
+quality 3
+wait 3
+run q3 6
+quality 2
+wait 2
+scene downtown
+ready 20
+run q2 6
+run lampshadow4 5 sunset.LampShadows=4
+run norefl 4 r.Lumen.Reflections.Allow=0
+run q2b 6
+quality 3
+wait 3
+run q3 6
+quality 2
+wait 2
+scene beach
+ready 20
+run q2 6
+run q2b 6
+quality 3
+wait 3
+run q3 6
+quality 2
+wait 2
+pictures 0
+scene downtown
+wait 5
+drive night 110 100

@@ -1,0 +1,35 @@
+{
+ "id": "sign_parking",
+ "team": "props",
+ "tris": 518,
+ "size": [
+  0.26,
+  0.45,
+  2.62
+ ],
+ "min": [
+  -0.13,
+  -0.22,
+  0.0
+ ],
+ "max": [
+  0.13,
+  0.22,
+  2.62
+ ],
+ "materials": [
+  "Concrete_Smooth",
+  "Sign_PrParking",
+  "Trim_Aluminium"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "parking 2 hours",
+ "breakable": true,
+ "instances": 26
+}

@@ -1,0 +1,33 @@
+{
+ "id": "grass_lawn_a",
+ "team": "props",
+ "tris": 1380,
+ "size": [
+  0.49,
+  0.5,
+  0.07
+ ],
+ "min": [
+  -0.25,
+  -0.26,
+  -0.01
+ ],
+ "max": [
+  0.24,
+  0.24,
+  0.06
+ ],
+ "materials": [
+  "Foliage_Blade"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "none",
+ "what": "lawn clump 45 cm, 7 cm high, for dense scattering near the player (scale 0.8 to 1.2, random yaw)",
+ "breakable": false,
+ "instances": 30000
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fence_iron",
+ "team": "props",
+ "tris": 5400,
+ "size": [
+  0.09,
+  2.59,
+  1.81
+ ],
+ "min": [
+  -0.05,
+  -1.29,
+  0.0
+ ],
+ "max": [
+  0.05,
+  1.29,
+  1.81
+ ],
+ "materials": [
+  "Metal_Dark"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "black iron fence panel 2.5 x 1.7 m",
+ "breakable": false,
+ "instances": 130
+}

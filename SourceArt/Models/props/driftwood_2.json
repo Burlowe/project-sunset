@@ -1,0 +1,33 @@
+{
+ "id": "driftwood_2",
+ "team": "props",
+ "tris": 1212,
+ "size": [
+  1.32,
+  0.37,
+  0.34
+ ],
+ "min": [
+  -0.66,
+  -0.05,
+  -0.02
+ ],
+ "max": [
+  0.66,
+  0.32,
+  0.32
+ ],
+ "materials": [
+  "Pr_Driftwood"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "driftwood branch, 1.3 m",
+ "breakable": false,
+ "instances": 50
+}

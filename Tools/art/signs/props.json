@@ -1,0 +1,298 @@
+{
+ "pr_stop": {
+  "text": "STOP",
+  "w": 0.75,
+  "h": 0.75,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_speed40": {
+  "text": "SPEED LIMIT 40",
+  "w": 0.6,
+  "h": 0.75,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_speed50": {
+  "text": "SPEED LIMIT 50",
+  "w": 0.6,
+  "h": 0.75,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_noparking": {
+  "text": "NO PARKING ANY TIME",
+  "w": 0.45,
+  "h": 0.6,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_oneway_r": {
+  "text": "ONE WAY",
+  "w": 0.9,
+  "h": 0.3,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_oneway_l": {
+  "text": "ONE WAY",
+  "w": 0.9,
+  "h": 0.3,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_parking": {
+  "text": "PARKING",
+  "w": 0.45,
+  "h": 0.6,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_beach": {
+  "text": "BEACH ACCESS",
+  "w": 0.6,
+  "h": 0.6,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_st_sunset": {
+  "text": "Sunset Drive",
+  "w": 1.1,
+  "h": 0.22,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_st_coralline": {
+  "text": "Coralline Ave",
+  "w": 1.1,
+  "h": 0.22,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_st_flamboyan": {
+  "text": "Flamboyan Ave",
+  "w": 1.1,
+  "h": 0.22,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_st_palmetto": {
+  "text": "Palmetto Ave",
+  "w": 1.1,
+  "h": 0.22,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_st_bayline": {
+  "text": "Bayline Road",
+  "w": 1.1,
+  "h": 0.22,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_st_lighthouse": {
+  "text": "Lighthouse St",
+  "w": 1.1,
+  "h": 0.22,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_st_luna": {
+  "text": "Luna St",
+  "w": 1.1,
+  "h": 0.22,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_st_solstice": {
+  "text": "Solstice Blvd",
+  "w": 1.1,
+  "h": 0.22,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_st_marlin": {
+  "text": "Marlin St",
+  "w": 1.1,
+  "h": 0.22,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_st_northshore": {
+  "text": "Northshore St",
+  "w": 1.1,
+  "h": 0.22,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_st_calleluna": {
+  "text": "Calle Luna",
+  "w": 1.1,
+  "h": 0.22,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_walk": {
+  "text": "walking person",
+  "w": 0.3,
+  "h": 0.3,
+  "style": "finished picture, do not redraw",
+  "lit": true,
+  "drawn": true
+ },
+ "pr_dontwalk": {
+  "text": "raised hand",
+  "w": 0.3,
+  "h": 0.3,
+  "style": "finished picture, do not redraw",
+  "lit": true,
+  "drawn": true
+ },
+ "pr_bill_fuel": {
+  "text": "TIDAL FUEL  Ride the wave",
+  "w": 8,
+  "h": 4,
+  "style": "finished picture, do not redraw",
+  "lit": true,
+  "drawn": true
+ },
+ "pr_bill_club": {
+  "text": "CLUB PULSAR",
+  "w": 8,
+  "h": 4,
+  "style": "finished picture, do not redraw",
+  "lit": true,
+  "drawn": true
+ },
+ "pr_bill_coco": {
+  "text": "COCO FRESCA",
+  "w": 8,
+  "h": 4,
+  "style": "finished picture, do not redraw",
+  "lit": true,
+  "drawn": true
+ },
+ "pr_bill_motors": {
+  "text": "HALCYON MOTORS",
+  "w": 8,
+  "h": 4,
+  "style": "finished picture, do not redraw",
+  "lit": true,
+  "drawn": true
+ },
+ "pr_poster_jazz": {
+  "text": "TEATRO SOL  Noches de Jazz",
+  "w": 1.0,
+  "h": 1.4,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_poster_regatta": {
+  "text": "SANTA VELA REGATTA",
+  "w": 1.0,
+  "h": 1.4,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_poster_market": {
+  "text": "BEACH MARKET every Sunday",
+  "w": 1.0,
+  "h": 1.4,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_poster_mango": {
+  "text": "MANGO SODA",
+  "w": 1.0,
+  "h": 1.4,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_busstop": {
+  "text": "BUS",
+  "w": 0.5,
+  "h": 0.7,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_chalk": {
+  "text": "Cafe Palmera, today's menu",
+  "w": 0.56,
+  "h": 0.86,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_mags": {
+  "text": "magazine covers",
+  "w": 2.0,
+  "h": 1.0,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_news": {
+  "text": "NEWS & MAGAZINES",
+  "w": 1.92,
+  "h": 0.22,
+  "style": "finished picture, do not redraw",
+  "lit": true,
+  "drawn": true
+ },
+ "pr_towel_a": {
+  "text": "striped towel",
+  "w": 1.0,
+  "h": 1.9,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_towel_b": {
+  "text": "sunset towel",
+  "w": 1.0,
+  "h": 1.9,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_banner_a": {
+  "text": "SANTA VELA banner",
+  "w": 0.58,
+  "h": 1.54,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ },
+ "pr_banner_b": {
+  "text": "SUMMER NIGHTS banner",
+  "w": 0.58,
+  "h": 1.54,
+  "style": "finished picture, do not redraw",
+  "lit": false,
+  "drawn": true
+ }
+}

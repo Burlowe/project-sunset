@@ -1,0 +1,214 @@
+{
+ "id": "house_c",
+ "team": "homes",
+ "tris": 104725,
+ "size": [
+  13.47,
+  16.63,
+  8.94
+ ],
+ "min": [
+  -6.56,
+  -8.61,
+  -0.22
+ ],
+ "max": [
+  6.91,
+  8.02,
+  8.72
+ ],
+ "materials": [
+  "Brick_Red",
+  "Concrete_Smooth",
+  "Glass_Window",
+  "Lamp_Warm",
+  "Leaf_Green",
+  "Leaf_Light",
+  "Metal_Dark",
+  "Paint_Blue",
+  "Paint_Butter",
+  "Paint_DeepBlue",
+  "Plank_Grey",
+  "Tin_Grey",
+  "Trim_White"
+ ],
+ "points": {
+  "door": [
+   4.0,
+   -1.75,
+   0.4,
+   0.0
+  ],
+  "car_in": [
+   2.9,
+   5.8,
+   0.03,
+   0.0
+  ],
+  "seat_1": [
+   4.45,
+   -5.75,
+   0.4,
+   0.0
+  ],
+  "back": [
+   -6.2,
+   2.0,
+   0.0,
+   180.0
+  ],
+  "deck": [
+   0.5,
+   5.6,
+   3.18,
+   0.0
+  ],
+  "stairs": [
+   -5.8,
+   -0.4,
+   0.0,
+   -90.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    4.5,
+    -5.0,
+    2.3
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 480,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    4.5,
+    -1.75,
+    4.95
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 420,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    3.336,
+    -2.88,
+    2.329
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 520,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    2.952,
+    5.8,
+    2.598
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 450,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    -5.52,
+    1.2,
+    2.33
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 350,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [
+  {
+   "mesh": "pool_chair",
+   "p": [
+    0.4,
+    5.2,
+    3.18
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "pool_chair",
+   "p": [
+    0.4,
+    6.5,
+    3.18
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  }
+ ],
+ "glass": false,
+ "problems": []
+}

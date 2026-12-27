@@ -1,0 +1,36 @@
+{
+ "id": "signal_ped",
+ "team": "props",
+ "tris": 472,
+ "size": [
+  0.54,
+  0.4,
+  0.78
+ ],
+ "min": [
+  -0.11,
+  -0.2,
+  -0.39
+ ],
+ "max": [
+  0.42,
+  0.2,
+  0.39
+ ],
+ "materials": [
+  "Metal_Grey",
+  "Plastic_Black",
+  "Signal_DontWalk",
+  "Signal_Walk"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "pedestrian signal, front to +X, origin on the pole axis; faces Signal_DontWalk (upper) and Signal_Walk (lower)",
+ "breakable": true,
+ "instances": 60
+}

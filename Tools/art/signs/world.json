@@ -1,0 +1,26 @@
+{
+ "wo_pier": {
+  "text": "SANTA VELA PIER",
+  "sub": "",
+  "w": 6.4,
+  "h": 0.62,
+  "style": "painted, white art deco capitals on aqua with a thin coral line",
+  "lit": true
+ },
+ "wo_luna": {
+  "text": "CALLE LUNA",
+  "sub": "",
+  "w": 5.1,
+  "h": 0.74,
+  "style": "lightbox navy background with cream letters and gold border",
+  "lit": true
+ },
+ "wo_busad": {
+  "text": "VELA BEACH",
+  "sub": "SUN  SALT  MUSIC",
+  "w": 0.84,
+  "h": 1.68,
+  "style": "poster, sunset gradient from coral to violet with a black palm silhouette and a big pale sun, cream capitals",
+  "lit": true
+ }
+}

@@ -1,0 +1,331 @@
+{
+ "Teo": {
+  "mesh": "/Game/Sunset/Characters/Teo/SKM_Teo",
+  "tags": [
+   "male",
+   "player",
+   "named"
+  ],
+  "scale": 1.0,
+  "name": "Teo Varga"
+ },
+ "Teo_Street": {
+  "mesh": "/Game/Sunset/Characters/Teo_Street/SKM_Teo_Street",
+  "tags": [
+   "male",
+   "player",
+   "named",
+   "outfit"
+  ],
+  "scale": 1.0,
+  "name": "Teo Varga"
+ },
+ "Teo_Beach": {
+  "mesh": "/Game/Sunset/Characters/Teo_Beach/SKM_Teo_Beach",
+  "tags": [
+   "male",
+   "player",
+   "named",
+   "outfit"
+  ],
+  "scale": 1.0,
+  "name": "Teo Varga"
+ },
+ "Teo_Racer": {
+  "mesh": "/Game/Sunset/Characters/Teo_Racer/SKM_Teo_Racer",
+  "tags": [
+   "male",
+   "player",
+   "named",
+   "outfit"
+  ],
+  "scale": 1.0,
+  "name": "Teo Varga"
+ },
+ "Teo_Suit": {
+  "mesh": "/Game/Sunset/Characters/Teo_Suit/SKM_Teo_Suit",
+  "tags": [
+   "male",
+   "player",
+   "named",
+   "outfit"
+  ],
+  "scale": 1.0,
+  "name": "Teo Varga"
+ },
+ "Lola": {
+  "mesh": "/Game/Sunset/Characters/Lola/SKM_Lola",
+  "tags": [
+   "female",
+   "named"
+  ],
+  "scale": 1.0,
+  "name": "Lola Quintero"
+ },
+ "Nina": {
+  "mesh": "/Game/Sunset/Characters/Nina/SKM_Nina",
+  "tags": [
+   "female",
+   "named"
+  ],
+  "scale": 1.0,
+  "name": "Nina Sol"
+ },
+ "Dex": {
+  "mesh": "/Game/Sunset/Characters/Dex/SKM_Dex",
+  "tags": [
+   "male",
+   "named"
+  ],
+  "scale": 1.0,
+  "name": "Dex Monroe"
+ },
+ "Ruiz": {
+  "mesh": "/Game/Sunset/Characters/Ruiz/SKM_Ruiz",
+  "tags": [
+   "male",
+   "named"
+  ],
+  "scale": 1.0,
+  "name": "Kaptan Ruiz"
+ },
+ "Hale": {
+  "mesh": "/Game/Sunset/Characters/Hale/SKM_Hale",
+  "tags": [
+   "male",
+   "police",
+   "named"
+  ],
+  "scale": 1.0,
+  "name": "Komiser Hale"
+ },
+ "Crane": {
+  "mesh": "/Game/Sunset/Characters/Crane/SKM_Crane",
+  "tags": [
+   "male",
+   "named"
+  ],
+  "scale": 1.0,
+  "name": "Viktor Crane"
+ },
+ "Benny": {
+  "mesh": "/Game/Sunset/Characters/Benny/SKM_Benny",
+  "tags": [
+   "male",
+   "named"
+  ],
+  "scale": 1.0,
+  "name": "Benny Ortega"
+ },
+ "Sorel": {
+  "mesh": "/Game/Sunset/Characters/Sorel/SKM_Sorel",
+  "tags": [
+   "female",
+   "named"
+  ],
+  "scale": 1.0,
+  "name": "Sorel"
+ },
+ "Police_M": {
+  "mesh": "/Game/Sunset/Characters/Police_M/SKM_Police_M",
+  "tags": [
+   "male",
+   "police"
+  ],
+  "scale": 1.0,
+  "name": "Polis memuru"
+ },
+ "Police_F": {
+  "mesh": "/Game/Sunset/Characters/Police_F/SKM_Police_F",
+  "tags": [
+   "female",
+   "police"
+  ],
+  "scale": 1.0,
+  "name": "Polis memuru"
+ },
+ "Thug_A": {
+  "mesh": "/Game/Sunset/Characters/Thug_A/SKM_Thug_A",
+  "tags": [
+   "male",
+   "thug"
+  ],
+  "scale": 1.0,
+  "name": "Haydut"
+ },
+ "Thug_B": {
+  "mesh": "/Game/Sunset/Characters/Thug_B/SKM_Thug_B",
+  "tags": [
+   "male",
+   "thug"
+  ],
+  "scale": 1.0,
+  "name": "Haydut"
+ },
+ "Town_01": {
+  "mesh": "/Game/Sunset/Characters/Town_01/SKM_Town_01",
+  "tags": [
+   "female",
+   "tourist"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_02": {
+  "mesh": "/Game/Sunset/Characters/Town_02/SKM_Town_02",
+  "tags": [
+   "female",
+   "tourist"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_03": {
+  "mesh": "/Game/Sunset/Characters/Town_03/SKM_Town_03",
+  "tags": [
+   "male",
+   "beach"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_04": {
+  "mesh": "/Game/Sunset/Characters/Town_04/SKM_Town_04",
+  "tags": [
+   "male",
+   "tourist"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_05": {
+  "mesh": "/Game/Sunset/Characters/Town_05/SKM_Town_05",
+  "tags": [
+   "female",
+   "city",
+   "old"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_06": {
+  "mesh": "/Game/Sunset/Characters/Town_06/SKM_Town_06",
+  "tags": [
+   "male",
+   "sport"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_07": {
+  "mesh": "/Game/Sunset/Characters/Town_07/SKM_Town_07",
+  "tags": [
+   "female",
+   "city"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_08": {
+  "mesh": "/Game/Sunset/Characters/Town_08/SKM_Town_08",
+  "tags": [
+   "male",
+   "city"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_09": {
+  "mesh": "/Game/Sunset/Characters/Town_09/SKM_Town_09",
+  "tags": [
+   "female",
+   "city"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_10": {
+  "mesh": "/Game/Sunset/Characters/Town_10/SKM_Town_10",
+  "tags": [
+   "male",
+   "beach",
+   "old"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_11": {
+  "mesh": "/Game/Sunset/Characters/Town_11/SKM_Town_11",
+  "tags": [
+   "female",
+   "sport"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_12": {
+  "mesh": "/Game/Sunset/Characters/Town_12/SKM_Town_12",
+  "tags": [
+   "male",
+   "worker"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_13": {
+  "mesh": "/Game/Sunset/Characters/Town_13/SKM_Town_13",
+  "tags": [
+   "female",
+   "beach"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_14": {
+  "mesh": "/Game/Sunset/Characters/Town_14/SKM_Town_14",
+  "tags": [
+   "male",
+   "city"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_15": {
+  "mesh": "/Game/Sunset/Characters/Town_15/SKM_Town_15",
+  "tags": [
+   "female",
+   "tourist",
+   "old"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_16": {
+  "mesh": "/Game/Sunset/Characters/Town_16/SKM_Town_16",
+  "tags": [
+   "female",
+   "city"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_17": {
+  "mesh": "/Game/Sunset/Characters/Town_17/SKM_Town_17",
+  "tags": [
+   "male",
+   "city"
+  ],
+  "scale": 1.0,
+  "name": ""
+ },
+ "Town_18": {
+  "mesh": "/Game/Sunset/Characters/Town_18/SKM_Town_18",
+  "tags": [
+   "male",
+   "waiter",
+   "old"
+  ],
+  "scale": 1.0,
+  "name": ""
+ }
+}

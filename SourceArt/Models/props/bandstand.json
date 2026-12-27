@@ -1,0 +1,78 @@
+{
+ "id": "bandstand",
+ "team": "props",
+ "tris": 78838,
+ "size": [
+  10.55,
+  9.26,
+  9.25
+ ],
+ "min": [
+  -4.63,
+  -4.63,
+  -0.0
+ ],
+ "max": [
+  5.92,
+  4.63,
+  9.25
+ ],
+ "materials": [
+  "Brick_White",
+  "Concrete_White",
+  "Lamp_Warm",
+  "Metal_Teal",
+  "Plastic_Black",
+  "Trim_Brass",
+  "Trim_White",
+  "Wood_Deck",
+  "Wood_White"
+ ],
+ "points": {
+  "stage": [
+   0.0,
+   0.0,
+   0.85,
+   0.0
+  ],
+  "door": [
+   6.4,
+   0.0,
+   0.0,
+   180.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    0.0,
+    0.0,
+    4.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 3600,
+   "color": "ffcf94",
+   "radius": 11,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "mesh",
+ "what": "bandstand for the park, 9 m, eight columns, steps to +X, strings of lights",
+ "breakable": false,
+ "instances": 1
+}

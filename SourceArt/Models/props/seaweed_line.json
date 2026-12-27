@@ -1,0 +1,33 @@
+{
+ "id": "seaweed_line",
+ "team": "props",
+ "tris": 29160,
+ "size": [
+  1.46,
+  4.24,
+  0.16
+ ],
+ "min": [
+  -0.74,
+  -2.09,
+  -0.05
+ ],
+ "max": [
+  0.71,
+  2.15,
+  0.11
+ ],
+ "materials": [
+  "Foliage_Blade"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "none",
+ "what": "line of washed-up seaweed, 4 m along Y",
+ "breakable": false,
+ "instances": 90
+}

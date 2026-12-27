@@ -1,0 +1,35 @@
+{
+ "id": "palm_coco_c",
+ "team": "props",
+ "tris": 98508,
+ "size": [
+  8.51,
+  9.06,
+  15.93
+ ],
+ "min": [
+  -3.75,
+  -4.65,
+  -0.04
+ ],
+ "max": [
+  4.76,
+  4.41,
+  15.9
+ ],
+ "materials": [
+  "Bark_Coco",
+  "Foliage_Palm",
+  "Palm_Fibre"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "hull",
+ "what": "coconut palm, 12 m, tall and nearly straight",
+ "breakable": false,
+ "instances": 45
+}

@@ -1,0 +1,92 @@
+{
+ "id": "lamp_road_double",
+ "team": "props",
+ "tris": 3726,
+ "size": [
+  4.32,
+  0.48,
+  8.13
+ ],
+ "min": [
+  -2.16,
+  -0.24,
+  0.0
+ ],
+ "max": [
+  2.16,
+  0.24,
+  8.13
+ ],
+ "materials": [
+  "Lamp_Warm",
+  "Metal_Teal",
+  "Plastic_Grey",
+  "Pr_CreamPaint",
+  "Trim_Aluminium",
+  "Trim_Brass"
+ ],
+ "points": {
+  "banner": [
+   0.0,
+   0.0,
+   4.0,
+   0.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "spot",
+   "p": [
+    1.846,
+    0.0,
+    7.374
+   ],
+   "dir": [
+    0.07,
+    0.0,
+    -0.998
+   ],
+   "lumens": 4200,
+   "color": "ffcf94",
+   "radius": 19,
+   "cone": 72,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "spot",
+   "p": [
+    -1.846,
+    -0.0,
+    7.374
+   ],
+   "dir": [
+    -0.07,
+    -0.0,
+    -0.998
+   ],
+   "lumens": 4200,
+   "color": "ffcf94",
+   "radius": 19,
+   "cone": 72,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "street lamp with two arms along +-X, 8 m (coast road median)",
+ "breakable": true,
+ "instances": 45
+}

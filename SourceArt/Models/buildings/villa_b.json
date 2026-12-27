@@ -1,0 +1,165 @@
+{
+ "id": "villa_b",
+ "team": "homes",
+ "tris": 201014,
+ "size": [
+  20.13,
+  20.99,
+  12.55
+ ],
+ "min": [
+  -10.3,
+  -10.58,
+  -0.21
+ ],
+ "max": [
+  9.83,
+  10.41,
+  12.33
+ ],
+ "materials": [
+  "Clay_A",
+  "Clay_B",
+  "Flower_Magenta",
+  "Glass_Window",
+  "Lamp_Warm",
+  "Leaf_Green",
+  "Leaf_Light",
+  "Metal_Dark",
+  "Paint_Shutter",
+  "Stone_Cream",
+  "Stucco_Butter",
+  "Tiles_Luna",
+  "Timber_Dark",
+  "Water_Pool"
+ ],
+ "points": {
+  "door": [
+   0.55,
+   -0.6,
+   0.32,
+   0.0
+  ],
+  "car_in": [
+   4.8,
+   7.8,
+   0.04,
+   0.0
+  ],
+  "terrace": [
+   1.9,
+   -0.2,
+   3.77,
+   0.0
+  ],
+  "back": [
+   -9.6,
+   0.0,
+   0.32,
+   180.0
+  ],
+  "tower": [
+   1.8,
+   -7.4,
+   8.2,
+   0.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    1.9,
+    -0.15,
+    2.7
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 800,
+   "color": "ffc07a",
+   "radius": 8,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    1.1,
+    -7.4,
+    9.35
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 600,
+   "color": "ffc07a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    4.536,
+    5.76,
+    2.029
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 420,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    -9.32,
+    -0.4,
+    2.3
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 450,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": true,
+ "problems": []
+}

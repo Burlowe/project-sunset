@@ -1,0 +1,386 @@
+{
+ "id": "gas_station",
+ "team": "services",
+ "tris": 68714,
+ "size": [
+  27.76,
+  29.65,
+  8.93
+ ],
+ "min": [
+  -13.4,
+  -14.85,
+  -0.29
+ ],
+ "max": [
+  14.36,
+  14.8,
+  8.65
+ ],
+ "materials": [
+  "Concrete_Slab",
+  "Glass_Clear",
+  "Glass_Store",
+  "Glass_Window",
+  "Lamp_Inside",
+  "Lamp_Warm",
+  "Neon_Orange",
+  "Roof_Gravel",
+  "Stone_Honey",
+  "Stucco_Teal",
+  "Stucco_White",
+  "Svc_Atlas",
+  "Svc_Lit",
+  "Tile_Teal",
+  "Tile_White",
+  "Trim_Chrome"
+ ],
+ "points": {
+  "pump_1": [
+   4.8,
+   -3.5,
+   0.02,
+   90.0
+  ],
+  "pump_2": [
+   4.8,
+   3.5,
+   0.02,
+   90.0
+  ],
+  "pump_3": [
+   7.4,
+   -3.5,
+   0.02,
+   90.0
+  ],
+  "pump_4": [
+   7.4,
+   3.5,
+   0.02,
+   90.0
+  ],
+  "wash_in": [
+   -13.4,
+   10.1,
+   0.0,
+   0.0
+  ],
+  "wash_out": [
+   -1.6,
+   10.1,
+   0.0,
+   0.0
+  ],
+  "clerk": [
+   -9.65,
+   2.0,
+   0.024,
+   0.0
+  ],
+  "counter": [
+   -7.95,
+   2.0,
+   0.024,
+   180.0
+  ],
+  "customer": [
+   -7.95,
+   2.0,
+   0.024,
+   180.0
+  ],
+  "door": [
+   -4.8,
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "fridge": [
+   -9.4,
+   -8.2,
+   0.024,
+   180.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "spot",
+   "p": [
+    4.4,
+    -3.6,
+    5.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 780,
+   "color": "fff0d8",
+   "radius": 11,
+   "cone": 65,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "spot",
+   "p": [
+    4.4,
+    3.6,
+    5.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 780,
+   "color": "fff0d8",
+   "radius": 11,
+   "cone": 65,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "spot",
+   "p": [
+    8.2,
+    -3.6,
+    5.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 780,
+   "color": "fff0d8",
+   "radius": 11,
+   "cone": 65,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "spot",
+   "p": [
+    8.2,
+    3.6,
+    5.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 780,
+   "color": "fff0d8",
+   "radius": 11,
+   "cone": 65,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    -8.5,
+    10.1,
+    3.2
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 450,
+   "color": "dcecff",
+   "radius": 7,
+   "cone": 80,
+   "size": [
+    5,
+    2
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    -7.4,
+    -9.6,
+    2.94
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 570,
+   "color": "fff0dc",
+   "radius": 6,
+   "cone": 80,
+   "size": [
+    0.6,
+    1.2
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    -7.4,
+    -5.6,
+    2.94
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 570,
+   "color": "fff0dc",
+   "radius": 6,
+   "cone": 80,
+   "size": [
+    0.6,
+    1.2
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    -7.4,
+    -1.6,
+    2.94
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 510,
+   "color": "fff0dc",
+   "radius": 6,
+   "cone": 80,
+   "size": [
+    0.6,
+    1.2
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    -7.6,
+    2.4,
+    2.94
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 510,
+   "color": "fff0dc",
+   "radius": 6,
+   "cone": 80,
+   "size": [
+    0.6,
+    1.2
+   ],
+   "night": false,
+   "flicker": 0.0
+  }
+ ],
+ "props": [
+  {
+   "mesh": "trash_bin",
+   "p": [
+    2.9,
+    0.0,
+    0.17
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "trash_bin",
+   "p": [
+    9.3,
+    0.0,
+    0.17
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "vending_soda",
+   "p": [
+    -5.26,
+    4.3,
+    0.015
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "newspaper_box",
+   "p": [
+    -5.28,
+    -3.45,
+    0.015
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "dumpster",
+   "p": [
+    -11.2,
+    -13.45,
+    0.0
+   ],
+   "yaw": -90.0,
+   "scale": 1.0
+  }
+ ],
+ "glass": true,
+ "problems": [],
+ "rooms": [
+  {
+   "name": "shop",
+   "min": [
+    -10.9,
+    -12.1,
+    0
+   ],
+   "max": [
+    -6.1,
+    4.9,
+    3.0
+   ],
+   "ev_day": 9.0,
+   "ev_night": 2.2
+  }
+ ]
+}

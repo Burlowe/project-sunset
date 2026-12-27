@@ -1,0 +1,35 @@
+{
+ "id": "flowers_pink",
+ "team": "props",
+ "tris": 7892,
+ "size": [
+  0.7,
+  0.71,
+  0.29
+ ],
+ "min": [
+  -0.34,
+  -0.37,
+  -0.01
+ ],
+ "max": [
+  0.36,
+  0.34,
+  0.29
+ ],
+ "materials": [
+  "Foliage_Blade",
+  "Foliage_Broad",
+  "Foliage_Petal"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "none",
+ "what": "periwinkle, pink and white, bed of 70 cm",
+ "breakable": false,
+ "instances": 260
+}

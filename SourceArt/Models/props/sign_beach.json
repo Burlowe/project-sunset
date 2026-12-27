@@ -1,0 +1,35 @@
+{
+ "id": "sign_beach",
+ "team": "props",
+ "tris": 518,
+ "size": [
+  0.26,
+  0.6,
+  2.55
+ ],
+ "min": [
+  -0.13,
+  -0.3,
+  0.0
+ ],
+ "max": [
+  0.13,
+  0.3,
+  2.55
+ ],
+ "materials": [
+  "Concrete_Smooth",
+  "Sign_PrBeach",
+  "Trim_Aluminium"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "beach access",
+ "breakable": true,
+ "instances": 10
+}

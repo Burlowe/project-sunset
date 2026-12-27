@@ -1,0 +1,315 @@
+{
+ "id": "dealer_halcyon",
+ "team": "services",
+ "tris": 54979,
+ "size": [
+  26.08,
+  38.1,
+  13.54
+ ],
+ "min": [
+  -12.63,
+  -19.05,
+  -0.29
+ ],
+ "max": [
+  13.45,
+  19.05,
+  13.26
+ ],
+ "materials": [
+  "Concrete_Slab",
+  "Concrete_White",
+  "Glass_Office",
+  "Glass_Store",
+  "Glass_Window",
+  "Lamp_Inside",
+  "Lamp_Warm",
+  "Neon_Orange",
+  "Plaster_White",
+  "Roof_Gravel",
+  "Stone_Honey",
+  "Stucco_Coral",
+  "Stucco_White",
+  "Svc_Atlas",
+  "Svc_Lit",
+  "Terrazzo_White",
+  "Trim_Brass",
+  "Trim_Chrome",
+  "Wood_Teak"
+ ],
+ "points": {
+  "plate_1": [
+   5.3,
+   6.9,
+   0.102,
+   158.0
+  ],
+  "plate_2": [
+   4.5,
+   14.1,
+   0.102,
+   205.0
+  ],
+  "plate_3": [
+   5.3,
+   -6.9,
+   0.102,
+   202.0
+  ],
+  "plate_4": [
+   4.5,
+   -14.1,
+   0.102,
+   155.0
+  ],
+  "counter": [
+   0.3,
+   0.0,
+   0.024,
+   180.0
+  ],
+  "customer": [
+   0.3,
+   0.0,
+   0.024,
+   180.0
+  ],
+  "clerk": [
+   -1.9,
+   0.4,
+   0.024,
+   0.0
+  ],
+  "door": [
+   12.6,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "car_out": [
+   14.5,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "seat_1": [
+   -3.1,
+   -9.1,
+   0.42,
+   20.0
+  ],
+  "seat_2": [
+   -2.9,
+   8.8,
+   0.8,
+   180.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "spot",
+   "p": [
+    5.5,
+    6.9,
+    4.7
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 798,
+   "color": "fff0dc",
+   "radius": 9,
+   "cone": 52,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "spot",
+   "p": [
+    4.7,
+    14.1,
+    4.7
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 798,
+   "color": "fff0dc",
+   "radius": 9,
+   "cone": 52,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "spot",
+   "p": [
+    5.5,
+    -6.9,
+    4.7
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 798,
+   "color": "fff0dc",
+   "radius": 9,
+   "cone": 52,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "spot",
+   "p": [
+    4.7,
+    -14.1,
+    4.7
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 798,
+   "color": "fff0dc",
+   "radius": 9,
+   "cone": 52,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    -0.7,
+    0.0,
+    2.75
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 418,
+   "color": "ffd7a0",
+   "radius": 9,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    -1.6,
+    -10.2,
+    4.6
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 418,
+   "color": "ffe0b4",
+   "radius": 9,
+   "cone": 80,
+   "size": [
+    2,
+    6
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    -1.6,
+    10.2,
+    4.6
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 418,
+   "color": "ffe0b4",
+   "radius": 9,
+   "cone": 80,
+   "size": [
+    2,
+    6
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    11.4,
+    0.0,
+    3.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 133,
+   "color": "ffd7a0",
+   "radius": 6,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": true,
+ "problems": [],
+ "rooms": [
+  {
+   "name": "showroom",
+   "min": [
+    -4.1,
+    -17.2,
+    0
+   ],
+   "max": [
+    10.0,
+    17.2,
+    7.2
+   ],
+   "ev_day": 9.8,
+   "ev_night": 2.2
+  }
+ ]
+}

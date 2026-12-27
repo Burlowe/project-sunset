@@ -1,0 +1,36 @@
+{
+ "id": "garden_hose",
+ "team": "props",
+ "tris": 6980,
+ "size": [
+  0.93,
+  0.84,
+  1.05
+ ],
+ "min": [
+  0.0,
+  -0.54,
+  -0.0
+ ],
+ "max": [
+  0.93,
+  0.3,
+  1.05
+ ],
+ "materials": [
+  "Metal_Dark",
+  "Pr_HoseGreen",
+  "Trim_Brass",
+  "Trim_Red"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "garden hose on a wall reel (wall = plane x = 0), end lies on the ground",
+ "breakable": false,
+ "instances": 30
+}

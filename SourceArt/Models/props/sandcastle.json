@@ -1,0 +1,39 @@
+{
+ "id": "sandcastle",
+ "team": "props",
+ "tris": 7056,
+ "size": [
+  1.66,
+  1.39,
+  0.74
+ ],
+ "min": [
+  -0.66,
+  -0.66,
+  -0.02
+ ],
+ "max": [
+  1.0,
+  0.73,
+  0.72
+ ],
+ "materials": [
+  "Plastic_Red",
+  "Plastic_Yellow",
+  "Pr_SandWet",
+  "Pr_Shell",
+  "Pr_Teak",
+  "Pr_TeakDark",
+  "Trim_Red"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "sandcastle with four towers, shells and a paper flag, 1.1 m",
+ "breakable": true,
+ "instances": 14
+}

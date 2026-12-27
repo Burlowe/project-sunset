@@ -1,0 +1,113 @@
+{
+ "id": "lighthouse",
+ "team": "homes",
+ "tris": 32184,
+ "size": [
+  9.23,
+  8.84,
+  26.78
+ ],
+ "min": [
+  -4.42,
+  -4.42,
+  0.0
+ ],
+ "max": [
+  4.81,
+  4.42,
+  26.78
+ ],
+ "materials": [
+  "Brass_Old",
+  "Glass_Clear",
+  "Glass_Frosted",
+  "Glass_Window",
+  "Lamp_Beacon",
+  "Lamp_Warm",
+  "Leaf_Green",
+  "Metal_Dark",
+  "Paint_Red",
+  "Rock_Coral",
+  "Sign_Homes",
+  "Stone_Cream",
+  "StuccoOld_Red",
+  "StuccoOld_White"
+ ],
+ "points": {
+  "door": [
+   4.35,
+   0.0,
+   0.38,
+   0.0
+  ],
+  "beam": [
+   0.0,
+   0.0,
+   23.245,
+   0.0
+  ],
+  "gallery": [
+   2.22,
+   0.0,
+   20.88,
+   0.0
+  ],
+  "view": [
+   4.3,
+   -2.6,
+   0.22,
+   -30.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    4.27,
+    -0.79,
+    2.33
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 520,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    0.0,
+    0.0,
+    23.245
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1800,
+   "color": "ffe2a8",
+   "radius": 14,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": true,
+ "problems": []
+}

@@ -1,0 +1,293 @@
+{
+ "id": "warehouse",
+ "team": "services",
+ "tris": 39831,
+ "size": [
+  23.81,
+  31.2,
+  10.99
+ ],
+ "min": [
+  -11.86,
+  -15.6,
+  -0.29
+ ],
+ "max": [
+  11.95,
+  15.6,
+  10.7
+ ],
+ "materials": [
+  "Concrete_Wall",
+  "Corrugated_Cream",
+  "Glass_Window",
+  "Lamp_Inside",
+  "Metal_Corrugated",
+  "Metal_Rust",
+  "Neon_Green",
+  "Neon_Red",
+  "Svc_Atlas",
+  "Svc_Mural_A",
+  "Svc_Mural_C",
+  "Trim_Chrome"
+ ],
+ "points": {
+  "door": [
+   10.2,
+   12.45,
+   0.0,
+   0.0
+  ],
+  "dock_1": [
+   10.8,
+   2.8,
+   0.0,
+   180.0
+  ],
+  "dock_2": [
+   10.8,
+   -1.8,
+   0.0,
+   180.0
+  ],
+  "dock_3": [
+   10.8,
+   -6.4,
+   0.0,
+   180.0
+  ],
+  "gate": [
+   10.8,
+   8.4,
+   0.0,
+   180.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "spot",
+   "p": [
+    9.95,
+    -6.4,
+    4.7
+   ],
+   "dir": [
+    -0.243,
+    0.0,
+    -0.97
+   ],
+   "lumens": 378,
+   "color": "ffd49a",
+   "radius": 6,
+   "cone": 62,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0
+  },
+  {
+   "kind": "spot",
+   "p": [
+    9.95,
+    2.8,
+    4.7
+   ],
+   "dir": [
+    -0.243,
+    0.0,
+    -0.97
+   ],
+   "lumens": 378,
+   "color": "ffd49a",
+   "radius": 6,
+   "cone": 62,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0
+  },
+  {
+   "kind": "spot",
+   "p": [
+    9.95,
+    8.4,
+    4.75
+   ],
+   "dir": [
+    -0.243,
+    0.0,
+    -0.97
+   ],
+   "lumens": 378,
+   "color": "ffd49a",
+   "radius": 6,
+   "cone": 62,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    6.6,
+    -1.8,
+    4.28
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 546,
+   "color": "fff0dc",
+   "radius": 6,
+   "cone": 80,
+   "size": [
+    0.25,
+    2.4
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    6.8,
+    8.4,
+    4.28
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 630,
+   "color": "fff0dc",
+   "radius": 6,
+   "cone": 80,
+   "size": [
+    0.25,
+    2.4
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    0.4,
+    15.6,
+    6.0
+   ],
+   "dir": [
+    0.0,
+    -0.447,
+    -0.894
+   ],
+   "lumens": 630,
+   "color": "ffdcae",
+   "radius": 9,
+   "cone": 80,
+   "size": [
+    9,
+    0.3
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    0.8,
+    -15.6,
+    6.0
+   ],
+   "dir": [
+    0.0,
+    0.447,
+    -0.894
+   ],
+   "lumens": 630,
+   "color": "ffdcae",
+   "radius": 9,
+   "cone": 80,
+   "size": [
+    9,
+    0.3
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [
+  {
+   "mesh": "oil_drum",
+   "p": [
+    -11.1,
+    12.3,
+    0.0
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "oil_drum",
+   "p": [
+    -11.1,
+    12.96,
+    0.0
+   ],
+   "yaw": 40.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "oil_drum",
+   "p": [
+    -11.1,
+    13.62,
+    0.0
+   ],
+   "yaw": 80.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "dumpster",
+   "p": [
+    -11.45,
+    -11.8,
+    0.0
+   ],
+   "yaw": 180.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "oil_drum",
+   "p": [
+    9.8,
+    13.6,
+    0.0
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "oil_drum",
+   "p": [
+    10.5,
+    13.75,
+    0.0
+   ],
+   "yaw": 50.0,
+   "scale": 1.0
+  }
+ ],
+ "glass": false,
+ "problems": []
+}

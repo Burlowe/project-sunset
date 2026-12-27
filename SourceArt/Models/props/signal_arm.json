@@ -1,0 +1,53 @@
+{
+ "id": "signal_arm",
+ "team": "props",
+ "tris": 624,
+ "size": [
+  7.17,
+  0.25,
+  0.73
+ ],
+ "min": [
+  -0.12,
+  -0.12,
+  -0.17
+ ],
+ "max": [
+  7.04,
+  0.12,
+  0.56
+ ],
+ "materials": [
+  "Metal_Grey",
+  "Trim_Aluminium"
+ ],
+ "points": {
+  "head_1": [
+   6.5,
+   0.0,
+   0.298,
+   0.0
+  ],
+  "head_2": [
+   3.3,
+   0.0,
+   0.216,
+   0.0
+  ],
+  "plate": [
+   1.9,
+   0.0,
+   -0.139,
+   0.0
+  ]
+ },
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "mast arm, 7 m along +X, origin on the pole axis; points head_1 (6.5 m), head_2 (3.3 m), plate (street name)",
+ "breakable": false,
+ "instances": 33
+}

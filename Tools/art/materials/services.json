@@ -1,0 +1,113 @@
+{
+ "_doc": "Services team. Svc_Atlas and Svc_Lit take explicit 0..1 UVs into pictures drawn by Tools/art/services/atlas.py (no tiling, no box projection, please no macro variation or world UVs).",
+ "Svc_Atlas": {
+  "tex": "svc_atlas",
+  "color": "ffffff",
+  "tile": 1,
+  "rough": 0.5,
+  "atlas": true,
+  "normal": 0.12
+ },
+ "Svc_Lit": {
+  "kind": "sign",
+  "tex": "svc_lit",
+  "color": "ffffff",
+  "tile": 1,
+  "rough": 0.3,
+  "atlas": true,
+  "night": false,
+  "emit": 3,
+  "wear": 0
+ },
+ "Svc_Mural_A": {
+  "tex": "svc_mural_a",
+  "color": "ffffff",
+  "tile": 1,
+  "rough": 0.85,
+  "atlas": true,
+  "wear": 0.2,
+  "normal": 0.35
+ },
+ "Svc_Mural_B": {
+  "tex": "svc_mural_b",
+  "color": "ffffff",
+  "tile": 1,
+  "rough": 0.85,
+  "atlas": true,
+  "wear": 0.2,
+  "normal": 0.35
+ },
+ "Tile_Red": {
+  "tex": "tile_white",
+  "color": "b3343a",
+  "tile": 1.2,
+  "rough": [
+   0.08,
+   0.25
+  ]
+ },
+ "Tile_Teal": {
+  "tex": "tile_white",
+  "color": "3f9a98",
+  "tile": 1.2,
+  "rough": [
+   0.08,
+   0.25
+  ]
+ },
+ "Metal_Cream": {
+  "tex": "metal_painted",
+  "color": "e6d9ba",
+  "tile": 2,
+  "rough": [
+   0.35,
+   0.65
+  ]
+ },
+ "Corrugated_Cream": {
+  "tex": "metal_painted",
+  "color": "d9cfb4",
+  "tile": 2,
+  "rough": [
+   0.4,
+   0.7
+  ]
+ },
+ "Corrugated_Blue": {
+  "tex": "metal_painted",
+  "color": "5f86a0",
+  "tile": 2,
+  "rough": [
+   0.4,
+   0.7
+  ]
+ },
+ "Stone_Honey": {
+  "tex": "rock_coral",
+  "color": "e6c79a",
+  "tile": 2,
+  "rough": [
+   0.8,
+   0.98
+  ]
+ },
+ "Svc_Mural_C": {
+  "tex": "svc_mural_c",
+  "color": "ffffff",
+  "tile": 1,
+  "rough": 0.85,
+  "atlas": true,
+  "wear": 0.2,
+  "normal": 0.35
+ },
+ "Floor_Polished": {
+  "tex": "concrete_smooth",
+  "color": "f3efe6",
+  "tile": 3,
+  "rough": [
+   0.13,
+   0.3
+  ],
+  "indoor": true
+ }
+}

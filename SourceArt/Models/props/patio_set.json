@@ -1,0 +1,36 @@
+{
+ "id": "patio_set",
+ "team": "props",
+ "tris": 5126,
+ "size": [
+  2.3,
+  2.3,
+  0.94
+ ],
+ "min": [
+  -1.15,
+  -1.15,
+  -0.0
+ ],
+ "max": [
+  1.15,
+  1.15,
+  0.94
+ ],
+ "materials": [
+  "Fabric_Teal",
+  "Metal_White",
+  "Plastic_Black",
+  "Trim_Coral"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "mesh",
+ "what": "round table with four chairs, 2.2 m",
+ "breakable": true,
+ "instances": 40
+}

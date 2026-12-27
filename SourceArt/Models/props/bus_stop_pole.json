@@ -1,0 +1,37 @@
+{
+ "id": "bus_stop_pole",
+ "team": "props",
+ "tris": 476,
+ "size": [
+  0.26,
+  0.74,
+  2.95
+ ],
+ "min": [
+  -0.13,
+  -0.17,
+  0.0
+ ],
+ "max": [
+  0.13,
+  0.57,
+  2.95
+ ],
+ "materials": [
+  "Concrete_Smooth",
+  "Metal_Blue",
+  "Metal_Dark",
+  "Sign_PrBusstop",
+  "Sign_PrPosterRegatta"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "bus stop pole with flag and timetable, 2.9 m; flag points to +Y",
+ "breakable": true,
+ "instances": 14
+}

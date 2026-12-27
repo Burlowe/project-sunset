@@ -1,0 +1,6 @@
+# the real first start: curtain, then the main menu with its flights over the town (-SunsetMenuStart)
+quality 2
+shot curtain
+run menu 40
+shot menu
+wait 1

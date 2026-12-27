@@ -1,0 +1,45 @@
+{
+ "id": "boat_lift",
+ "team": "homes",
+ "tris": 2408,
+ "size": [
+  5.0,
+  3.73,
+  6.63
+ ],
+ "min": [
+  -2.5,
+  -1.86,
+  -3.6
+ ],
+ "max": [
+  2.5,
+  1.86,
+  3.03
+ ],
+ "materials": [
+  "Fabric_Blue",
+  "Metal_Dark",
+  "Metal_Green",
+  "Metal_Grey",
+  "Metal_Red",
+  "Metal_White",
+  "Pile_Wood",
+  "Trim_Aluminium"
+ ],
+ "points": {
+  "boat": [
+   0.0,
+   0.0,
+   0.72,
+   0.0
+  ]
+ },
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "problems": [
+  "goes 3.60 m below the ground"
+ ],
+ "collision": "mesh"
+}

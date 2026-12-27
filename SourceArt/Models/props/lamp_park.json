@@ -1,0 +1,58 @@
+{
+ "id": "lamp_park",
+ "team": "props",
+ "tris": 2288,
+ "size": [
+  0.44,
+  0.53,
+  3.93
+ ],
+ "min": [
+  -0.22,
+  -0.27,
+  0.0
+ ],
+ "max": [
+  0.22,
+  0.27,
+  3.93
+ ],
+ "materials": [
+  "Lamp_Warm",
+  "Metal_Dark"
+ ],
+ "points": {},
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    0.0,
+    0.0,
+    3.32
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1500,
+   "color": "ffc98a",
+   "radius": 10,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "lantern on a fluted post, 3.9 m (promenade, park, piers)",
+ "breakable": true,
+ "instances": 75
+}

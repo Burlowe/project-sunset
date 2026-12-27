@@ -1,0 +1,113 @@
+{
+ "id": "beach_kiosk",
+ "team": "homes",
+ "tris": 26850,
+ "size": [
+  4.24,
+  6.35,
+  5.28
+ ],
+ "min": [
+  -2.29,
+  -3.39,
+  0.0
+ ],
+ "max": [
+  1.95,
+  2.96,
+  5.28
+ ],
+ "materials": [
+  "Fruit_Orange",
+  "Lamp_Inside",
+  "Lamp_Warm",
+  "Leaf_Green",
+  "Metal_Dark",
+  "Metal_Teal",
+  "Paint_Butter",
+  "Paint_Coral",
+  "Paint_Mint",
+  "Paint_Pink",
+  "Plank_Grey",
+  "Sign_Homes",
+  "Timber_Teak",
+  "Trim_White"
+ ],
+ "points": {
+  "door": [
+   1.45,
+   0.2,
+   0.14,
+   180.0
+  ],
+  "counter": [
+   1.35,
+   -0.2,
+   0.14,
+   180.0
+  ],
+  "seller": [
+   0.1,
+   -0.1,
+   0.14,
+   0.0
+  ],
+  "back": [
+   -2.25,
+   -0.15,
+   0.0,
+   180.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    -0.45,
+    0.0,
+    2.44
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 620,
+   "color": "ffe0b0",
+   "radius": 6,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    1.5,
+    0.0,
+    2.69
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 320,
+   "color": "ffc98a",
+   "radius": 5,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": false,
+ "problems": []
+}

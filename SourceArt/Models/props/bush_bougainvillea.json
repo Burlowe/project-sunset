@@ -1,0 +1,35 @@
+{
+ "id": "bush_bougainvillea",
+ "team": "props",
+ "tris": 103268,
+ "size": [
+  3.18,
+  3.48,
+  2.16
+ ],
+ "min": [
+  -1.63,
+  -1.68,
+  -0.09
+ ],
+ "max": [
+  1.55,
+  1.8,
+  2.08
+ ],
+ "materials": [
+  "Bark_Tree",
+  "Foliage_Broad",
+  "Foliage_Petal"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "none",
+ "what": "bougainvillea mound, magenta, 2 m",
+ "breakable": false,
+ "instances": 90
+}

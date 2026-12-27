@@ -1,0 +1,35 @@
+{
+ "id": "palm_fan_s",
+ "team": "props",
+ "tris": 25128,
+ "size": [
+  3.87,
+  3.94,
+  4.07
+ ],
+ "min": [
+  -1.91,
+  -1.95,
+  -0.04
+ ],
+ "max": [
+  1.97,
+  1.99,
+  4.03
+ ],
+ "materials": [
+  "Bark_Tree",
+  "Foliage_Palm",
+  "Palm_Fibre"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "hull",
+ "what": "cabbage fan palm, young, 3.5 m",
+ "breakable": false,
+ "instances": 40
+}

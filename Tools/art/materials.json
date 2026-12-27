@@ -1,0 +1,1106 @@
+{
+"_doc": "kind: surface (default), glass_window (opaque, fake room behind, lit at night), glass_tower (mirror facade glass, some lit offices), glass_clear (see-through, own mesh), emissive (always or at night on), sign (0..1 picture, lit at night), water, foliage. tex: SourceArt/ComfyUI/textures/<tex>.png. rough: value or [min, max] driven by the texture. Add team materials in Tools/art/materials/<team>.json, never here.",
+"Stucco_White": {
+"tex": "stucco_fine",
+"color": "f4f1ea",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_Cream": {
+"tex": "stucco_fine",
+"color": "f3e4c3",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_Pink": {
+"tex": "stucco_fine",
+"color": "f2a9b4",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_Flamingo": {
+"tex": "stucco_fine",
+"color": "ef8296",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_Coral": {
+"tex": "stucco_fine",
+"color": "f0866a",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_Peach": {
+"tex": "stucco_fine",
+"color": "f6c09a",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_Butter": {
+"tex": "stucco_fine",
+"color": "f5dc8c",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_Mint": {
+"tex": "stucco_fine",
+"color": "b5e0c8",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_Aqua": {
+"tex": "stucco_fine",
+"color": "86cfd0",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_SkyBlue": {
+"tex": "stucco_fine",
+"color": "a3cbe8",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_Lilac": {
+"tex": "stucco_fine",
+"color": "c9b4dd",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_Terracotta": {
+"tex": "stucco_fine",
+"color": "c9734f",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_Sand": {
+"tex": "stucco_fine",
+"color": "d9c5a0",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_Grey": {
+"tex": "stucco_fine",
+"color": "a9a9a6",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_Charcoal": {
+"tex": "stucco_fine",
+"color": "45474c",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_Navy": {
+"tex": "stucco_fine",
+"color": "2f4468",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"Stucco_Teal": {
+"tex": "stucco_fine",
+"color": "2f7f83",
+"tile": 2.5,
+"rough": [
+0.72,
+0.92
+]
+},
+"StuccoOld_White": {
+"tex": "stucco_worn",
+"color": "eeeae0",
+"tile": 3.0,
+"rough": [
+0.75,
+0.95
+]
+},
+"StuccoOld_Cream": {
+"tex": "stucco_worn",
+"color": "eadbb8",
+"tile": 3.0,
+"rough": [
+0.75,
+0.95
+]
+},
+"StuccoOld_Pink": {
+"tex": "stucco_worn",
+"color": "e2a3aa",
+"tile": 3.0,
+"rough": [
+0.75,
+0.95
+]
+},
+"StuccoOld_Aqua": {
+"tex": "stucco_worn",
+"color": "8cc3c2",
+"tile": 3.0,
+"rough": [
+0.75,
+0.95
+]
+},
+"StuccoOld_Sand": {
+"tex": "stucco_worn",
+"color": "cdb994",
+"tile": 3.0,
+"rough": [
+0.75,
+0.95
+]
+},
+"Trim_White": {
+"tex": null,
+"color": "f2f2ee",
+"tile": 1,
+"rough": 0.45,
+"metal": 0
+},
+"Trim_Black": {
+"tex": null,
+"color": "1b1c1f",
+"tile": 1,
+"rough": 0.4,
+"metal": 0
+},
+"Trim_Grey": {
+"tex": null,
+"color": "85878a",
+"tile": 1,
+"rough": 0.45,
+"metal": 0
+},
+"Trim_Cream": {
+"tex": null,
+"color": "efe2c4",
+"tile": 1,
+"rough": 0.5,
+"metal": 0
+},
+"Trim_Pink": {
+"tex": null,
+"color": "ee8fa2",
+"tile": 1,
+"rough": 0.45,
+"metal": 0
+},
+"Trim_Aqua": {
+"tex": null,
+"color": "5fc1c6",
+"tile": 1,
+"rough": 0.45,
+"metal": 0
+},
+"Trim_Coral": {
+"tex": null,
+"color": "ef7d63",
+"tile": 1,
+"rough": 0.45,
+"metal": 0
+},
+"Trim_Navy": {
+"tex": null,
+"color": "27385a",
+"tile": 1,
+"rough": 0.45,
+"metal": 0
+},
+"Trim_Green": {
+"tex": null,
+"color": "2f6b4c",
+"tile": 1,
+"rough": 0.45,
+"metal": 0
+},
+"Trim_Yellow": {
+"tex": null,
+"color": "f0c040",
+"tile": 1,
+"rough": 0.45,
+"metal": 0
+},
+"Trim_Red": {
+"tex": null,
+"color": "b3262b",
+"tile": 1,
+"rough": 0.42,
+"metal": 0
+},
+"Trim_Orange": {
+"tex": null,
+"color": "e8752a",
+"tile": 1,
+"rough": 0.45,
+"metal": 0
+},
+"Trim_Chrome": {
+"tex": null,
+"color": "dfe2e6",
+"tile": 1,
+"rough": 0.12,
+"metal": 1
+},
+"Trim_Brass": {
+"tex": null,
+"color": "c79a4b",
+"tile": 1,
+"rough": 0.25,
+"metal": 1
+},
+"Trim_Aluminium": {
+"tex": null,
+"color": "b9bdc2",
+"tile": 1,
+"rough": 0.35,
+"metal": 1
+},
+"Concrete_Wall": {
+"tex": "concrete_wall",
+"color": "ffffff",
+"tile": 3,
+"rough": [
+0.7,
+0.92
+]
+},
+"Concrete_Smooth": {
+"tex": "concrete_smooth",
+"color": "ffffff",
+"tile": 3,
+"rough": [
+0.45,
+0.75
+]
+},
+"Concrete_White": {
+"tex": "concrete_smooth",
+"color": "f7f5f0",
+"tile": 3,
+"rough": [
+0.5,
+0.8
+]
+},
+"Concrete_Slab": {
+"tex": "concrete_slab",
+"color": "ffffff",
+"tile": 2.5,
+"rough": [
+0.75,
+0.95
+]
+},
+"Brick_Red": {
+"tex": "brick_red",
+"color": "ffffff",
+"tile": 1.9,
+"rough": [
+0.75,
+0.95
+]
+},
+"Brick_White": {
+"tex": "brick_white",
+"color": "ffffff",
+"tile": 1.9,
+"rough": [
+0.6,
+0.85
+]
+},
+"Paving_Coral": {
+"tex": "paving_coral",
+"color": "ffffff",
+"tile": 1.6,
+"rough": [
+0.7,
+0.9
+]
+},
+"Paving_Deco": {
+"tex": "paving_deco",
+"color": "ffffff",
+"tile": 2.4,
+"rough": [
+0.35,
+0.65
+]
+},
+"Tiles_Luna": {
+"tex": "tiles_luna",
+"color": "ffffff",
+"tile": 1.6,
+"rough": [
+0.45,
+0.75
+]
+},
+"Tile_White": {
+"tex": "tile_white",
+"color": "ffffff",
+"tile": 1.2,
+"rough": [
+0.08,
+0.25
+]
+},
+"Tile_Checker": {
+"tex": "tile_checker",
+"color": "ffffff",
+"tile": 2.4,
+"rough": [
+0.12,
+0.35
+]
+},
+"Tile_Pool": {
+"tex": "pool_tiles",
+"color": "ffffff",
+"tile": 1.0,
+"rough": [
+0.08,
+0.2
+]
+},
+"Terrazzo_Pink": {
+"tex": "terrazzo_pink",
+"color": "ffffff",
+"tile": 2,
+"rough": [
+0.15,
+0.35
+]
+},
+"Terrazzo_White": {
+"tex": "terrazzo_pink",
+"color": "e9f0ee",
+"tile": 2,
+"rough": [
+0.15,
+0.35
+]
+},
+"Marble_White": {
+"tex": "marble_white",
+"color": "ffffff",
+"tile": 2.5,
+"rough": [
+0.08,
+0.22
+]
+},
+"Wood_Teak": {
+"tex": "wood_teak",
+"color": "ffffff",
+"tile": 1.6,
+"rough": [
+0.45,
+0.7
+]
+},
+"Wood_Dark": {
+"tex": "wood_teak",
+"color": "7a5a44",
+"tile": 1.6,
+"rough": [
+0.4,
+0.65
+]
+},
+"Wood_Deck": {
+"tex": "wood_deck",
+"color": "ffffff",
+"tile": 2.0,
+"rough": [
+0.75,
+0.95
+]
+},
+"Wood_White": {
+"tex": "wood_painted",
+"color": "ffffff",
+"tile": 2.0,
+"rough": [
+0.5,
+0.8
+]
+},
+"Wood_Blue": {
+"tex": "wood_painted",
+"color": "7fb6d6",
+"tile": 2.0,
+"rough": [
+0.5,
+0.8
+]
+},
+"Wood_Pink": {
+"tex": "wood_painted",
+"color": "f0a3b4",
+"tile": 2.0,
+"rough": [
+0.5,
+0.8
+]
+},
+"Wood_Yellow": {
+"tex": "wood_painted",
+"color": "f2d36b",
+"tile": 2.0,
+"rough": [
+0.5,
+0.8
+]
+},
+"Wood_Mint": {
+"tex": "wood_painted",
+"color": "a9dcc4",
+"tile": 2.0,
+"rough": [
+0.5,
+0.8
+]
+},
+"Wood_Red": {
+"tex": "wood_painted",
+"color": "c5483f",
+"tile": 2.0,
+"rough": [
+0.5,
+0.8
+]
+},
+"Roof_Terracotta": {
+"tex": "roof_terracotta",
+"color": "ffffff",
+"tile": 2.2,
+"rough": [
+0.7,
+0.92
+]
+},
+"Roof_Gravel": {
+"tex": "roof_gravel",
+"color": "ffffff",
+"tile": 2.5,
+"rough": [
+0.9,
+1
+]
+},
+"Roof_Shingle": {
+"tex": "roof_shingle",
+"color": "ffffff",
+"tile": 2.2,
+"rough": [
+0.85,
+1
+]
+},
+"Roof_White": {
+"tex": "stucco_worn",
+"color": "e8e6e0",
+"tile": 4,
+"rough": [
+0.7,
+0.9
+]
+},
+"Plaster_White": {
+"tex": "plaster_wall",
+"color": "f3f1ec",
+"tile": 3,
+"rough": [
+0.8,
+0.95
+]
+},
+"Plaster_Warm": {
+"tex": "plaster_wall",
+"color": "ead9be",
+"tile": 3,
+"rough": [
+0.8,
+0.95
+]
+},
+"Plaster_Dark": {
+"tex": "plaster_wall",
+"color": "2b2632",
+"tile": 3,
+"rough": [
+0.7,
+0.9
+]
+},
+"Plaster_Teal": {
+"tex": "plaster_wall",
+"color": "4f9a98",
+"tile": 3,
+"rough": [
+0.75,
+0.95
+]
+},
+"Floor_Epoxy": {
+"tex": "floor_epoxy",
+"color": "ffffff",
+"tile": 4,
+"rough": [
+0.25,
+0.6
+]
+},
+"Carpet_Club": {
+"tex": "carpet_club",
+"color": "ffffff",
+"tile": 2,
+"rough": [
+0.95,
+1
+]
+},
+"Asphalt_New": {
+"tex": "asphalt_new",
+"color": "ffffff",
+"tile": 3,
+"rough": [
+0.72,
+0.95
+]
+},
+"Asphalt_Worn": {
+"tex": "asphalt_worn",
+"color": "ffffff",
+"tile": 4,
+"rough": [
+0.7,
+0.95
+]
+},
+"Ground_Grass": {
+"tex": "grass_lawn",
+"color": "ffffff",
+"tile": 2.2,
+"rough": [
+0.9,
+1
+]
+},
+"Ground_Wild": {
+"tex": "grass_wild",
+"color": "ffffff",
+"tile": 3,
+"rough": [
+0.9,
+1
+]
+},
+"Ground_Soil": {
+"tex": "soil",
+"color": "ffffff",
+"tile": 2,
+"rough": [
+0.9,
+1
+]
+},
+"Ground_Gravel": {
+"tex": "gravel",
+"color": "ffffff",
+"tile": 2,
+"rough": [
+0.9,
+1
+]
+},
+"Ground_Sand": {
+"tex": "sand_dry",
+"color": "ffffff",
+"tile": 3,
+"rough": [
+0.9,
+1
+]
+},
+"Rock_Coral": {
+"tex": "rock_coral",
+"color": "ffffff",
+"tile": 3,
+"rough": [
+0.8,
+0.98
+]
+},
+"Fabric_White": {
+"tex": "fabric_canvas",
+"color": "f4f2ec",
+"tile": 0.8,
+"rough": 0.95
+},
+"Fabric_Red": {
+"tex": "fabric_canvas",
+"color": "c2343a",
+"tile": 0.8,
+"rough": 0.95
+},
+"Fabric_Blue": {
+"tex": "fabric_canvas",
+"color": "2d5f9e",
+"tile": 0.8,
+"rough": 0.95
+},
+"Fabric_Teal": {
+"tex": "fabric_canvas",
+"color": "2a8d8f",
+"tile": 0.8,
+"rough": 0.95
+},
+"Fabric_Coral": {
+"tex": "fabric_canvas",
+"color": "ef7d63",
+"tile": 0.8,
+"rough": 0.95
+},
+"Fabric_Dark": {
+"tex": "fabric_canvas",
+"color": "2c2d33",
+"tile": 0.8,
+"rough": 0.95
+},
+"Leather_Black": {
+"tex": "leather_grain",
+"color": "ffffff",
+"tile": 0.5,
+"rough": [
+0.35,
+0.6
+]
+},
+"Leather_Red": {
+"tex": "leather_grain",
+"color": "e04a45",
+"tile": 0.5,
+"rough": [
+0.3,
+0.55
+]
+},
+"Leather_Brown": {
+"tex": "leather_grain",
+"color": "b07a52",
+"tile": 0.5,
+"rough": [
+0.35,
+0.6
+]
+},
+"Metal_Corrugated": {
+"tex": "metal_corrugated",
+"color": "ffffff",
+"tile": 2,
+"rough": [
+0.35,
+0.7
+],
+"metal": 0.9
+},
+"Metal_Brushed": {
+"tex": "metal_brushed",
+"color": "ffffff",
+"tile": 1,
+"rough": [
+0.2,
+0.4
+],
+"metal": 0.9
+},
+"Metal_Rust": {
+"tex": "metal_rust",
+"color": "ffffff",
+"tile": 2,
+"rough": [
+0.75,
+0.95
+],
+"metal": 0.25
+},
+"Metal_Grey": {
+"tex": "metal_painted",
+"color": "a6abb0",
+"tile": 2,
+"rough": [
+0.35,
+0.65
+]
+},
+"Metal_Dark": {
+"tex": "metal_painted",
+"color": "33363b",
+"tile": 2,
+"rough": [
+0.35,
+0.65
+]
+},
+"Metal_White": {
+"tex": "metal_painted",
+"color": "eceeee",
+"tile": 2,
+"rough": [
+0.35,
+0.65
+]
+},
+"Metal_Blue": {
+"tex": "metal_painted",
+"color": "35618f",
+"tile": 2,
+"rough": [
+0.35,
+0.65
+]
+},
+"Metal_Green": {
+"tex": "metal_painted",
+"color": "37634c",
+"tile": 2,
+"rough": [
+0.35,
+0.65
+]
+},
+"Metal_Red": {
+"tex": "metal_painted",
+"color": "a83232",
+"tile": 2,
+"rough": [
+0.35,
+0.65
+]
+},
+"Metal_Yellow": {
+"tex": "metal_painted",
+"color": "e0ac2f",
+"tile": 2,
+"rough": [
+0.35,
+0.65
+]
+},
+"Metal_Teal": {
+"tex": "metal_painted",
+"color": "2f8286",
+"tile": 2,
+"rough": [
+0.35,
+0.65
+]
+},
+"Plastic_Black": {
+"tex": null,
+"color": "17181b",
+"tile": 1,
+"rough": 0.5
+},
+"Plastic_White": {
+"tex": null,
+"color": "eeeeee",
+"tile": 1,
+"rough": 0.5
+},
+"Plastic_Grey": {
+"tex": null,
+"color": "7d8084",
+"tile": 1,
+"rough": 0.5
+},
+"Plastic_Red": {
+"tex": null,
+"color": "c0282c",
+"tile": 1,
+"rough": 0.5
+},
+"Plastic_Blue": {
+"tex": null,
+"color": "2461a8",
+"tile": 1,
+"rough": 0.5
+},
+"Plastic_Yellow": {
+"tex": null,
+"color": "f2c22e",
+"tile": 1,
+"rough": 0.5
+},
+"Plastic_Orange": {
+"tex": null,
+"color": "ea6f21",
+"tile": 1,
+"rough": 0.5
+},
+"Rubber": {
+"tex": null,
+"color": "18181a",
+"tile": 1,
+"rough": 0.88
+},
+"Awning_Red": {
+"kind": "stripe",
+"color": "c2343a",
+"color2": "f5f2ea",
+"tile": 0.5,
+"rough": 0.9,
+"tex": null
+},
+"Awning_Blue": {
+"kind": "stripe",
+"color": "2f6ea8",
+"color2": "f5f2ea",
+"tile": 0.5,
+"rough": 0.9,
+"tex": null
+},
+"Awning_Green": {
+"kind": "stripe",
+"color": "2f7a58",
+"color2": "f5f2ea",
+"tile": 0.5,
+"rough": 0.9,
+"tex": null
+},
+"Awning_Pink": {
+"kind": "stripe",
+"color": "ee8296",
+"color2": "f5f2ea",
+"tile": 0.5,
+"rough": 0.9,
+"tex": null
+},
+"Awning_Yellow": {
+"kind": "stripe",
+"color": "f0bb3c",
+"color2": "f5f2ea",
+"tile": 0.5,
+"rough": 0.9,
+"tex": null
+},
+"Glass_Window": {
+"kind": "glass_window",
+"color": "8fa6b2",
+"rough": 0.05,
+"lit": 0.36,
+"tex": null
+},
+"Glass_Office": {
+"kind": "glass_window",
+"color": "7f9cb0",
+"rough": 0.05,
+"lit": 0.35,
+"office": true,
+"tex": null
+},
+"Glass_Tower_Blue": {
+"kind": "glass_tower",
+"color": "4f7fa8",
+"rough": 0.04,
+"lit": 0.3,
+"tex": null
+},
+"Glass_Tower_Bronze": {
+"kind": "glass_tower",
+"color": "8a6a48",
+"rough": 0.04,
+"lit": 0.3,
+"tex": null
+},
+"Glass_Tower_Green": {
+"kind": "glass_tower",
+"color": "4d8a80",
+"rough": 0.04,
+"lit": 0.3,
+"tex": null
+},
+"Glass_Tower_Silver": {
+"kind": "glass_tower",
+"color": "a9b6c0",
+"rough": 0.04,
+"lit": 0.3,
+"tex": null
+},
+"Glass_Store": {
+"kind": "glass_clear",
+"color": "dfeef0",
+"alpha": 0.16,
+"rough": 0.04,
+"tex": null
+},
+"Glass_Clear": {
+"kind": "glass_clear",
+"color": "e8f4f4",
+"alpha": 0.12,
+"rough": 0.04,
+"tex": null
+},
+"Glass_Railing": {
+"kind": "glass_clear",
+"color": "bfe0dd",
+"alpha": 0.22,
+"rough": 0.04,
+"tex": null
+},
+"Glass_Frosted": {
+"kind": "glass_clear",
+"color": "eef3f3",
+"alpha": 0.6,
+"rough": 0.04,
+"tex": null
+},
+"Neon_Pink": {
+"kind": "emissive",
+"color": "ff4fa3",
+"emit": 14,
+"night": true,
+"tex": null
+},
+"Neon_Cyan": {
+"kind": "emissive",
+"color": "35e6ff",
+"emit": 14,
+"night": true,
+"tex": null
+},
+"Neon_Orange": {
+"kind": "emissive",
+"color": "ff8a2b",
+"emit": 14,
+"night": true,
+"tex": null
+},
+"Neon_Blue": {
+"kind": "emissive",
+"color": "3f6bff",
+"emit": 14,
+"night": true,
+"tex": null
+},
+"Neon_Green": {
+"kind": "emissive",
+"color": "3dff8f",
+"emit": 14,
+"night": true,
+"tex": null
+},
+"Neon_Purple": {
+"kind": "emissive",
+"color": "a24dff",
+"emit": 14,
+"night": true,
+"tex": null
+},
+"Neon_White": {
+"kind": "emissive",
+"color": "fff4e0",
+"emit": 14,
+"night": true,
+"tex": null
+},
+"Neon_Yellow": {
+"kind": "emissive",
+"color": "ffd23f",
+"emit": 14,
+"night": true,
+"tex": null
+},
+"Neon_Red": {
+"kind": "emissive",
+"color": "ff3340",
+"emit": 14,
+"night": true,
+"tex": null
+},
+"Lamp_Warm": {
+"kind": "emissive",
+"color": "ffd9a0",
+"emit": 10,
+"night": true,
+"tex": null
+},
+"Lamp_Cool": {
+"kind": "emissive",
+"color": "dcecff",
+"emit": 10,
+"night": true,
+"tex": null
+},
+"Lamp_Inside": {
+"kind": "emissive",
+"color": "fff1da",
+"emit": 6,
+"night": false,
+"tex": null
+},
+"Screen_Blue": {
+"kind": "emissive",
+"color": "7fc8ff",
+"emit": 3,
+"night": false,
+"tex": null
+},
+"Water_Pool": {
+"kind": "water",
+"color": "58c7d6",
+"alpha": 0.55,
+"rough": 0.03,
+"tex": null
+}
+}

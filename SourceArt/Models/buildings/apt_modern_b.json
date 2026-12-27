@@ -1,0 +1,271 @@
+{
+ "id": "apt_modern_b",
+ "team": "downtown",
+ "tris": 67345,
+ "size": [
+  19.48,
+  24.81,
+  20.59
+ ],
+ "min": [
+  -9.69,
+  -12.43,
+  -0.07
+ ],
+ "max": [
+  9.79,
+  12.38,
+  20.52
+ ],
+ "materials": [
+  "Clutter_Downtown",
+  "Concrete_Smooth",
+  "Glass_Store",
+  "Glass_Window",
+  "Lamp_Inside",
+  "Lamp_Warm",
+  "Metal_Dark",
+  "Roof_Gravel",
+  "Sign_DT_Barber",
+  "Stucco_Butter",
+  "Stucco_Coral",
+  "Stucco_Teal",
+  "Stucco_White"
+ ],
+ "points": {
+  "door": [
+   7.9,
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "shop_barber": [
+   8.2,
+   -5.55,
+   0.0,
+   0.0
+  ],
+  "stairs": [
+   7.6,
+   1.325,
+   0.0,
+   180.0
+  ],
+  "car_1": [
+   5.6,
+   5.2,
+   0.0,
+   0.0
+  ],
+  "car_2": [
+   5.6,
+   7.9,
+   0.0,
+   0.0
+  ],
+  "car_3": [
+   5.6,
+   10.6,
+   0.0,
+   0.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "rect",
+   "p": [
+    7.4,
+    2.2,
+    3.35
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 700,
+   "color": "ffcf90",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    0.5,
+    0.5
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    7.4,
+    2.2,
+    9.75
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 700,
+   "color": "ffcf90",
+   "radius": 8,
+   "cone": 60,
+   "size": [
+    0.5,
+    0.5
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    5.2,
+    7.9,
+    3.5
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 900,
+   "color": "ffe0b0",
+   "radius": 9,
+   "cone": 60,
+   "size": [
+    3,
+    3
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    7.7,
+    -8.0,
+    3.5
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 900,
+   "color": "ffd9a0",
+   "radius": 8,
+   "cone": 60,
+   "size": [
+    0.4,
+    5
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [
+  {
+   "mesh": "flowers_yellow",
+   "p": [
+    8.117,
+    8.56,
+    4.148
+   ],
+   "yaw": 180.0,
+   "scale": 1.137
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    7.565,
+    10.1,
+    7.27
+   ],
+   "yaw": 75.0,
+   "scale": 0.505
+  },
+  {
+   "mesh": "tree_ficus_s",
+   "p": [
+    4.0,
+    11.3,
+    7.26
+   ],
+   "yaw": 63.0,
+   "scale": 0.34
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    7.8,
+    3.5,
+    7.064
+   ],
+   "yaw": 218.0,
+   "scale": 0.467
+  },
+  {
+   "mesh": "bush_hibiscus",
+   "p": [
+    7.8,
+    0.9,
+    3.864
+   ],
+   "yaw": 167.0,
+   "scale": 0.294
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    6.3,
+    -0.9,
+    0.382
+   ],
+   "yaw": 122.0,
+   "scale": 0.75
+  },
+  {
+   "mesh": "bin_wheelie_blue",
+   "p": [
+    2.85,
+    11.65,
+    0.0
+   ],
+   "yaw": -3.6,
+   "scale": 1.0
+  },
+  {
+   "mesh": "bin_wheelie_green",
+   "p": [
+    -9.45,
+    -6.8,
+    0.0
+   ],
+   "yaw": 183.9,
+   "scale": 1.0
+  },
+  {
+   "mesh": "bin_wheelie_blue",
+   "p": [
+    -9.45,
+    -7.6,
+    0.0
+   ],
+   "yaw": 182.6,
+   "scale": 1.0
+  },
+  {
+   "mesh": "dumpster",
+   "p": [
+    -10.1,
+    -10.6,
+    0.0
+   ],
+   "yaw": 180.0,
+   "scale": 1.0
+  }
+ ],
+ "glass": true,
+ "problems": []
+}

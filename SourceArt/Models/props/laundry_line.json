@@ -1,0 +1,41 @@
+{
+ "id": "laundry_line",
+ "team": "props",
+ "tris": 7934,
+ "size": [
+  0.93,
+  4.26,
+  2.0
+ ],
+ "min": [
+  -0.42,
+  -2.13,
+  0.0
+ ],
+ "max": [
+  0.51,
+  2.13,
+  2.0
+ ],
+ "materials": [
+  "Awning_Pink",
+  "Awning_Yellow",
+  "Fabric_Blue",
+  "Fabric_Coral",
+  "Fabric_Teal",
+  "Fabric_White",
+  "Metal_White",
+  "Pr_Teak",
+  "Trim_White"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "washing line 4.2 m along Y with shirts, sheet and towels",
+ "breakable": true,
+ "instances": 16
+}

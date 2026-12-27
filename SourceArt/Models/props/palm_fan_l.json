@@ -1,0 +1,35 @@
+{
+ "id": "palm_fan_l",
+ "team": "props",
+ "tris": 37100,
+ "size": [
+  4.28,
+  4.25,
+  8.69
+ ],
+ "min": [
+  -1.99,
+  -2.06,
+  -0.04
+ ],
+ "max": [
+  2.28,
+  2.19,
+  8.65
+ ],
+ "materials": [
+  "Bark_Tree",
+  "Foliage_Palm",
+  "Palm_Fibre"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "hull",
+ "what": "cabbage fan palm, 7 m, old leaf bases on the trunk",
+ "breakable": false,
+ "instances": 45
+}

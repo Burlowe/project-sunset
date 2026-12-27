@@ -1,0 +1,565 @@
+{
+ "id": "tower_vela",
+ "team": "downtown",
+ "tris": 36143,
+ "size": [
+  28.48,
+  27.87,
+  99.38
+ ],
+ "min": [
+  -13.9,
+  -13.94,
+  -0.01
+ ],
+ "max": [
+  14.58,
+  13.93,
+  99.37
+ ],
+ "materials": [
+  "Clutter_Downtown",
+  "Concrete_White",
+  "Glass_Office",
+  "Glass_Store",
+  "Glass_Tower_Blue",
+  "Glass_Tower_Silver",
+  "Lamp_Inside",
+  "Lamp_Warm",
+  "Metal_Dark",
+  "Metal_Panel",
+  "Neon_White",
+  "Roof_Gravel",
+  "Stone_Granite"
+ ],
+ "points": {
+  "door": [
+   9.8,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "dock": [
+   -15.0,
+   2.1,
+   0.0,
+   180.0
+  ],
+  "garage": [
+   -15.5,
+   7.9,
+   0.0,
+   180.0
+  ],
+  "bench_1": [
+   11.6,
+   8.8,
+   0.0,
+   180.0
+  ],
+  "bench_2": [
+   11.6,
+   10.0,
+   0.0,
+   180.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "rect",
+   "p": [
+    11.0,
+    0.0,
+    4.6
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1500,
+   "color": "ffdcaa",
+   "radius": 11,
+   "cone": 60,
+   "size": [
+    3,
+    3
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    10.4,
+    -8.5,
+    8.6
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1500,
+   "color": "ffdcaa",
+   "radius": 14,
+   "cone": 60,
+   "size": [
+    1.5,
+    5
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    10.4,
+    8.5,
+    8.6
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1500,
+   "color": "ffdcaa",
+   "radius": 14,
+   "cone": 60,
+   "size": [
+    1.5,
+    5
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    2.5,
+    0.0,
+    6.5
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 2200,
+   "color": "ffdcaa",
+   "radius": 14,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    6.5,
+    -11.0,
+    0.538
+   ],
+   "yaw": 220.0,
+   "scale": 1.175
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    6.5,
+    11.0,
+    0.538
+   ],
+   "yaw": 3.0,
+   "scale": 1.142
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    6.5,
+    -3.304,
+    0.538
+   ],
+   "yaw": 243.0,
+   "scale": 1.071
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    6.5,
+    3.304,
+    0.538
+   ],
+   "yaw": 228.0,
+   "scale": 1.143
+  },
+  {
+   "mesh": "grass_muhly",
+   "p": [
+    -10.5,
+    -12.829,
+    0.55
+   ],
+   "yaw": 49.0,
+   "scale": 0.388
+  },
+  {
+   "mesh": "bush_hibiscus",
+   "p": [
+    -9.9,
+    -12.833,
+    0.55
+   ],
+   "yaw": 116.0,
+   "scale": 0.373
+  },
+  {
+   "mesh": "bush_seagrape",
+   "p": [
+    -8.7,
+    -12.667,
+    0.55
+   ],
+   "yaw": 83.0,
+   "scale": 0.358
+  },
+  {
+   "mesh": "bush_seagrape",
+   "p": [
+    -8.1,
+    -12.662,
+    0.55
+   ],
+   "yaw": 230.0,
+   "scale": 0.235
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    -7.5,
+    -12.716,
+    0.55
+   ],
+   "yaw": 194.0,
+   "scale": 0.605
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    -5.5,
+    -12.76,
+    0.55
+   ],
+   "yaw": 234.0,
+   "scale": 0.508
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    -4.9,
+    -12.68,
+    0.55
+   ],
+   "yaw": -69.0,
+   "scale": 0.351
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    -4.3,
+    -12.809,
+    0.55
+   ],
+   "yaw": 184.0,
+   "scale": 0.331
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    -3.7,
+    -12.709,
+    0.55
+   ],
+   "yaw": 172.0,
+   "scale": 0.579
+  },
+  {
+   "mesh": "grass_muhly",
+   "p": [
+    -2.5,
+    -12.738,
+    0.55
+   ],
+   "yaw": 50.0,
+   "scale": 0.501
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    -7.5,
+    12.693,
+    0.55
+   ],
+   "yaw": 376.0,
+   "scale": 0.591
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    -8.1,
+    12.757,
+    0.55
+   ],
+   "yaw": 378.0,
+   "scale": 0.54
+  },
+  {
+   "mesh": "bush_seagrape",
+   "p": [
+    -9.3,
+    12.795,
+    0.55
+   ],
+   "yaw": 255.0,
+   "scale": 0.37
+  },
+  {
+   "mesh": "bush_hibiscus",
+   "p": [
+    -9.9,
+    12.836,
+    0.55
+   ],
+   "yaw": 369.0,
+   "scale": 0.381
+  },
+  {
+   "mesh": "bush_seagrape",
+   "p": [
+    -10.5,
+    12.729,
+    0.55
+   ],
+   "yaw": 237.0,
+   "scale": 0.387
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    -1.9,
+    12.691,
+    0.55
+   ],
+   "yaw": 205.0,
+   "scale": 0.323
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    -2.5,
+    12.747,
+    0.55
+   ],
+   "yaw": 255.0,
+   "scale": 0.489
+  },
+  {
+   "mesh": "bush_hibiscus",
+   "p": [
+    -3.1,
+    12.8,
+    0.55
+   ],
+   "yaw": 96.0,
+   "scale": 0.453
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    -3.7,
+    12.781,
+    0.55
+   ],
+   "yaw": 440.0,
+   "scale": 0.55
+  },
+  {
+   "mesh": "grass_muhly",
+   "p": [
+    -4.3,
+    12.772,
+    0.55
+   ],
+   "yaw": 184.0,
+   "scale": 0.425
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    -4.9,
+    12.673,
+    0.55
+   ],
+   "yaw": 304.0,
+   "scale": 0.573
+  },
+  {
+   "mesh": "grass_muhly",
+   "p": [
+    -5.5,
+    12.735,
+    0.55
+   ],
+   "yaw": 344.0,
+   "scale": 0.563
+  },
+  {
+   "mesh": "dumpster",
+   "p": [
+    -13.6,
+    -5.4,
+    0.0
+   ],
+   "yaw": 180.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "dumpster",
+   "p": [
+    -13.6,
+    -8.4,
+    0.0
+   ],
+   "yaw": 180.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "tree_ficus_s",
+   "p": [
+    12.9,
+    7.4,
+    0.5
+   ],
+   "yaw": 290.0,
+   "scale": 0.666
+  },
+  {
+   "mesh": "tree_ficus_s",
+   "p": [
+    12.9,
+    10.0,
+    0.5
+   ],
+   "yaw": 4.0,
+   "scale": 0.707
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    13.2,
+    6.6,
+    0.5
+   ],
+   "yaw": 26.0,
+   "scale": 0.244
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    12.6,
+    7.4,
+    0.5
+   ],
+   "yaw": 345.0,
+   "scale": 0.414
+  },
+  {
+   "mesh": "bush_hibiscus",
+   "p": [
+    13.2,
+    8.2,
+    0.5
+   ],
+   "yaw": 15.0,
+   "scale": 0.292
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    12.6,
+    9.0,
+    0.5
+   ],
+   "yaw": 106.0,
+   "scale": 0.248
+  },
+  {
+   "mesh": "bush_seagrape",
+   "p": [
+    13.2,
+    9.8,
+    0.5
+   ],
+   "yaw": 43.0,
+   "scale": 0.233
+  },
+  {
+   "mesh": "agave",
+   "p": [
+    12.6,
+    10.6,
+    0.5
+   ],
+   "yaw": 154.0,
+   "scale": 0.439
+  },
+  {
+   "mesh": "flowers_yellow",
+   "p": [
+    13.2,
+    11.4,
+    0.5
+   ],
+   "yaw": 263.0,
+   "scale": 1.161
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    12.6,
+    12.2,
+    0.5
+   ],
+   "yaw": 13.0,
+   "scale": 0.244
+  },
+  {
+   "mesh": "trash_bin",
+   "p": [
+    12.4,
+    -4.4,
+    0.0
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "planter_long",
+   "p": [
+    10.4,
+    4.6,
+    0.0
+   ],
+   "yaw": 90.0,
+   "scale": 1.0
+  }
+ ],
+ "glass": true,
+ "problems": []
+}

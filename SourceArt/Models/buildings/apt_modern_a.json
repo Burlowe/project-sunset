@@ -1,0 +1,359 @@
+{
+ "id": "apt_modern_a",
+ "team": "downtown",
+ "tris": 123831,
+ "size": [
+  20.03,
+  29.14,
+  24.63
+ ],
+ "min": [
+  -10.31,
+  -14.76,
+  -0.01
+ ],
+ "max": [
+  9.72,
+  14.38,
+  24.62
+ ],
+ "materials": [
+  "Clutter_Downtown",
+  "Concrete_Smooth",
+  "Glass_Store",
+  "Glass_Window",
+  "Lamp_Inside",
+  "Lamp_Warm",
+  "Metal_Dark",
+  "Roof_Gravel",
+  "Sign_DT_Bakery",
+  "Sign_DT_Laundry",
+  "Stucco_Cream",
+  "Stucco_Terracotta",
+  "Wood_Teak"
+ ],
+ "points": {
+  "door": [
+   7.8,
+   2.6,
+   0.0,
+   0.0
+  ],
+  "shop_laundry": [
+   8.7,
+   -8.25,
+   0.0,
+   0.0
+  ],
+  "shop_bakery": [
+   8.7,
+   -5.45,
+   0.0,
+   0.0
+  ],
+  "garage": [
+   9.5,
+   11.9,
+   0.0,
+   0.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "rect",
+   "p": [
+    8.6,
+    2.6,
+    2.85
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 900,
+   "color": "ffd9a0",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1.4,
+    1.4
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    8.4,
+    -10.4,
+    3.85
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1000,
+   "color": "e8f0ff",
+   "radius": 9,
+   "cone": 60,
+   "size": [
+    4,
+    0.4
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    8.4,
+    -2.8,
+    3.85
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1000,
+   "color": "ffcf90",
+   "radius": 9,
+   "cone": 60,
+   "size": [
+    4,
+    0.4
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    5.6,
+    9.0,
+    18.6
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 500,
+   "color": "ffcf90",
+   "radius": 8,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [
+  {
+   "mesh": "grass_muhly",
+   "p": [
+    7.703,
+    -13.3,
+    4.635
+   ],
+   "yaw": 233.0,
+   "scale": 0.513
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    7.439,
+    -13.3,
+    7.696
+   ],
+   "yaw": 202.0,
+   "scale": 0.426
+  },
+  {
+   "mesh": "flowers_lantana",
+   "p": [
+    8.2,
+    13.175,
+    7.464
+   ],
+   "yaw": 348.0,
+   "scale": 1.095
+  },
+  {
+   "mesh": "tree_ficus_s",
+   "p": [
+    4.3,
+    13.2,
+    16.86
+   ],
+   "yaw": 104.0,
+   "scale": 0.346
+  },
+  {
+   "mesh": "dumpster",
+   "p": [
+    5.9,
+    -15.0,
+    0.0
+   ],
+   "yaw": -90.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "bin_wheelie_green",
+   "p": [
+    -9.5,
+    0.9,
+    0.0
+   ],
+   "yaw": 180.1,
+   "scale": 1.0
+  },
+  {
+   "mesh": "bin_wheelie_blue",
+   "p": [
+    -9.5,
+    -8.4,
+    0.0
+   ],
+   "yaw": 184.9,
+   "scale": 1.0
+  },
+  {
+   "mesh": "bin_wheelie_green",
+   "p": [
+    -9.5,
+    -9.1,
+    0.0
+   ],
+   "yaw": 185.6,
+   "scale": 1.0
+  },
+  {
+   "mesh": "patio_set",
+   "p": [
+    10.2,
+    -4.4,
+    0.0
+   ],
+   "yaw": 10.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "patio_set",
+   "p": [
+    10.2,
+    -0.8,
+    0.0
+   ],
+   "yaw": -20.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    8.597,
+    -9.163,
+    0.45
+   ],
+   "yaw": 95.0,
+   "scale": 0.252
+  },
+  {
+   "mesh": "grass_muhly",
+   "p": [
+    8.599,
+    -8.512,
+    0.45
+   ],
+   "yaw": 91.0,
+   "scale": 0.383
+  },
+  {
+   "mesh": "tree_ficus_s",
+   "p": [
+    8.65,
+    0.9,
+    0.44
+   ],
+   "yaw": 128.0,
+   "scale": 0.34
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    6.4,
+    8.7,
+    0.382
+   ],
+   "yaw": 264.0,
+   "scale": 0.759
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    7.586,
+    4.62,
+    0.5
+   ],
+   "yaw": 87.0,
+   "scale": 0.284
+  },
+  {
+   "mesh": "palm_cluster_s",
+   "p": [
+    7.541,
+    5.06,
+    0.5
+   ],
+   "yaw": 24.0,
+   "scale": 0.266
+  },
+  {
+   "mesh": "bush_hibiscus",
+   "p": [
+    7.559,
+    5.5,
+    0.5
+   ],
+   "yaw": 11.0,
+   "scale": 0.443
+  },
+  {
+   "mesh": "grass_muhly",
+   "p": [
+    7.509,
+    5.94,
+    0.5
+   ],
+   "yaw": 348.0,
+   "scale": 0.349
+  },
+  {
+   "mesh": "bush_seagrape",
+   "p": [
+    7.514,
+    7.26,
+    0.5
+   ],
+   "yaw": 44.0,
+   "scale": 0.278
+  },
+  {
+   "mesh": "bush_seagrape",
+   "p": [
+    7.546,
+    7.7,
+    0.5
+   ],
+   "yaw": 107.0,
+   "scale": 0.248
+  }
+ ],
+ "glass": true,
+ "problems": []
+}

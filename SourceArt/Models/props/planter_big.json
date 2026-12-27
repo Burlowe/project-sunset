@@ -1,0 +1,78 @@
+{
+ "id": "planter_big",
+ "team": "props",
+ "ai": "Pixal3D",
+ "tris": 19203,
+ "size": [
+  1.24,
+  1.17,
+  1.55
+ ],
+ "min": [
+  -0.62,
+  -0.58,
+  -0.0
+ ],
+ "max": [
+  0.62,
+  0.6,
+  1.55
+ ],
+ "materials": [
+  "AI_planter_big"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "solid": [
+  [
+   -0.06,
+   0.033,
+   0.209,
+   0.676,
+   0.685,
+   0.419
+  ]
+ ],
+ "what": "square planter with monstera and bromeliads",
+ "breakable": false,
+ "instances": 70,
+ "texture_size": {
+  "color": [
+   2048,
+   2048
+  ],
+  "orm": [
+   2048,
+   2048
+  ],
+  "normal": [
+   2048,
+   2048
+  ]
+ },
+ "raw": {
+  "tris": 19883,
+  "size": [
+   0.664,
+   0.663,
+   0.918
+  ],
+  "bytes": 13333976
+ },
+ "cleaned": {
+  "floating_parts": 2,
+  "floating_area": 0.02528,
+  "islands": 2,
+  "level_deg": 10.5,
+  "turn_deg": 71.5,
+  "scale": 1.82,
+  "flipped": 0
+ },
+ "rejected": false,
+ "bytes": 8062120
+}

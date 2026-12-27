@@ -1,0 +1,68 @@
+{
+ "id": "lamp_road",
+ "team": "props",
+ "tris": 2666,
+ "size": [
+  2.6,
+  0.48,
+  6.93
+ ],
+ "min": [
+  -0.24,
+  -0.24,
+  0.0
+ ],
+ "max": [
+  2.36,
+  0.24,
+  6.93
+ ],
+ "materials": [
+  "Lamp_Warm",
+  "Metal_Dark",
+  "Plastic_Grey",
+  "Trim_Aluminium",
+  "Trim_Brass"
+ ],
+ "points": {
+  "banner": [
+   0.0,
+   0.0,
+   3.8,
+   0.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "spot",
+   "p": [
+    2.046,
+    0.0,
+    6.524
+   ],
+   "dir": [
+    0.07,
+    0.0,
+    -0.998
+   ],
+   "lumens": 4200,
+   "color": "ffcf94",
+   "radius": 19,
+   "cone": 72,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "street lamp with one arm to +X, 7 m",
+ "breakable": true,
+ "instances": 140
+}

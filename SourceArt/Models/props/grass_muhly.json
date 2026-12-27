@@ -1,0 +1,34 @@
+{
+ "id": "grass_muhly",
+ "team": "props",
+ "tris": 20710,
+ "size": [
+  1.89,
+  1.97,
+  1.38
+ ],
+ "min": [
+  -0.9,
+  -0.95,
+  -0.26
+ ],
+ "max": [
+  0.99,
+  1.02,
+  1.12
+ ],
+ "materials": [
+  "Foliage_Blade",
+  "Foliage_Petal"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "none",
+ "what": "pink muhly grass, 1.1 m, cloud of fine flowers",
+ "breakable": false,
+ "instances": 220
+}

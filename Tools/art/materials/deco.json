@@ -1,0 +1,91 @@
+{
+ "Deco_GlassBlock": {
+  "kind": "emissive",
+  "tex": null,
+  "color": "c3dedb",
+  "tile": 1,
+  "rough": 0.12,
+  "emit": 1.2,
+  "night": true
+ },
+ "Deco_Leaf": {
+  "tex": null,
+  "color": "44702f",
+  "tile": 1,
+  "rough": 0.6,
+  "metal": 0,
+  "grime": 0,
+  "streaks": 0
+ },
+ "Deco_LeafPink": {
+  "tex": null,
+  "color": "d8417f",
+  "tile": 1,
+  "rough": 0.7,
+  "metal": 0,
+  "grime": 0,
+  "streaks": 0
+ },
+ "Deco_Lightbox": {
+  "kind": "emissive",
+  "tex": null,
+  "color": "fff3d6",
+  "tile": 1,
+  "rough": 0.35,
+  "emit": 3,
+  "night": true
+ },
+ "Sign_deco_poster_a": {
+  "kind": "sign",
+  "tex": "deco_poster_a",
+  "color": "c9502f",
+  "rough": 0.4
+ },
+ "Sign_deco_poster_b": {
+  "kind": "sign",
+  "tex": "deco_poster_b",
+  "color": "2f5f8a",
+  "rough": 0.4
+ },
+ "Sign_deco_poster_c": {
+  "kind": "sign",
+  "tex": "deco_poster_c",
+  "color": "d9a441",
+  "rough": 0.4
+ },
+ "Deco_ClubFloor": {
+  "tex": null,
+  "color": "17151d",
+  "tile": 1,
+  "rough": 0.16,
+  "metal": 0,
+  "indoor": true
+ },
+ "Deco_LedPink": {
+  "kind": "emissive",
+  "tex": null,
+  "color": "ff3f9b",
+  "tile": 1,
+  "rough": 0.3,
+  "emit": 5,
+  "night": false
+ },
+ "Deco_LedCyan": {
+  "kind": "emissive",
+  "tex": null,
+  "color": "2fd9ff",
+  "tile": 1,
+  "rough": 0.3,
+  "emit": 5,
+  "night": false
+ },
+ "Deco_LedViolet": {
+  "kind": "emissive",
+  "tex": null,
+  "color": "7a35ff",
+  "tile": 1,
+  "rough": 0.3,
+  "emit": 5,
+  "night": false
+ }
+}

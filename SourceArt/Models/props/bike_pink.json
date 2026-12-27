@@ -1,0 +1,38 @@
+{
+ "id": "bike_pink",
+ "team": "props",
+ "tris": 5080,
+ "size": [
+  1.79,
+  0.67,
+  1.03
+ ],
+ "min": [
+  -0.91,
+  -0.34,
+  -0.0
+ ],
+ "max": [
+  0.89,
+  0.34,
+  1.03
+ ],
+ "materials": [
+  "Leather_Brown",
+  "Plastic_Black",
+  "Plastic_Red",
+  "Rubber",
+  "Trim_Chrome",
+  "Trim_Pink"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "beach cruiser bicycle, pink, stands upright",
+ "breakable": true,
+ "instances": 14
+}

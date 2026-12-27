@@ -1,0 +1,44 @@
+PROJECT SUNSET
+Copyright 2026 Pronalt
+
+TÜRKÇE
+Serbest:
+- Oyunu ücretsiz oynayabilir ve ücretsiz paylaşabilirsin.
+  Koşul: paylaştığın yerde "Project Sunset, Pronalt" yazısı görünür olmalı.
+- Video çekebilir, yayın yapabilir, inceleme hazırlayabilirsin; bunlardan reklam geliri de alabilirsin.
+  Koşul: videoda ya da açıklamasında "Project Sunset, Pronalt" yazısı görünür olmalı.
+- Oyuna ekleme yapabilir, içeriğini değiştirebilir ve yaptığını ücretsiz paylaşabilirsin.
+  Koşul: "Pronalt'ın Project Sunset oyunundan uyarlanmıştır" yazısı görünür olmalı.
+Yasak:
+- Oyunu, değiştirilmiş hâlini ya da herhangi bir parçasını satmak veya başka bir ticari amaçla kullanmak. Bunun için önce Pronalt'tan izin al.
+- Sesleri, karakterleri ve Unreal Engine içeriğini oyundan çıkarıp başka yerde kullanmak.
+- Oyunun herhangi bir parçasını yapay zekâ eğitiminde kullanmak.
+Bu izinler yalnızca Pronalt'a ait olanı kapsar. Unreal Engine, MetaHuman karakterleri, bilgisayar sesleri ve başkalarına ait diğer parçalar kendi
+koşullarına bağlıdır (ThirdPartyNotices.txt); değiştirilmiş bir sürümü paylaşırken Epic Games'in Unreal Engine lisansı da geçerlidir.
+Videonda bilgisayar sesleri duyuluyorsa açıklamasına lütfen şunu da yaz:
+This audio was created with Boson AI's Higgs Audio — https://www.boson.ai/higgs-audio
+Oyun "olduğu gibi" sunulur. Yapımcı ve teknolojisi (Unreal Engine) oyunun içinde yer alan Epic Games, Inc. hiçbir garanti vermez, hiçbir koşul ya
+da sorumluluk üstlenmez.
+Kaynak kodunun kendi lisansı vardır: https://github.com/Burlowe/project-sunset
+
+ENGLISH
+Allowed:
+- You may play this game and share it free of charge.
+  Condition: "Project Sunset by Pronalt" is visible where you share it.
+- You may make videos, streams and reviews of it, and earn advertising money with them.
+  Condition: "Project Sunset by Pronalt" is visible in the video or in its description.
+- You may add to the game, change its content and share the result free of charge.
+  Condition: "Based on Project Sunset by Pronalt" is visible.
+Not allowed:
+- Selling the game, a changed version or any part of it, or any other commercial use. Ask Pronalt first.
+- Taking the voices, the characters or the Unreal Engine content out of the game to use them elsewhere.
+- Using any part of this game to train artificial intelligence.
+These permissions cover only what belongs to Pronalt. Unreal Engine, the MetaHuman characters, the computer voices and other people's parts stay
+under their own terms (ThirdPartyNotices.txt); sharing a changed version is also subject to Epic Games' licence for Unreal Engine.
+If the computer voices are heard in your video, please also put this line in its description:
+This audio was created with Boson AI's Higgs Audio — https://www.boson.ai/higgs-audio
+The game is provided "as is", without warranties, conditions or liability of any kind, by the author and by Epic Games, Inc., whose Unreal
+Engine technology is included.
+The source code has its own licence: https://github.com/Burlowe/project-sunset
+
+Licences of other people's work inside the game: ThirdPartyNotices.txt

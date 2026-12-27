@@ -1,0 +1,35 @@
+{
+ "id": "vine_bougainvillea",
+ "team": "props",
+ "tris": 53024,
+ "size": [
+  0.24,
+  3.13,
+  3.11
+ ],
+ "min": [
+  0.01,
+  -1.56,
+  -0.1
+ ],
+ "max": [
+  0.25,
+  1.57,
+  3.01
+ ],
+ "materials": [
+  "Bark_Tree",
+  "Foliage_Broad",
+  "Foliage_Petal"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "none",
+ "what": "bougainvillea climbing a wall, 3 x 3.4 m; the wall is the plane x = 0",
+ "breakable": false,
+ "instances": 60
+}

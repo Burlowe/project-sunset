@@ -1,0 +1,151 @@
+{
+ "_doc": "World builder: far view, waters, marina.",
+ "Far_Trees": {
+  "tex": null,
+  "color": "3c5636",
+  "tile": 1,
+  "rough": 0.95
+ },
+ "Far_Trees_Light": {
+  "tex": null,
+  "color": "587044",
+  "tile": 1,
+  "rough": 0.95
+ },
+ "Far_Sail": {
+  "tex": null,
+  "color": "f3efe4",
+  "tile": 1,
+  "rough": 0.9
+ },
+ "Water_Pond": {
+  "kind": "water",
+  "color": "2c5a4c",
+  "alpha": 0.85,
+  "rough": 0.05,
+  "tex": null
+ },
+ "Hull_White": {
+  "tex": null,
+  "color": "f4f3ee",
+  "tile": 1,
+  "rough": 0.18
+ },
+ "Hull_Navy": {
+  "tex": null,
+  "color": "1f3352",
+  "tile": 1,
+  "rough": 0.16
+ },
+ "Hull_Red": {
+  "tex": null,
+  "color": "a52f2c",
+  "tile": 1,
+  "rough": 0.35
+ },
+ "Sign_Pier": {
+  "kind": "sign",
+  "tex": "wo_pier",
+  "color": "ffffff",
+  "rough": 0.5,
+  "lit": true
+ },
+ "Leaf_Dry": {
+  "tex": null,
+  "color": "a58546",
+  "tile": 1,
+  "rough": 0.85
+ },
+ "Leaf_Brown": {
+  "tex": null,
+  "color": "6f4a2a",
+  "tile": 1,
+  "rough": 0.85
+ },
+ "Leaf_Green": {
+  "tex": null,
+  "color": "5e7434",
+  "tile": 1,
+  "rough": 0.85
+ },
+ "Leaf_Red": {
+  "tex": null,
+  "color": "c8341f",
+  "tile": 1,
+  "rough": 0.85
+ },
+ "Leaf_Orange": {
+  "tex": null,
+  "color": "e2692a",
+  "tile": 1,
+  "rough": 0.85
+ },
+ "Paper": {
+  "tex": null,
+  "color": "e4dfd2",
+  "tile": 1,
+  "rough": 0.85
+ },
+ "Cardboard": {
+  "tex": null,
+  "color": "b98d5c",
+  "tile": 1,
+  "rough": 0.85
+ },
+ "Tape": {
+  "tex": null,
+  "color": "c9ab7a",
+  "tile": 1,
+  "rough": 0.85
+ },
+ "Straw": {
+  "tex": null,
+  "color": "d9bf83",
+  "tile": 1,
+  "rough": 0.85
+ },
+ "Fruit_Orange": {
+  "tex": null,
+  "color": "ee7d1c",
+  "tile": 1,
+  "rough": 0.55
+ },
+ "Fruit_Lime": {
+  "tex": null,
+  "color": "7fa62e",
+  "tile": 1,
+  "rough": 0.55
+ },
+ "Fruit_Mango": {
+  "tex": null,
+  "color": "e9a12c",
+  "tile": 1,
+  "rough": 0.55
+ },
+ "Fruit_Apple": {
+  "tex": null,
+  "color": "b8261f",
+  "tile": 1,
+  "rough": 0.55
+ },
+ "Fruit_Banana": {
+  "tex": null,
+  "color": "efcf3e",
+  "tile": 1,
+  "rough": 0.55
+ },
+ "Sign_Luna": {
+  "kind": "sign",
+  "tex": "wo_luna",
+  "color": "ffffff",
+  "rough": 0.5,
+  "lit": true
+ },
+ "Sign_BusAd": {
+  "kind": "sign",
+  "tex": "wo_busad",
+  "color": "ffffff",
+  "rough": 0.3,
+  "lit": true
+ }
+}

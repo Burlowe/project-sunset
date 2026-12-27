@@ -1,0 +1,59 @@
+{
+ "id": "boat_speed",
+ "team": "homes",
+ "tris": 12292,
+ "size": [
+  6.77,
+  2.52,
+  3.04
+ ],
+ "min": [
+  -3.75,
+  -1.2,
+  -0.73
+ ],
+ "max": [
+  3.02,
+  1.32,
+  2.32
+ ],
+ "materials": [
+  "Fabric_Red",
+  "Gelcoat_Red",
+  "Gelcoat_White",
+  "Glass_Clear",
+  "Lamp_Warm",
+  "Leather_White",
+  "Metal_Dark",
+  "Porcelain",
+  "Rope",
+  "Screen_Blue",
+  "Trim_Chrome",
+  "Wood_Teak"
+ ],
+ "points": {
+  "driver": [
+   -0.5,
+   -0.48,
+   0.52,
+   0.0
+  ],
+  "seat_1": [
+   -0.5,
+   0.48,
+   0.52,
+   0.0
+  ],
+  "board": [
+   -1.6,
+   1.2,
+   0.74,
+   90.0
+  ]
+ },
+ "lights": [],
+ "props": [],
+ "glass": true,
+ "problems": [],
+ "collision": "mesh"
+}

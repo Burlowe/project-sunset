@@ -1,0 +1,9 @@
+# scripts must keep Unix line ends, also when Git on Windows converts text
+*.sh text eol=lf
+*.py text eol=lf
+*.glb binary
+*.flac binary
+*.npz binary
+*.npy binary
+*.png binary
+*.ico binary

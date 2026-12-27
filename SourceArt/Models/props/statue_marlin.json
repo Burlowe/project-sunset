@@ -1,0 +1,86 @@
+{
+ "id": "statue_marlin",
+ "team": "props",
+ "ai": "Pixal3D",
+ "tris": 13998,
+ "size": [
+  1.43,
+  2.44,
+  3.4
+ ],
+ "min": [
+  -0.72,
+  -1.22,
+  -0.0
+ ],
+ "max": [
+  0.72,
+  1.22,
+  3.4
+ ],
+ "materials": [
+  "AI_statue_marlin"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "solid": [
+  [
+   -0.087,
+   -0.566,
+   0.393,
+   1.256,
+   1.296,
+   0.785
+  ],
+  [
+   0.017,
+   -0.003,
+   2.141,
+   0.662,
+   0.985,
+   2.491
+  ]
+ ],
+ "what": "bronze marlin statue",
+ "breakable": false,
+ "instances": 2,
+ "texture_size": {
+  "color": [
+   2048,
+   2048
+  ],
+  "orm": [
+   2048,
+   2048
+  ],
+  "normal": [
+   2048,
+   2048
+  ]
+ },
+ "raw": {
+  "tris": 13998,
+  "size": [
+   0.582,
+   0.681,
+   0.868
+  ],
+  "bytes": 9210312
+ },
+ "cleaned": {
+  "floating_parts": 0,
+  "floating_area": 0.0,
+  "islands": 1,
+  "level_deg": 11.8,
+  "turn_deg": 131.5,
+  "scale": 3.862,
+  "flipped": 0
+ },
+ "rejected": false,
+ "bytes": 4217360
+}

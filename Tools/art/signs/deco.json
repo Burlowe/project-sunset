@@ -1,0 +1,26 @@
+{
+ "deco_poster_a": {
+  "text": "LA NOCHE DEL SOL",
+  "sub": "ISABEL MORENO  -  RAY CASTELL",
+  "w": 0.95,
+  "h": 1.4,
+  "style": "painted 1940s film poster: huge orange sun over black palms, a couple in silhouette on a pier, hand lettered title",
+  "lit": true
+ },
+ "deco_poster_b": {
+  "text": "LUNA DE PLATA",
+  "sub": "UNA HISTORIA DE MAR Y JAZZ",
+  "w": 0.95,
+  "h": 1.4,
+  "style": "painted 1940s film poster: silver moon over a dark blue sea, a singer in a long dress at a microphone, thin deco lines",
+  "lit": true
+ },
+ "deco_poster_c": {
+  "text": "EL TESORO DE CORALLINE",
+  "sub": "AVENTURA EN COLOR",
+  "w": 0.95,
+  "h": 1.4,
+  "style": "painted 1950s adventure film poster: diver with a brass helmet, coral reef, treasure chest, yellow and teal",
+  "lit": true
+ }
+}

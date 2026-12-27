@@ -1,0 +1,446 @@
+{
+ "id": "police_hq",
+ "team": "services",
+ "tris": 62532,
+ "size": [
+  28.67,
+  39.8,
+  24.08
+ ],
+ "min": [
+  -14.82,
+  -20.0,
+  -0.29
+ ],
+ "max": [
+  13.85,
+  19.8,
+  23.8
+ ],
+ "materials": [
+  "Concrete_Wall",
+  "Concrete_White",
+  "Floor_Polished",
+  "Glass_Office",
+  "Glass_Store",
+  "Glass_Tower_Blue",
+  "Glass_Window",
+  "Lamp_Inside",
+  "Neon_Blue",
+  "Neon_Red",
+  "Paving_Deco",
+  "Plaster_White",
+  "Roof_Gravel",
+  "Svc_Atlas",
+  "Svc_Lit",
+  "Trim_Brass",
+  "Trim_Chrome"
+ ],
+ "points": {
+  "counter": [
+   2.7,
+   0.0,
+   0.024,
+   180.0
+  ],
+  "customer": [
+   2.7,
+   0.0,
+   0.024,
+   180.0
+  ],
+  "clerk": [
+   0.75,
+   -0.7,
+   0.024,
+   0.0
+  ],
+  "clerk_2": [
+   0.75,
+   1.5,
+   0.024,
+   0.0
+  ],
+  "door": [
+   9.8,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "seat_1": [
+   3.03,
+   -7.5,
+   0.47,
+   90.0
+  ],
+  "seat_2": [
+   3.61,
+   -7.5,
+   0.47,
+   90.0
+  ],
+  "seat_3": [
+   4.19,
+   -7.5,
+   0.47,
+   90.0
+  ],
+  "seat_4": [
+   4.77,
+   -7.5,
+   0.47,
+   90.0
+  ],
+  "seat_5": [
+   5.53,
+   -7.5,
+   0.47,
+   90.0
+  ],
+  "seat_6": [
+   6.11,
+   -7.5,
+   0.47,
+   90.0
+  ],
+  "seat_7": [
+   6.69,
+   -7.5,
+   0.47,
+   90.0
+  ],
+  "seat_8": [
+   7.27,
+   -7.5,
+   0.47,
+   90.0
+  ],
+  "seat_9": [
+   4.33,
+   -4.4,
+   0.47,
+   90.0
+  ],
+  "seat_10": [
+   4.91,
+   -4.4,
+   0.47,
+   90.0
+  ],
+  "seat_11": [
+   5.49,
+   -4.4,
+   0.47,
+   90.0
+  ],
+  "seat_12": [
+   6.07,
+   -4.4,
+   0.47,
+   90.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "rect",
+   "p": [
+    10.2,
+    0.0,
+    4.2
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 484,
+   "color": "ffe6c2",
+   "radius": 9,
+   "cone": 80,
+   "size": [
+    1,
+    14
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    13.7,
+    17.5,
+    12.6
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 198,
+   "color": "9fc4ff",
+   "radius": 9,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    1.0,
+    9.46,
+    2.6
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 154,
+   "color": "dfe8ff",
+   "radius": 6,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    1.2,
+    -5.6,
+    3.91
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 330,
+   "color": "ffe9cc",
+   "radius": 8,
+   "cone": 80,
+   "size": [
+    0.35,
+    2.6
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    1.2,
+    0.0,
+    3.91
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 330,
+   "color": "ffe9cc",
+   "radius": 8,
+   "cone": 80,
+   "size": [
+    0.35,
+    2.6
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    1.2,
+    5.6,
+    3.91
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 330,
+   "color": "ffe9cc",
+   "radius": 8,
+   "cone": 80,
+   "size": [
+    0.35,
+    2.6
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    5.4,
+    -5.6,
+    3.91
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 330,
+   "color": "ffe9cc",
+   "radius": 8,
+   "cone": 80,
+   "size": [
+    0.35,
+    2.6
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    5.4,
+    0.0,
+    3.91
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 330,
+   "color": "ffe9cc",
+   "radius": 8,
+   "cone": 80,
+   "size": [
+    0.35,
+    2.6
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "rect",
+   "p": [
+    5.4,
+    5.6,
+    3.91
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 330,
+   "color": "ffe9cc",
+   "radius": 8,
+   "cone": 80,
+   "size": [
+    0.35,
+    2.6
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    -0.2,
+    0.0,
+    3.2
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 198,
+   "color": "ffd6a0",
+   "radius": 6,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": false,
+   "flicker": 0.0
+  }
+ ],
+ "props": [
+  {
+   "mesh": "bench_deco",
+   "p": [
+    9.6,
+    6.6,
+    0.022
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "bench_deco",
+   "p": [
+    9.6,
+    -6.6,
+    0.022
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "trash_bin",
+   "p": [
+    9.5,
+    4.3,
+    0.022
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "newspaper_box",
+   "p": [
+    9.3,
+    -4.4,
+    0.022
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "vending_soda",
+   "p": [
+    7.75,
+    7.75,
+    0.024
+   ],
+   "yaw": -90.0,
+   "scale": 1.0
+  }
+ ],
+ "glass": true,
+ "problems": [],
+ "rooms": [
+  {
+   "name": "lobby",
+   "min": [
+    -1.5,
+    -8.2,
+    0
+   ],
+   "max": [
+    8.4,
+    8.2,
+    4.2
+   ],
+   "ev_day": 8.7,
+   "ev_night": 2.2
+  }
+ ]
+}

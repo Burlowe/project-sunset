@@ -1,0 +1,34 @@
+{
+ "id": "grass_beach",
+ "team": "props",
+ "tris": 2184,
+ "size": [
+  1.71,
+  1.76,
+  1.29
+ ],
+ "min": [
+  -0.84,
+  -0.92,
+  -0.11
+ ],
+ "max": [
+  0.87,
+  0.83,
+  1.19
+ ],
+ "materials": [
+  "Foliage_Blade",
+  "Foliage_Petal"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "none",
+ "what": "sea oats on the dune, 1.2 m",
+ "breakable": false,
+ "instances": 700
+}

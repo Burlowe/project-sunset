@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+UE_ROOT="${UE_ROOT:-C:/Program Files/Epic Games/UE_5.9}"
+# Pictures of the town from inside the game.  Tools/world/shoot.sh <step> [view ...]    env: MAP, HOUR=17.6, WARM=seconds, OUT=folder, W=1920 H=1080, CMDS="cmd;cmd" EXTRA="-SkyLook=file"
+# Views live in Tools/world/views.py: coast luna downtown homes aerial (the five fixed ones) and more.
+HERE="$(cd "$(dirname "$0")/../.." && pwd -W)"; cd "$HERE"; . Tools/env.sh; STEP="$1"; shift; export JSON="Saved/world_shoot_$STEP.json"; $PY Tools/world/views.py "$STEP" "$@" || exit 1; E="${UE_ROOT}/Engine/Binaries/Win64/UnrealEditor-Cmd.exe"; LOG="$HERE/Saved/Logs/run_world_shoot_$STEP.log"; P="${PROJECT:-$HERE}"; [ -n "$PROJECT" ] || [ -f Source/Sunset/World/SunsetOcean.cpp ] || P="$HERE/.wt/integ"   # the sky and the lamps live in the merged checkout; PROJECT=<folder> chooses another one
+rm -f "$LOG"; MSYS_NO_PATHCONV=1 MSYS2_ARG_CONV_EXCL="*" python Tools/heavy.py --name builder_shoot --wait ${WAIT:-3500} --timeout ${T_MAX:-600} -- "$E" "$P/ProjectSunset.uproject" "${MAP:-/Game/Maps/SantaVela}" -game -RenderOffScreen -nosound -ResX=${W:-1920} -ResY=${H:-1080} -windowed "-ExecCmds=py $HERE/Tools/world/shoot.py $JSON" ${EXTRA:-} -unattended -nosplash -NoCrashDialog "-abslog=$LOG" > Saved/Logs/out_world_shoot_$STEP.txt 2>&1
+RC=$?; grep '\[heavy\]' Saved/Logs/out_world_shoot_$STEP.txt; grep -E "WORLD|LogPython: Error|Fatal|Assertion|error X|Failed to compile" "$LOG" | cut -c1-240 | tail -${LINES_MAX:-25}; exit $RC

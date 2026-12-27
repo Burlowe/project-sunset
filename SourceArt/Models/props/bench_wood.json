@@ -1,0 +1,47 @@
+{
+ "id": "bench_wood",
+ "team": "props",
+ "tris": 2964,
+ "size": [
+  0.66,
+  1.8,
+  0.87
+ ],
+ "min": [
+  -0.35,
+  -0.9,
+  -0.01
+ ],
+ "max": [
+  0.31,
+  0.9,
+  0.86
+ ],
+ "materials": [
+  "Metal_Dark",
+  "Pr_Teak"
+ ],
+ "points": {
+  "seat_1": [
+   0.02,
+   -0.42,
+   0.43,
+   0.0
+  ],
+  "seat_2": [
+   0.02,
+   0.42,
+   0.43,
+   0.0
+  ]
+ },
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "bench with wooden slats and cast iron ends, 1.8 m along Y, looks to +X; points seat_1, seat_2",
+ "breakable": false,
+ "instances": 60
+}

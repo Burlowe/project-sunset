@@ -1,0 +1,69 @@
+{
+ "id": "hydrant",
+ "team": "props",
+ "ai": "Pixal3D",
+ "tris": 8998,
+ "size": [
+  0.45,
+  0.47,
+  0.79
+ ],
+ "min": [
+  -0.23,
+  -0.24,
+  0.0
+ ],
+ "max": [
+  0.23,
+  0.24,
+  0.79
+ ],
+ "materials": [
+  "AI_hydrant"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "hull",
+ "solid": [],
+ "what": "fire hydrant",
+ "breakable": true,
+ "instances": 60,
+ "texture_size": {
+  "color": [
+   2048,
+   1024
+  ],
+  "orm": [
+   2048,
+   1024
+  ],
+  "normal": [
+   2048,
+   1024
+  ]
+ },
+ "raw": {
+  "tris": 8998,
+  "size": [
+   0.491,
+   0.573,
+   0.856
+  ],
+  "bytes": 15417968
+ },
+ "cleaned": {
+  "floating_parts": 0,
+  "floating_area": 0.0,
+  "islands": 2,
+  "level_deg": 18.0,
+  "turn_deg": 90,
+  "scale": 0.96,
+  "flipped": 0
+ },
+ "rejected": false,
+ "bytes": 6865728
+}

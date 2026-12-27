@@ -1,0 +1,36 @@
+{
+ "id": "shells",
+ "team": "props",
+ "tris": 10840,
+ "size": [
+  0.73,
+  0.65,
+  0.06
+ ],
+ "min": [
+  -0.34,
+  -0.31,
+  -0.01
+ ],
+ "max": [
+  0.4,
+  0.34,
+  0.05
+ ],
+ "materials": [
+  "Pr_Shell",
+  "Pr_ShellPink",
+  "Trim_Coral",
+  "Trim_Cream"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "handful of shells and a starfish on 80 cm",
+ "breakable": false,
+ "instances": 130
+}

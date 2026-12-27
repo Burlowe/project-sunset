@@ -1,0 +1,5 @@
+# the pause of the garbage collector while cars come and go
+quality 2
+scene coast
+wait 4
+drive a 110 135

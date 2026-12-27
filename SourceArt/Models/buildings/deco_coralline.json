@@ -1,0 +1,283 @@
+{
+ "id": "deco_coralline",
+ "team": "deco",
+ "tris": 143776,
+ "size": [
+  22.76,
+  24.9,
+  18.53
+ ],
+ "min": [
+  -11.0,
+  -12.45,
+  0.0
+ ],
+ "max": [
+  11.76,
+  12.45,
+  18.53
+ ],
+ "materials": [
+  "Deco_Leaf",
+  "Glass_Store",
+  "Glass_Window",
+  "Lamp_Warm",
+  "Metal_Dark",
+  "Metal_Grey",
+  "Neon_Orange",
+  "Neon_Pink",
+  "Roof_Gravel",
+  "Stucco_Coral",
+  "Stucco_White",
+  "Terrazzo_Pink",
+  "Trim_Brass",
+  "Trim_White"
+ ],
+ "points": {
+  "seat_7": [
+   8.8,
+   -3.707,
+   0.92,
+   240.0
+  ],
+  "seat_8": [
+   8.0,
+   -5.093,
+   0.92,
+   420.0
+  ],
+  "seat_9": [
+   8.7,
+   -6.607,
+   0.92,
+   240.0
+  ],
+  "seat_10": [
+   7.9,
+   -7.993,
+   0.92,
+   420.0
+  ],
+  "seat_11": [
+   8.8,
+   -9.307,
+   0.92,
+   240.0
+  ],
+  "seat_12": [
+   8.0,
+   -10.693,
+   0.92,
+   420.0
+  ],
+  "seat_1": [
+   8.8,
+   5.093,
+   0.92,
+   240.0
+  ],
+  "seat_2": [
+   8.0,
+   3.707,
+   0.92,
+   420.0
+  ],
+  "seat_3": [
+   8.7,
+   7.993,
+   0.92,
+   240.0
+  ],
+  "seat_4": [
+   7.9,
+   6.607,
+   0.92,
+   420.0
+  ],
+  "seat_5": [
+   8.8,
+   10.693,
+   0.92,
+   240.0
+  ],
+  "seat_6": [
+   8.0,
+   9.307,
+   0.92,
+   420.0
+  ],
+  "door": [
+   7.0,
+   0.0,
+   0.45,
+   0.0
+  ],
+  "terrace": [
+   9.4,
+   5.8,
+   0.45,
+   0.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    8.6,
+    6.0,
+    3.3
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1000,
+   "color": "ffd9a0",
+   "radius": 8,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    8.6,
+    -6.0,
+    3.3
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1000,
+   "color": "ffd9a0",
+   "radius": 8,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "spot",
+   "p": [
+    8.6,
+    0.0,
+    3.65
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1200,
+   "color": "ffe2b0",
+   "radius": 7,
+   "cone": 65,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    4.4,
+    0.0,
+    3.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1300,
+   "color": "ffcf90",
+   "radius": 8,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    10.9,
+    0.0,
+    8.4
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 900,
+   "color": "ff7a80",
+   "radius": 9,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [
+  {
+   "mesh": "vine_bougainvillea",
+   "p": [
+    5.0,
+    11.62,
+    0.0
+   ],
+   "yaw": 90.0,
+   "scale": 1.15
+  },
+  {
+   "mesh": "vine_bougainvillea",
+   "p": [
+    -5.4,
+    11.62,
+    0.0
+   ],
+   "yaw": 90.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "bin_wheelie_green",
+   "p": [
+    -10.2,
+    5.9,
+    0.0
+   ],
+   "yaw": 180.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "dumpster",
+   "p": [
+    -10.2,
+    4.7,
+    0.0
+   ],
+   "yaw": 180.0,
+   "scale": 1.0
+  }
+ ],
+ "glass": true,
+ "problems": []
+}

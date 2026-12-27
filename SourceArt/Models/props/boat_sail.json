@@ -1,0 +1,86 @@
+{
+ "id": "boat_sail",
+ "team": "homes",
+ "tris": 12627,
+ "size": [
+  9.71,
+  3.19,
+  14.18
+ ],
+ "min": [
+  -5.05,
+  -1.52,
+  -1.68
+ ],
+ "max": [
+  4.66,
+  1.67,
+  12.5
+ ],
+ "materials": [
+  "Antifoul_Red",
+  "Fabric_Blue",
+  "Fabric_White",
+  "Gelcoat_Navy",
+  "Gelcoat_White",
+  "Glass_Yacht",
+  "Lamp_Warm",
+  "Porcelain",
+  "Rope",
+  "Timber_Teak",
+  "Trim_Aluminium",
+  "Trim_Black",
+  "Trim_Chrome"
+ ],
+ "points": {
+  "seat_1": [
+   -2.0,
+   0.45,
+   0.8,
+   -90.0
+  ],
+  "helm": [
+   -3.5,
+   0.0,
+   0.42,
+   0.0
+  ],
+  "board": [
+   -1.5,
+   1.4,
+   0.943,
+   90.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    -0.9,
+    0.0,
+    1.75
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 160,
+   "color": "ffc98a",
+   "radius": 3,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": false,
+ "problems": [
+  "goes 1.68 m below the ground"
+ ],
+ "collision": "mesh"
+}

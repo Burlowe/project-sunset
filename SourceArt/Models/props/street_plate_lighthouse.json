@@ -1,0 +1,34 @@
+{
+ "id": "street_plate_lighthouse",
+ "team": "props",
+ "tris": 216,
+ "size": [
+  0.08,
+  1.19,
+  0.22
+ ],
+ "min": [
+  -0.04,
+  -0.04,
+  -0.11
+ ],
+ "max": [
+  0.04,
+  1.15,
+  0.11
+ ],
+ "materials": [
+  "Metal_Dark",
+  "Sign_PrStLighthouse"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "double-sided street name plate 'lighthouse', 1.1 m, sticks out along +Y from the pole axis (origin)",
+ "breakable": false,
+ "instances": 8
+}

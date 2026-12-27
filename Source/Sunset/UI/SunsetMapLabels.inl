@@ -1,0 +1,36 @@
+// Written by Tools/ui/draw_map.py from the plan of the town. Do not edit.
+// name, north m, east m, angle on the map in degrees
+static const FSunsetStreetLabel GStreetLabels[] = {
+	{ TEXT("Sunset Drive"), -64.f, -194.f, -91.8f },
+	{ TEXT("Sunset Drive"), 185.f, -187.f, -85.5f },
+	{ TEXT("Coralline Ave"), -59.f, -74.f, -91.6f },
+	{ TEXT("Coralline Ave"), 190.f, -68.f, -86.2f },
+	{ TEXT("Flamboyan Ave"), -57.f, 40.f, -91.3f },
+	{ TEXT("Flamboyan Ave"), 192.f, 45.f, -86.9f },
+	{ TEXT("Palmetto Ave"), -60.f, 157.f, -91.0f },
+	{ TEXT("Palmetto Ave"), 189.f, 161.f, -87.5f },
+	{ TEXT("Bayline Road"), -64.f, 256.f, -90.8f },
+	{ TEXT("Bayline Road"), 185.f, 259.f, -88.1f },
+	{ TEXT("Lighthouse St"), -247.f, -123.f, -2.6f },
+	{ TEXT("Lighthouse St"), -244.f, 109.f, 1.3f },
+	{ TEXT("Luna St"), -121.f, -12.f, -0.9f },
+	{ TEXT("Luna St"), -126.f, 208.f, 2.6f },
+	{ TEXT("Solstice Blvd"), -2.f, -135.f, -2.6f },
+	{ TEXT("Solstice Blvd"), 1.f, 101.f, 1.3f },
+	{ TEXT("Marlin St"), 123.f, -132.f, -2.6f },
+	{ TEXT("Marlin St"), 126.f, 103.f, 1.3f },
+	{ TEXT("Northshore St"), 253.f, -123.f, -2.6f },
+	{ TEXT("Northshore St"), 256.f, 109.f, 1.3f },
+};
+static const TPair<const TCHAR*, const TCHAR*> GStreetNames[] = {
+	{ TEXT("sunset"), TEXT("Sunset Drive") },
+	{ TEXT("coralline"), TEXT("Coralline Ave") },
+	{ TEXT("flamboyan"), TEXT("Flamboyan Ave") },
+	{ TEXT("palmetto"), TEXT("Palmetto Ave") },
+	{ TEXT("bayline"), TEXT("Bayline Road") },
+	{ TEXT("lighthouse"), TEXT("Lighthouse St") },
+	{ TEXT("luna"), TEXT("Luna St") },
+	{ TEXT("solstice"), TEXT("Solstice Blvd") },
+	{ TEXT("marlin"), TEXT("Marlin St") },
+	{ TEXT("northshore"), TEXT("Northshore St") },
+};

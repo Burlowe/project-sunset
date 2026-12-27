@@ -1,0 +1,34 @@
+{
+ "id": "towel_striped",
+ "team": "props",
+ "tris": 5208,
+ "size": [
+  1.97,
+  1.02,
+  0.05
+ ],
+ "min": [
+  -0.99,
+  -0.51,
+  -0.0
+ ],
+ "max": [
+  0.99,
+  0.51,
+  0.05
+ ],
+ "materials": [
+  "Fabric_White",
+  "Sign_PrTowelA"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "beach towel, coral and aqua stripes, 1.9 m along X",
+ "breakable": false,
+ "instances": 70
+}

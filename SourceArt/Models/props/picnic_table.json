@@ -1,0 +1,34 @@
+{
+ "id": "picnic_table",
+ "team": "props",
+ "tris": 1060,
+ "size": [
+  1.75,
+  1.9,
+  0.79
+ ],
+ "min": [
+  -0.87,
+  -0.95,
+  -0.02
+ ],
+ "max": [
+  0.87,
+  0.95,
+  0.76
+ ],
+ "materials": [
+  "Pr_Teak",
+  "Trim_Aluminium"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "wooden picnic table with two benches, 1.9 m along Y",
+ "breakable": true,
+ "instances": 18
+}

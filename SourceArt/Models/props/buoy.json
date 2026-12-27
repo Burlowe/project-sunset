@@ -1,0 +1,66 @@
+{
+ "id": "buoy",
+ "team": "homes",
+ "tris": 1528,
+ "size": [
+  2.06,
+  2.06,
+  5.21
+ ],
+ "min": [
+  -1.03,
+  -1.03,
+  -2.5
+ ],
+ "max": [
+  1.03,
+  1.03,
+  2.71
+ ],
+ "materials": [
+  "Metal_Dark",
+  "Metal_Red",
+  "Metal_White",
+  "Neon_Red",
+  "Rubber"
+ ],
+ "points": {
+  "lamp": [
+   0.0,
+   0.0,
+   2.5,
+   0.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    0.0,
+    0.0,
+    2.7
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 120,
+   "color": "ff5040",
+   "radius": 5,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 1.0
+  }
+ ],
+ "props": [],
+ "glass": false,
+ "problems": [
+  "goes 2.50 m below the ground"
+ ],
+ "collision": "hull"
+}

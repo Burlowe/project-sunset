@@ -1,0 +1,18 @@
+{
+"_doc": "Team downtown. Clutter_Downtown: colour swatches and small pictures in ONE texture (explicit 0..1 UVs, tile 1; made by Tools/art/downtown/atlas.py). No normal or height map needed.",
+"Clutter_Downtown": {"tex": "downtown_clutter", "color": "ffffff", "tile": 1, "rough": 0.62},
+"Stone_Lime": {"tex": "concrete_smooth", "color": "e9dcc3", "tile": 2.2, "rough": [0.55, 0.82]},
+"Stone_LimeDark": {"tex": "concrete_smooth", "color": "b5a68b", "tile": 2.2, "rough": [0.6, 0.85]},
+"Stone_Granite": {"tex": "terrazzo_pink", "color": "4c5257", "tile": 1.4, "rough": [0.18, 0.4]},
+"Metal_Bronze": {"tex": "metal_brushed", "color": "8a6239", "tile": 1.2, "rough": [0.28, 0.5], "metal": 0.9},
+"Metal_BronzeDark": {"tex": "metal_painted", "color": "4a3a2e", "tile": 2, "rough": [0.35, 0.6], "metal": 0.4},
+"Metal_Panel": {"tex": "metal_painted", "color": "dfe3e6", "tile": 2, "rough": [0.25, 0.45], "metal": 0.3},
+"Paint_ParkTeal": {"tex": "metal_painted", "color": "2fa3a0", "tile": 2, "rough": [0.35, 0.6]},
+"Paint_ParkCoral": {"tex": "metal_painted", "color": "f07a5c", "tile": 2, "rough": [0.35, 0.6]},
+"Sign_DT_Laundry": {"kind": "sign", "tex": "dt_laundry", "color": "ffffff", "emit": 4},
+"Sign_DT_Bakery": {"kind": "sign", "tex": "dt_bakery", "color": "ffffff", "emit": 4},
+"Sign_DT_Barber": {"kind": "sign", "tex": "dt_barber", "color": "ffffff", "emit": 4},
+"Sign_DT_Parking": {"kind": "sign", "tex": "dt_parking", "color": "ffffff", "emit": 5},
+"Sign_DT_Vacancy": {"kind": "sign", "tex": "dt_vacancy", "color": "ffffff", "emit": 6},
+"Sign_DT_Cafe": {"kind": "sign", "tex": "dt_cafe", "color": "ffffff", "emit": 4}
+}

@@ -1,0 +1,36 @@
+{
+ "id": "pool_chair",
+ "team": "props",
+ "tris": 1432,
+ "size": [
+  1.87,
+  0.7,
+  0.96
+ ],
+ "min": [
+  -0.86,
+  -0.35,
+  -0.0
+ ],
+ "max": [
+  1.01,
+  0.35,
+  0.96
+ ],
+ "materials": [
+  "Fabric_Teal",
+  "Fabric_White",
+  "Metal_White",
+  "Plastic_Black"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "sun lounger with a white frame and thick cushion, back raised, head at -X, 2.0 m",
+ "breakable": false,
+ "instances": 90
+}

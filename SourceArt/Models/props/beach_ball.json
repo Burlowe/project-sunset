@@ -1,0 +1,36 @@
+{
+ "id": "beach_ball",
+ "team": "props",
+ "tris": 2380,
+ "size": [
+  0.42,
+  0.42,
+  0.42
+ ],
+ "min": [
+  -0.21,
+  -0.21,
+  0.0
+ ],
+ "max": [
+  0.21,
+  0.21,
+  0.42
+ ],
+ "materials": [
+  "Plastic_Blue",
+  "Plastic_Red",
+  "Plastic_Yellow",
+  "Trim_White"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "hull",
+ "what": "beach ball, 42 cm, origin on the ground",
+ "breakable": false,
+ "instances": 30
+}

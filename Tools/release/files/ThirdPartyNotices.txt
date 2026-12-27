@@ -1,0 +1,16 @@
+PROJECT SUNSET - THIRD PARTY NOTICES
+
+Project Sunset uses the Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+
+Characters are based on MetaHuman by Epic Games.
+Voice of Benny Ortega: Pronalt. Not to be used for voice cloning or AI training.
+@VOICES@Radio songs made with ACE Music — https://acemusic.ai
+Sound effects made with OpenAI Codex. Motions made with NVIDIA Kimodo.
+Pictures and 3D models made with MOSS Image, FLUX.2 [klein], Krea 2, Pixal3D, TRELLIS.2 and Blender.
+Parts of this game were generated with artificial intelligence.
+
+Roboto: Copyright Google, Apache License 2.0.
+Animation Compression Library: Copyright (c) 2017 Nicholas Frechette & contributors, MIT License.
+
+The full licence texts follow.

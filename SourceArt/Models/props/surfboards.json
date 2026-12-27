@@ -1,0 +1,78 @@
+{
+ "id": "surfboards",
+ "team": "props",
+ "ai": "Pixal3D",
+ "tris": 9992,
+ "size": [
+  1.16,
+  1.01,
+  2.45
+ ],
+ "min": [
+  -0.58,
+  -0.51,
+  -0.0
+ ],
+ "max": [
+  0.58,
+  0.51,
+  2.45
+ ],
+ "materials": [
+  "AI_surfboards"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "solid": [
+  [
+   0.009,
+   -0.015,
+   1.199,
+   1.13,
+   0.922,
+   2.398
+  ]
+ ],
+ "what": "rack with four surfboards",
+ "breakable": true,
+ "instances": 12,
+ "texture_size": {
+  "color": [
+   2048,
+   2048
+  ],
+  "orm": [
+   2048,
+   2048
+  ],
+  "normal": [
+   2048,
+   2048
+  ]
+ },
+ "raw": {
+  "tris": 9992,
+  "size": [
+   0.477,
+   0.52,
+   0.869
+  ],
+  "bytes": 9405612
+ },
+ "cleaned": {
+  "floating_parts": 0,
+  "floating_area": 0.0,
+  "islands": 1,
+  "level_deg": 6.2,
+  "turn_deg": 141.5,
+  "scale": 2.894,
+  "flipped": 0
+ },
+ "rejected": false,
+ "bytes": 4281904
+}

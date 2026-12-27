@@ -1,0 +1,36 @@
+{
+ "id": "chalk_sign",
+ "team": "props",
+ "tris": 504,
+ "size": [
+  0.51,
+  0.66,
+  1.05
+ ],
+ "min": [
+  -0.26,
+  -0.33,
+  -0.0
+ ],
+ "max": [
+  0.26,
+  0.33,
+  1.05
+ ],
+ "materials": [
+  "Pr_Teak",
+  "Pr_TeakDark",
+  "Sign_PrChalk",
+  "Trim_Brass"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "folding chalkboard of the cafe, 1.05 m, two sides (+X and -X)",
+ "breakable": true,
+ "instances": 18
+}

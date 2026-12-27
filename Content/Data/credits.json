@@ -1,0 +1,39 @@
+{
+ "_doc": "Page 'Emeği Geçenler' (Source/Sunset/UI/SunsetCredits.cpp). A line is role + name, or text. needs computer_voices: only shown when voices.json holds lines made with Higgs Audio. Notices of other companies stay in their original words.",
+ "sections": [
+  {"title": "PROJECT SUNSET", "lines": [
+   {"role": "Fikir, yönetim, yayın", "name": "Pronalt"},
+   {"text": "Bu oyunun büyük bölümü (kod, görseller, modeller, hareketler, müzik ve sesler) yapay zekâ ile üretildi."}
+  ]},
+  {"title": "SESLENDİRME", "lines": [
+   {"role": "Benny Ortega", "name": "Pronalt"},
+   {"text": "Benny'nin sesi gerçek bir insana aittir: kopyası üretilemez, yapay zekâ eğitiminde kullanılamaz."},
+   {"role": "Diğer karakterler", "name": "Bilgisayar sesi, Boson AI Higgs Audio", "needs": "computer_voices"},
+   {"text": "This audio was created with Boson AI's Higgs Audio — https://www.boson.ai/higgs-audio", "needs": "computer_voices"}
+  ]},
+  {"title": "MÜZİK VE SES", "lines": [
+   {"role": "Radyo şarkıları", "name": "Radio songs made with ACE Music — https://acemusic.ai"},
+   {"role": "Ses efektleri", "name": "OpenAI Codex ve kodla yazılmış sesler"}
+  ]},
+  {"title": "KARAKTERLER VE HAREKET", "lines": [
+   {"role": "Karakterler", "name": "Characters are based on MetaHuman by Epic Games."},
+   {"role": "Hareketler", "name": "NVIDIA Kimodo ve Epic Games örnek animasyonları"}
+  ]},
+  {"title": "RESİMLER VE MODELLER", "lines": [
+   {"role": "Resimler", "name": "MOSS Image, FLUX.2 [klein], Krea 2"},
+   {"role": "3B modeller", "name": "Blender, Pixal3D, TRELLIS.2"}
+  ]},
+  {"title": "YAZI TİPİ VE YAZILIM", "lines": [
+   {"role": "Roboto", "name": "Copyright Google, Apache License 2.0"},
+   {"role": "Animation Compression Library", "name": "Copyright (c) 2017 Nicholas Frechette & contributors, MIT License"}
+  ]},
+  {"title": "UNREAL ENGINE", "lines": [
+   {"text": "Project Sunset uses the Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere."},
+   {"text": "Unreal® Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved."}
+  ]},
+  {"title": "SANTA VELA", "lines": [
+   {"text": "Santa Vela, içindeki insanlar, markalar ve olaylar hayal ürünüdür."},
+   {"text": "Oynadığın için teşekkürler. İyi gün batımları."}
+  ]}
+ ]
+}

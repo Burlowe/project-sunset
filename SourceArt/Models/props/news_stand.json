@@ -1,0 +1,78 @@
+{
+ "id": "news_stand",
+ "team": "props",
+ "tris": 1118,
+ "size": [
+  2.34,
+  2.72,
+  2.65
+ ],
+ "min": [
+  -0.79,
+  -1.36,
+  0.0
+ ],
+ "max": [
+  1.55,
+  1.36,
+  2.65
+ ],
+ "materials": [
+  "Awning_Green",
+  "Metal_Dark",
+  "Metal_Green",
+  "Pr_CreamPaint",
+  "Pr_Teak",
+  "Sign_PrMags",
+  "Sign_PrNews",
+  "Trim_Cream",
+  "Trim_White"
+ ],
+ "points": {
+  "counter": [
+   1.1,
+   0.0,
+   0.0,
+   180.0
+  ],
+  "seller": [
+   -0.35,
+   0.0,
+   0.1,
+   0.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    0.35,
+    0.0,
+    2.25
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 700,
+   "color": "ffd9a0",
+   "radius": 5,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "mesh",
+ "what": "newspaper kiosk 2.4 x 1.4 m, 2.75 m high, open to +X, magazines, awning",
+ "breakable": false,
+ "instances": 6
+}

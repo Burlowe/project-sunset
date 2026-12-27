@@ -1,0 +1,11 @@
+{
+ "lola": "<|emotion:amusement|><|prosody:expressive_high|>Bak sen, kim gelmiş! Sekiz yıldır neredeydin, ha? <|sfx:laughter|>Hah, dur, sakın anlatma. <|emotion:bitterness|>Bir kere aradın mı? Aramadın. <|emotion:affection|>Neyse, gel bakalım, kahve taze.",
+ "teo": "<|emotion:amusement|><|prosody:expressive_high|>Yol uzundu, ben kısa anlatayım: geldim. <|prosody:pause|> <|emotion:surprise|>Ciddi misin? Bu arabayla mı? <|sfx:sigh|>Of, tamam, tamam. <|emotion:determination|>Anahtarı ver, gerisini bana bırak.",
+ "dex": "<|emotion:enthusiasm|><|prosody:expressive_high|>Hoş geldin, hoş geldin! Şu kaputa bak, ayna gibi! <|emotion:affection|>Ben buna araba demem, sevgilim derim. <|emotion:surprise|>Fiyatı mı? Aman canım, para konuşup bu güzel anı bozmayalım şimdi!",
+ "ruiz": "<|emotion:contemplation|><|prosody:pitch_low|>Deniz var ya evlat, deniz hiç acele etmez. <|prosody:pause|> Bir gece ay öyle parladı ki, balıklar gündüz oldu sandı. <|sfx:laughter|>Heh heh. <|emotion:contentment|>İster inan, ister inanma.",
+ "hale": "<|emotion:determination|>Komiser Hale. Kısa konuşacağım, çünkü mesaim bitti. <|emotion:bitterness|>Bu şehirde herkesin bir fiyatı var diyorlar. Benimki yok. <|prosody:pause|> <|emotion:determination|>Kapıyı kapatın, oturun ve baştan anlatın.",
+ "crane": "<|emotion:contentment|><|prosody:speed_slow|>Ah, buyurun, rica ederim, oturun. Ben kimseye bağırmam, gerek duymam. <|prosody:pause|> <|emotion:pride|>Güzel bir eviniz var, öyle kalsın isterim. <|emotion:contentment|>Siz düşünün, acelemiz yok. Cuma uygun mu?",
+ "nina": "<|emotion:contemplation|>Gece uzun, sözüm kısa. Burada müzik yüksek, sırlar alçak sesle konuşulur. <|emotion:amusement|><|prosody:expressive_high|>Sen dans etmeye mi geldin, yoksa soru sormaya mı? <|prosody:pause|> Peki. Otur, ama ceketini çıkarma.",
+ "sorel": "<|emotion:pride|><|prosody:expressive_high|>Kim geldi, bakın hele! Kahraman gelmiş! <|sfx:laughter|>Haha! <|emotion:anger|>Bu yol benim, bu akşam da benim. <|emotion:disgust|>Sen o hurdayla mı yarışacaksın? <|emotion:pride|>Tozumu yut, sonra konuşuruz!",
+ "nergis": "<|emotion:affection|><|prosody:expressive_high|>Ah evladım, yavaş ol, dizlerim ağrıyor. <|sfx:sigh|>Of, of. <|emotion:contentment|>Torunum evleniyor bugün, biliyor musun? <|emotion:fear|>Aman dikkat et, kutu devrilmesin! <|emotion:relief|>Hah, şöyle, oldu işte."
+}

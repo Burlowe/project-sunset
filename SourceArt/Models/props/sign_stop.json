@@ -1,0 +1,35 @@
+{
+ "id": "sign_stop",
+ "team": "props",
+ "tris": 454,
+ "size": [
+  0.26,
+  0.75,
+  2.86
+ ],
+ "min": [
+  -0.13,
+  -0.38,
+  0.0
+ ],
+ "max": [
+  0.13,
+  0.38,
+  2.86
+ ],
+ "materials": [
+  "Concrete_Smooth",
+  "Sign_PrStop",
+  "Trim_Aluminium"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "stop sign",
+ "breakable": true,
+ "instances": 40
+}

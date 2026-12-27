@@ -1,0 +1,92 @@
+{
+ "shops": {
+  "dealer": {
+   "door": "Arabalara bak", "title": "Halcyon Motors", "bays": ["dealer@6,-24,180", "dealer@6,-29,180", "dealer@6,-34,180"],
+   "greetings": ["Dokunabilirsin. Koklayabilirsin de. Taksit yapmıyorum.", "Bugün sana hangi pişmanlığı satayım?", "Camdaki parmak izleri senin mi? Güzel, demek ki geri geldin."],
+   "discount": {"after": "gun_batimi_kupasi", "factor": 0.85},
+   "cars": {
+    "pico": {"about": "Küçük, dürüst, park yeri derdi yok. Yokuşta biraz konuşur."},
+    "meridian": {"about": "Dört kapı, sakin huy. Kimse dönüp bakmaz; bazen istediğin tam da budur."},
+    "hauler": {"about": "İçine bir daire sığar. Virajda da daire gibi döner."},
+    "drover": {"about": "Kumda, çamurda, kaldırımda gider. Kaldırımı ben söylemedim."},
+    "ridgeback": {"about": "Yüksek oturursun, trafiğe tepeden bakarsın. Trafik de buna alışır."},
+    "strix": {"about": "Sahil yolunda gün batımını yakalayan tek araba. Gerisini lastikler anlatsın.", "after": "kirmizi_iz", "locked": "Dex bunu tanımadığına satmıyor"}
+   }
+  },
+  "garage": {
+   "door": "Garajı kullan", "title": "Lola'nın Garajı", "bays": ["garage@6,-18,180", "garage@6,-23,180", "garage@6,-28,180"],
+   "greetings": ["Arabaya ne yaptın? Dur, söyleme. Fiyatı söyleyeyim.", "Elimi kirletmeyeceksen dükkânı işgal etme.", "Bak, yine geldi. Araba değil, sen."],
+   "repair": "Kaporta, cam, far, motor. Lola'nın elinden sağlam çıkar."
+  },
+  "clothes": {
+   "door": "Kıyafetlere bak", "title": "Ola Moda",
+   "greetings": ["O gömlekle mi geldin? Cesaretini sevdim.", "Aynamız dürüsttür, uyarayım.", "Beden sormam, bakınca anlarım."]
+  },
+  "market": {
+   "door": "Alışveriş yap", "title": "Fresco Market", "tab": "Raflar",
+   "greetings": ["Soğuklar arkada, dertler kasada.", "Fişini al, patron saymayı seviyor."],
+   "items": [
+    {"id": "su", "name": "Soğuk su", "price": 3, "heal": 8, "about": "Santa Vela'da öğlenin ilacı."},
+    {"id": "muz", "name": "Muz", "price": 4, "heal": 12, "about": "Kabuğunu yere atma, bu şehir kaydırmak için bahane arıyor."},
+    {"id": "sandvic", "name": "Hindili sandviç", "price": 11, "heal": 30, "about": "Bugün yapılmış. Etiket öyle diyor."},
+    {"id": "ilk_yardim", "name": "İlk yardım çantası", "price": 60, "heal": 100, "about": "Yara bandı, sargı, bir de moral.", "done": "Kendini toparladın."}
+   ]
+  },
+  "food": {
+   "door": "Bir şeyler ye", "title": "Pelican Diner", "tab": "Menü",
+   "greetings": ["Otur nereye istersen. Kahve geliyor.", "Günün çorbası dünkü. Ama güzel.", "Mutfak açık, kalbim kapalı."],
+   "items": [
+    {"id": "kahve", "name": "Filtre kahve", "price": 5, "heal": 10, "about": "Koyu, sıcak, acelesiz."},
+    {"id": "omlet", "name": "Pelican omlet", "price": 16, "heal": 45, "about": "Üç yumurta, iki peynir, sıfır pişmanlık.", "only": ["diner"]},
+    {"id": "burger", "name": "Çift katlı burger", "price": 22, "heal": 70, "about": "İki elle tutulur, sessizce yenir.", "only": ["diner"]},
+    {"id": "limonlu_turta", "name": "Misket limonlu turta", "price": 14, "heal": 35, "about": "Tarif Kaptan Ruiz'in annesinden. Kaptan hâlâ telif bekliyor."},
+    {"id": "tost", "name": "Avokadolu tost", "price": 24, "heal": 40, "about": "Manzara fiyata dahil.", "only": ["cafe"]},
+    {"id": "ananas", "name": "Ananas suyu", "price": 12, "heal": 25, "about": "Şemsiyesi bardaktan büyük.", "only": ["cafe"]}
+   ]
+  },
+  "club": {
+   "door": "Club Pulsar'a gir", "title": "Club Pulsar", "tab": "Kapı ve bar",
+   "greetings": ["İsmin listede yok. Ama ayakkabıların fena değil.", "Nina içeride. Müzik de. Telefonunu cebinde tut."],
+   "items": [
+    {"id": "giris", "name": "Giriş", "price": 40, "heal": 100, "hours": 2.5, "stat": "club_nights", "about": "Birkaç saat dans, biraz ter, yepyeni bir sen. Zaman geçer, sağlığın yerine gelir.", "done": "Dışarı çıktığında kulakların hâlâ çalıyor.",
+     "lines": [["Nina Sol", "Dansın kötü, Varga. Ama inançlı."]]},
+    {"id": "misafir", "name": "Nina'nın misafiri", "price": 0, "heal": 100, "hours": 2.5, "stat": "club_nights", "after": "golge", "locked": "Önce Nina'nın güvenini kazan", "about": "Kapıda sıra yok, bileklik yok. Nina'nın adını söylemen yeter.", "done": "Dışarı çıktığında kulakların hâlâ çalıyor.",
+     "lines": [["Nina Sol", "Benim listemde sıra beklenmez."]]},
+    {"id": "limonata", "name": "Tuzlu limonata", "price": 9, "heal": 15, "about": "Kulübün en masum içeceği. En pahalısı da sayılır."}
+   ]
+  },
+  "fuel": {
+   "door": "Tidal Fuel", "title": "Tidal Fuel", "tab": "Kasa",
+   "greetings": ["Pompa üç bozuk. Bir ile iki de huysuz.", "Fişi atma, çekilişe katılıyorsun. Ödül yine benzin."],
+   "items": [
+    {"id": "depo", "name": "Depoyu doldur", "price": 25, "about": "Santa Vela'da kimsenin benzini bitmez. Yine de insanın içi rahat eder.", "done": "Depo dolu, için rahat."},
+    {"id": "enerji", "name": "Enerji içeceği", "price": 6, "heal": 12, "about": "Tadı akü, etkisi de."},
+    {"id": "cikolata", "name": "Fıstıklı çikolata", "price": 4, "heal": 10, "about": "Yarısı erimiş, tamamı güzel."}
+   ]
+  }
+ },
+ "paints": [
+  {"id": "inci", "name": "İnci Beyazı", "color": "#E9E4DA", "price": 300, "about": "Temiz durduğu sürece çok şık."},
+  {"id": "antrasit", "name": "Antrasit", "color": "#23262B", "price": 300, "about": "Ciddi işler için ciddi renk."},
+  {"id": "gumus", "name": "Gümüş", "color": "#9AA0A6", "price": 300, "about": "Otoparkta arabanı kaybetmenin en kısa yolu."},
+  {"id": "mercan", "name": "Mercan", "color": "#E8553A", "price": 350, "about": "Santa Vela'nın kendi rengi."},
+  {"id": "turkuaz", "name": "Sığ Su Turkuazı", "color": "#1E9C9A", "price": 350, "about": "Deco otellerin gözdesi."},
+  {"id": "lacivert", "name": "Açık Deniz", "color": "#132A4F", "price": 350, "about": "Kaptan Ruiz onayladı."},
+  {"id": "limon", "name": "Misket Limonu", "color": "#A9C52F", "price": 400, "about": "Fark edilmemek imkânsız."},
+  {"id": "pembe", "name": "Flamingo", "color": "#E77FA2", "price": 400, "about": "Hotel Flamenca'nın önünde kaybolursun."},
+  {"id": "leylak", "name": "Alacakaranlık", "color": "#5B3E86", "price": 450, "about": "Gün battıktan sonraki on dakikanın rengi."},
+  {"id": "kirmizi", "name": "Kırmızı İz", "color": "#A60F0C", "price": 450, "about": "Strix'in fabrika kırmızısı."},
+  {"id": "altin", "name": "Kupa Altını", "color": "#C28A2C", "price": 900, "special": true, "after": "gun_batimi_kupasi", "locked": "Gün Batımı Kupası'nı kazan", "about": "Kazananlara. Lola ikinci kat verniği hediye ediyor."}
+ ],
+ "outfits": [
+  {"id": "teo_yolcu", "name": "Yol Kıyafeti", "price": 0, "mesh": "Teo_Street", "about": "Palmiyeli gömlek, eski kot. On dört saatlik otobüs yolculuğundan sağ çıktı."},
+  {"id": "teo_palmiye", "name": "Yelkenli Deniz Şortu", "price": 120, "mesh": "Teo_Beach", "about": "Kırmızı, küçük yelkenlili. Cebi yok, anahtarı sen düşün."},
+  {"id": "teo_gece", "name": "Keten Takım", "price": 1200, "mesh": "Teo_Suit", "about": "Kırışık durması tasarıma dahil. Club Pulsar'ın kapısı bunu görünce kendiliğinden açılır."},
+  {"id": "teo_deri", "name": "Yarış Ceketi", "price": 950, "mesh": "Teo_Racer", "after": "gun_batimi_kupasi", "locked": "Gün Batımı Kupası'nı kazan", "about": "Siyah deri, kırmızı şerit. Kolundaki çizik kupadan kalma."}
+ ],
+ "accessories": [
+  {"id": "acc_gozluk", "name": "Güneş Gözlüğü", "price": 90, "mesh": "Accessories/SM_Gozluk", "about": "Gün batımına bakmanın tek güvenli yolu."},
+  {"id": "acc_sapka", "name": "Balıkçı Şapkası", "price": 60, "mesh": "Accessories/SM_Sapka", "about": "Kaptan Ruiz'in onayından geçti."},
+  {"id": "acc_saat", "name": "Eski Kol Saati", "price": 340, "mesh": "Accessories/SM_Saat", "about": "Beş dakika ileri. Lola'ya karşı tek savunman."}
+ ]
+}

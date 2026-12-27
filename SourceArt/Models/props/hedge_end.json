@@ -1,0 +1,34 @@
+{
+ "id": "hedge_end",
+ "team": "props",
+ "tris": 31080,
+ "size": [
+  1.06,
+  1.16,
+  1.37
+ ],
+ "min": [
+  -0.5,
+  -0.55,
+  -0.05
+ ],
+ "max": [
+  0.55,
+  0.6,
+  1.32
+ ],
+ "materials": [
+  "Foliage_Broad",
+  "Hedge_Core"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "box",
+ "what": "hedge end, 1 m along Y; closed end at +Y, joins at y = -0.5",
+ "breakable": false,
+ "instances": 90
+}

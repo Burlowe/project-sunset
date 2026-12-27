@@ -1,0 +1,35 @@
+{
+ "id": "tree_poinciana",
+ "team": "props",
+ "tris": 236506,
+ "size": [
+  11.84,
+  10.54,
+  7.57
+ ],
+ "min": [
+  -6.03,
+  -4.75,
+  -0.21
+ ],
+ "max": [
+  5.82,
+  5.79,
+  7.36
+ ],
+ "materials": [
+  "Bark_Ficus",
+  "Foliage_Broad",
+  "Foliage_Petal"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "hull",
+ "what": "flame tree (poinciana) in bloom, 6.5 m, wide umbrella crown",
+ "breakable": false,
+ "instances": 45
+}

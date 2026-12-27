@@ -1,0 +1,28 @@
+"""Camera places for the pictures of the town, written as raw grid metres so that they stay right when the plan bends. Used by shoot.sh."""
+import json, os, sys
+from plan import *
+
+
+def V(x, y, z, tx, ty, tz, fov=74):
+    a, b = warp(x, y); c, d = warp(tx, ty); return dict(p=[a, b, z], yaw=math.degrees(math.atan2(d - b, c - a)), pitch=math.degrees(math.atan2(tz - z, math.hypot(c - a, d - b))), fov=fov)
+
+
+VIEWS = dict(gate=V(-127, -186, 1.7, -128, -150, 3.2, 70), luna2=V(-126, -110, 1.7, -129, -160, 2.6, 74), coast=V(-104, -174.4, 1.7, -20, -175.6, 3.4, 74), luna=V(-125.6, -161.5, 1.7, -128.2, -110, 2.4, 74), downtown=V(-21, -73.5, 1.7, 45, -40, 9, 80), homes=V(-181.5, 172.9, 1.75, -120, 174.4, 2.7, 74), aerial=V(-330, -330, 120, -40, -40, 0, 62),
+             prom=V(-60, -195.5, 1.7, 20, -194.5, 2.2, 74), beach=V(-60, -236, 1.7, 40, -214, 3.5, 74), cross=V(-20, -192, 3.2, 12, -168, 0, 80), kerb=V(-36, -70.2, 1.3, -14, -65.5, -.6, 62), park=V(150, -34, 1.7, 190, -4, 1.6, 78), marina=V(-20, 272, 1.7, 60, 279, 1.6, 78), lot=V(-108, -121, 1.7, -50, -108, .8, 76), south=V(-262, -140, 3.2, -330, -190, 1, 78), south2=V(-300, -60, 5, -255, -150, 3, 78), solst=V(-10.5, -62, 1.7, -6, 60, 6, 70), topc=V(-30, -200, 45, 5, -150, 0, 70), aer2=V(330, 200, 130, 40, -20, 0, 62), pier=V(-19.5, -243, 1.7, -4, -322, 4.5, 72), bay=V(60, 268, 1.7, 90, 400, 6, 80), flam=V(-100, 47, 1.7, 0, 50, 5, 72), palmetto=V(-60, 162, 1.7, 40, 165, 4, 72), plaza=V(51, -52, 1.7, 58, 0, 5, 80), gas=V(-190, 44, 1.7, -165, 70, 2, 78), top=V(0, 30, 430, 0.5, 30.2, 0, 78))
+
+
+def X(x, y, z, tx, ty, tz, fov=75): return dict(p=[x, y, z], yaw=math.degrees(math.atan2(ty - y, tx - x)), pitch=math.degrees(math.atan2(tz - z, math.hypot(tx - x, ty - y))), fov=fov)      # world metres, as in the test Tour
+def IN(mesh, p, t, fov=82, j=0):
+    """Camera inside or at a building: Blender axes of the model (x to the front, y to the left)."""
+    b = [q for q in W["buildings"] if q["mesh"] == mesh][j]; c, s = math.cos(math.radians(b["yaw"])), math.sin(math.radians(b["yaw"])); f = lambda q: (b["p"][0] + q[0] * c + q[1] * s, b["p"][1] + q[0] * s - q[1] * c, b["p"][2] + q[2]); return X(*f(p), *f(t), fov)
+
+
+VIEWS.update(t01=X(-60, -190.5, 1.7, 60, -193, 4), t02=X(-127, -168, 1.7, -127, -100, 3), t03=X(-22, 28, 1.8, 40, 70, 14), t04=X(-200, 160, 1.7, -130, 168, 2.5), t05=X(-330, -330, 130, 0, -40, 5, 70), t06=X(20, -196, 2.2, 10, -330, 3), t07=X(70, -238, 1.6, -40, -205, 6), t08=X(-5, -300, 3, -5, -190, 8), t09=X(45, -186, 1.7, 80, -165, 5), t10=X(-205, 38, 1.7, -190, 66, 2.5), t11=X(150, -30, 1.7, 186, -4, 3), t12=X(10, 268, 1.8, 40, 300, 2), t13=X(-160, 40, 1.7, -146, 70, 3), t14=X(60, 60, 92, 0, -260, 0, 80))
+VIEWS.update(mural=V(-19.4, 35.5, 1.8, -31.7, 28.5, 2.4, 66), boards=V(-4, -52, 1.8, -10, -110, 7, 70), boards2=V(4, 12, 1.8, -22, -8, 6, 62), barroof=V(80, -188, 1.8, 98, -160, 6.5, 66), club_n=V(74, -172, 1.7, 71, -146, 4.5, 72), club_s=V(41.5, -170, 1.7, 43.5, -155, 1.8, 74), teatro=V(26, -171, 1.7, 26, -160, 3, 80), alley=V(-176, -98.5, 1.7, -166, -86, 1.6, 76), depot=V(-188, 128, 1.7, -205, 133, 2.2, 74), terrace=V(-88, -168.2, 1.6, -60, -162, 1.8, 74), hotel=V(-50, -186, 1.7, -72, -160, 7, 74), road_s=V(-262, 0, 1.8, -262, 36, 6, 60), westhouse=V(-207, 172, 1.8, -218, 190, 2.4, 78), wet=V(-40, -262, 1.5, 60, -258, .2, 72), dune=V(-240, -204, 1.7, -205, -214, .6, 74), rocks=V(-300, -205, 2.2, -330, -225, 0, 72), hub=V(171, -6.5, 1.8, 195, -6.5, 1.6, 78), gasnight=V(-166, 50, 1.7, -166, 74, 3, 80), plaza2=V(56, -34, 1.7, 56, -5, 3, 80), loungers=V(-60, -236, 1.7, -95, -248, .4, 74), exitbay=V(-108, 158, 1.8, -90, 166, .4, 78),
+             i_market=IN("market_super", (11, 0, 1.7), (-2, -6, 1.5)), i_diner=IN("diner_pelican", (4.6, -8.5, 1.6), (0, 4, 1.2)), i_clothes=IN("clothes_store", (4.5, 5, 1.6), (-3, -3, 1.3)), i_police=IN("police_hq", (6.5, 7, 1.7), (0, -3, 1.4)), i_garage=IN("garage_lola", (7.5, -2.2, 1.7), (-4, 5, 1.6)), i_gas=IN("gas_station", (-5.6, 3, 1.6), (-9, -9, 1.4)), i_club=IN("club_neon", (5.5, -6, 1.7), (-5, 0, 1.8)), i_cafe=IN("cafe_palmera", (2.6, 2.5, 1.6), (-3, -3, 1.3)), i_dealer=IN("dealer_halcyon", (9, 10, 1.7), (-2, -6, 1.4)))
+FIVE = ["coast", "luna", "downtown", "homes", "aerial"]
+if __name__ == "__main__":
+    step, names = sys.argv[1], sys.argv[2:] or FIVE; hour = os.environ.get("HOUR", "18.2"); cm = [c for c in os.environ.get("CMDS", "").split(";") if c]; vs = []; last = None; lastw = os.environ.get("WEATHER", "clear")
+    for n in names:                                               # "coast@20.8!rain": the same view at another hour, in rain
+        n, _, w = n.partition("!"); m, _, h = n.partition("@"); vs.append(dict(VIEWS[m], name=n, file=f"adim_{step}_{m}{'_saat' + (h or last or hour).replace('.', '') if h or last else ''}{'_' + w if w else ''}.png", cmds=([f"sunset.Hour {h}"] if h and h != last else []) + ([f"sunset.Weather {w or 'clear'}"] if (w or "clear") != lastw else []), settle=14 if (h and h != last) or (w or "clear") != lastw else 0)); last = h or last; lastw = w or "clear"
+    json.dump(dict(out=os.environ.get("OUT", "Video_Materials/02_sehir"), map=os.environ.get("MAP", "/Game/Maps/SantaVela"), w=int(os.environ.get("W", 1920)), h=int(os.environ.get("H", 1080)), warm=float(os.environ.get("WARM", 45)), settle=float(os.environ.get("SETTLE", 4)), views=vs, cmds=["sunset.TimeScale 0", f"sunset.Hour {hour}", "sunset.Weather " + os.environ.get("WEATHER", "clear"), "r.ScreenPercentage 100"] + cm), open(ROOT + "/" + os.environ.get("JSON", "Saved/world_shoot.json"), "w"), indent=0); print("views", [v["file"] for v in vs])

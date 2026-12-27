@@ -1,0 +1,36 @@
+{
+ "id": "lamp_banner",
+ "team": "props",
+ "tris": 1528,
+ "size": [
+  0.15,
+  1.49,
+  1.61
+ ],
+ "min": [
+  -0.08,
+  -0.75,
+  -0.81
+ ],
+ "max": [
+  0.08,
+  0.75,
+  0.81
+ ],
+ "materials": [
+  "Metal_Teal",
+  "Sign_PrBannerA",
+  "Sign_PrBannerB",
+  "Trim_Brass"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "pair of cloth banners for the road lamps, fixed at the lamp's point 'banner' (origin: pole axis, middle)",
+ "breakable": false,
+ "instances": 30
+}

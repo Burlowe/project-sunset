@@ -1,0 +1,34 @@
+{
+ "id": "bollard",
+ "team": "props",
+ "tris": 1152,
+ "size": [
+  0.31,
+  0.31,
+  0.91
+ ],
+ "min": [
+  -0.16,
+  -0.16,
+  0.0
+ ],
+ "max": [
+  0.16,
+  0.16,
+  0.91
+ ],
+ "materials": [
+  "Concrete_White",
+  "Trim_Brass"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "concrete bollard with a domed top, 0.9 m",
+ "breakable": false,
+ "instances": 170
+}

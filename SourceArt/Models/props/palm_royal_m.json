@@ -1,0 +1,35 @@
+{
+ "id": "palm_royal_m",
+ "team": "props",
+ "tris": 58278,
+ "size": [
+  6.81,
+  7.4,
+  13.07
+ ],
+ "min": [
+  -3.33,
+  -3.68,
+  -0.04
+ ],
+ "max": [
+  3.48,
+  3.72,
+  13.04
+ ],
+ "materials": [
+  "Bark_Royal",
+  "Foliage_Palm",
+  "Palm_Shaft"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "hull",
+ "what": "royal palm, medium (medians, promenade)",
+ "breakable": false,
+ "instances": 70
+}

@@ -1,0 +1,35 @@
+{
+ "id": "flowers_lantana",
+ "team": "props",
+ "tris": 19674,
+ "size": [
+  0.8,
+  0.82,
+  0.41
+ ],
+ "min": [
+  -0.4,
+  -0.4,
+  -0.0
+ ],
+ "max": [
+  0.4,
+  0.42,
+  0.41
+ ],
+ "materials": [
+  "Foliage_Blade",
+  "Foliage_Broad",
+  "Foliage_Petal"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "none",
+ "what": "lantana, orange and yellow flower heads, bed of 80 cm",
+ "breakable": false,
+ "instances": 200
+}

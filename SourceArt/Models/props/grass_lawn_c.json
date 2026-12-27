@@ -1,0 +1,35 @@
+{
+ "id": "grass_lawn_c",
+ "team": "props",
+ "tris": 1746,
+ "size": [
+  0.47,
+  0.46,
+  0.09
+ ],
+ "min": [
+  -0.24,
+  -0.23,
+  -0.01
+ ],
+ "max": [
+  0.23,
+  0.24,
+  0.08
+ ],
+ "materials": [
+  "Foliage_Blade",
+  "Foliage_Broad",
+  "Foliage_Petal"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "none",
+ "what": "lawn clump with clover and small white flowers, 45 cm",
+ "breakable": false,
+ "instances": 5000
+}

@@ -1,0 +1,34 @@
+{
+ "id": "patio_table",
+ "team": "props",
+ "tris": 1184,
+ "size": [
+  0.8,
+  0.8,
+  0.74
+ ],
+ "min": [
+  -0.4,
+  -0.4,
+  0.0
+ ],
+ "max": [
+  0.4,
+  0.4,
+  0.74
+ ],
+ "materials": [
+  "Metal_White",
+  "Plastic_Black"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "small round metal table, 80 cm",
+ "breakable": true,
+ "instances": 30
+}

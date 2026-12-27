@@ -1,0 +1,35 @@
+{
+ "id": "palm_royal_s",
+ "team": "props",
+ "tris": 43222,
+ "size": [
+  5.6,
+  5.95,
+  8.67
+ ],
+ "min": [
+  -2.7,
+  -2.82,
+  -0.04
+ ],
+ "max": [
+  2.9,
+  3.12,
+  8.63
+ ],
+ "materials": [
+  "Bark_Royal",
+  "Foliage_Palm",
+  "Palm_Shaft"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "hull",
+ "what": "royal palm, young (gardens, plazas)",
+ "breakable": false,
+ "instances": 40
+}

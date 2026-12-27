@@ -1,0 +1,212 @@
+{
+ "id": "villa_a",
+ "team": "homes",
+ "tris": 60766,
+ "size": [
+  18.18,
+  23.28,
+  8.54
+ ],
+ "min": [
+  -9.33,
+  -11.7,
+  -0.2
+ ],
+ "max": [
+  8.85,
+  11.58,
+  8.34
+ ],
+ "materials": [
+  "Concrete_Smooth",
+  "Fabric_White",
+  "Glass_Railing",
+  "Glass_Window",
+  "Lamp_Warm",
+  "Leaf_Green",
+  "Leaf_Light",
+  "Metal_Dark",
+  "Metal_Grey",
+  "Roof_Gravel",
+  "Stucco_Charcoal",
+  "Stucco_White",
+  "Timber_Teak",
+  "Water_Pool"
+ ],
+ "points": {
+  "door": [
+   3.7,
+   3.6,
+   0.3,
+   0.0
+  ],
+  "car_in": [
+   7.2,
+   8.8,
+   0.04,
+   0.0
+  ],
+  "terrace": [
+   3.0,
+   7.6,
+   3.69,
+   0.0
+  ],
+  "back": [
+   -8.3,
+   -4.6,
+   0.3,
+   180.0
+  ],
+  "seat_1": [
+   -5.2,
+   8.6,
+   4.15,
+   0.0
+  ],
+  "stairs": [
+   -7.75,
+   0.675,
+   0.3,
+   90.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    4.4,
+    4.05,
+    2.7
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 700,
+   "color": "ffcf98",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    5.8,
+    -4.0,
+    3.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 700,
+   "color": "ffcf98",
+   "radius": 8,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    6.0,
+    -4.0,
+    6.65
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 600,
+   "color": "ffcf98",
+   "radius": 8,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    -3.6,
+    8.2,
+    5.85
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 500,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [
+  {
+   "mesh": "pool_chair",
+   "p": [
+    4.4,
+    7.2,
+    3.69
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "pool_chair",
+   "p": [
+    4.4,
+    8.6,
+    3.69
+   ],
+   "yaw": 0.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "pool_chair",
+   "p": [
+    -7.9,
+    -8.6,
+    0.3
+   ],
+   "yaw": 180.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "pool_chair",
+   "p": [
+    -7.9,
+    -6.9,
+    0.3
+   ],
+   "yaw": 180.0,
+   "scale": 1.0
+  }
+ ],
+ "glass": true,
+ "problems": []
+}

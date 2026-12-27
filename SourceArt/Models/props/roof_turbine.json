@@ -1,0 +1,34 @@
+{
+ "id": "roof_turbine",
+ "team": "props",
+ "tris": 744,
+ "size": [
+  0.6,
+  0.6,
+  0.86
+ ],
+ "min": [
+  -0.3,
+  -0.3,
+  0.0
+ ],
+ "max": [
+  0.3,
+  0.3,
+  0.86
+ ],
+ "materials": [
+  "Metal_Grey",
+  "Trim_Aluminium"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "roof fan, spinning ball type, 0.9 m",
+ "breakable": false,
+ "instances": 60
+}

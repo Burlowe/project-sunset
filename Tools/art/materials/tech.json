@@ -1,0 +1,329 @@
+{
+ "_doc": "Technical artist. Roads (kind road: world metres, UV1 = metres beside the lane middle, metres along the lane), decals (sizes in Tools/art/tech/decals.py SIZE), billboards and posters.",
+ "Road_Asphalt": {
+  "kind": "road",
+  "tex": "asphalt_worn",
+  "color": "ffffff",
+  "tile": 4,
+  "rough": [
+   0.7,
+   0.95
+  ]
+ },
+ "Road_Calm": {
+  "kind": "road",
+  "tex": "asphalt_worn",
+  "color": "f2eee6",
+  "tile": 4,
+  "rough": [
+   0.7,
+   0.95
+  ],
+  "repairs": 0.08,
+  "tracks": 0.5
+ },
+ "Road_Paint_White": {
+  "kind": "road",
+  "tex": "asphalt_worn",
+  "color": "ffffff",
+  "color2": "e6e4dc",
+  "tile": 4,
+  "rough": [
+   0.5,
+   0.8
+  ],
+  "paint": 1,
+  "wear": 0.5
+ },
+ "Road_Paint_Yellow": {
+  "kind": "road",
+  "tex": "asphalt_worn",
+  "color": "ffffff",
+  "color2": "e3a92c",
+  "tile": 4,
+  "rough": [
+   0.5,
+   0.8
+  ],
+  "paint": 1,
+  "wear": 0.5
+ },
+ "Decal_TarLines": {
+  "kind": "decal",
+  "tex": "D_tar_lines",
+  "color": "ffffff",
+  "rough": 0.42,
+  "worn": 0.1
+ },
+ "Decal_TarPatch": {
+  "kind": "decal",
+  "tex": "D_tar_patch",
+  "color": "ffffff",
+  "rough": 0.8,
+  "worn": 0.1
+ },
+ "Decal_Cracks": {
+  "kind": "decal",
+  "tex": "D_cracks",
+  "color": "ffffff",
+  "rough": 0.9,
+  "worn": 0.2
+ },
+ "Decal_Oil": {
+  "kind": "decal",
+  "tex": "D_oil",
+  "color": "ffffff",
+  "rough": 0.35,
+  "worn": 0.2
+ },
+ "Decal_Skid": {
+  "kind": "decal",
+  "tex": "D_skid",
+  "color": "ffffff",
+  "rough": 0.75,
+  "worn": 0.4
+ },
+ "Decal_RustRun": {
+  "kind": "decal",
+  "tex": "D_rust_run",
+  "color": "ffffff",
+  "rough": 0.9,
+  "worn": 0.2
+ },
+ "Decal_WaterRun": {
+  "kind": "decal",
+  "tex": "D_water_run",
+  "color": "ffffff",
+  "rough": 0.9,
+  "worn": 0.2
+ },
+ "Decal_FootDirt": {
+  "kind": "decal",
+  "tex": "D_foot_dirt",
+  "color": "ffffff",
+  "rough": 0.95,
+  "worn": 0.1
+ },
+ "Decal_Leaves": {
+  "kind": "decal",
+  "tex": "D_leaves",
+  "color": "ffffff",
+  "rough": 0.75,
+  "worn": 0
+ },
+ "Decal_LeavesFew": {
+  "kind": "decal",
+  "tex": "D_leaves_few",
+  "color": "ffffff",
+  "rough": 0.75,
+  "worn": 0
+ },
+ "Decal_Sand": {
+  "kind": "decal",
+  "tex": "D_sand",
+  "color": "ffffff",
+  "rough": 0.95,
+  "worn": 0
+ },
+ "Decal_Gum": {
+  "kind": "decal",
+  "tex": "D_gum",
+  "color": "ffffff",
+  "rough": 0.8,
+  "worn": 0
+ },
+ "Decal_Manhole": {
+  "kind": "decal",
+  "tex": "D_manhole",
+  "color": "ffffff",
+  "rough": 0.5,
+  "worn": 0
+ },
+ "Decal_GraffitiVela": {
+  "kind": "decal",
+  "tex": "D_graffiti_vela",
+  "color": "ffffff",
+  "rough": 0.55,
+  "worn": 0.2
+ },
+ "Decal_GraffitiOla": {
+  "kind": "decal",
+  "tex": "D_graffiti_ola",
+  "color": "ffffff",
+  "rough": 0.55,
+  "worn": 0.2
+ },
+ "Decal_GraffitiTag": {
+  "kind": "decal",
+  "tex": "D_graffiti_tag",
+  "color": "ffffff",
+  "rough": 0.5,
+  "worn": 0.1
+ },
+ "Decal_GraffitiFlamingo": {
+  "kind": "decal",
+  "tex": "D_graffiti_flamingo",
+  "color": "ffffff",
+  "rough": 0.55,
+  "worn": 0.2
+ },
+ "Decal_GraffitiMarlin": {
+  "kind": "decal",
+  "tex": "D_graffiti_marlin",
+  "color": "ffffff",
+  "rough": 0.55,
+  "worn": 0.2
+ },
+ "Decal_PosterTorn": {
+  "kind": "decal",
+  "tex": "D_poster_torn",
+  "color": "ffffff",
+  "rough": 0.85,
+  "worn": 0.05
+ },
+ "Sign_Ad_Velapop": {
+  "kind": "sign",
+  "tex": "ad_velapop",
+  "color": "ffffff",
+  "rough": 0.45,
+  "lit": true,
+  "emit": 2.2,
+  "wear": 0.4
+ },
+ "Sign_Ad_Nubesol": {
+  "kind": "sign",
+  "tex": "ad_nubesol",
+  "color": "ffffff",
+  "rough": 0.45,
+  "lit": true,
+  "emit": 2.2,
+  "wear": 0.4
+ },
+ "Sign_Ad_Aerovela": {
+  "kind": "sign",
+  "tex": "ad_aerovela",
+  "color": "ffffff",
+  "rough": 0.45,
+  "lit": true,
+  "emit": 2.2,
+  "wear": 0.4
+ },
+ "Sign_Ad_Marea": {
+  "kind": "sign",
+  "tex": "ad_marea",
+  "color": "ffffff",
+  "rough": 0.45,
+  "lit": true,
+  "emit": 2.2,
+  "wear": 0.4
+ },
+ "Sign_Ad_Lawyer": {
+  "kind": "sign",
+  "tex": "ad_lawyer",
+  "color": "ffffff",
+  "rough": 0.45,
+  "lit": true,
+  "emit": 2.2,
+  "wear": 0.4
+ },
+ "Sign_Ad_Rayo": {
+  "kind": "sign",
+  "tex": "ad_rayo",
+  "color": "ffffff",
+  "rough": 0.45,
+  "lit": true,
+  "emit": 2.2,
+  "wear": 0.4
+ },
+ "Sign_Ad_Crane": {
+  "kind": "sign",
+  "tex": "ad_crane",
+  "color": "ffffff",
+  "rough": 0.45,
+  "lit": true,
+  "emit": 2.2,
+  "wear": 0.4
+ },
+ "Sign_Ad_Burger": {
+  "kind": "sign",
+  "tex": "ad_burger",
+  "color": "ffffff",
+  "rough": 0.45,
+  "lit": true,
+  "emit": 2.2,
+  "wear": 0.4
+ },
+ "Sign_Ad_Halcyon": {
+  "kind": "sign",
+  "tex": "ad_halcyon",
+  "color": "ffffff",
+  "rough": 0.45,
+  "lit": true,
+  "emit": 2.2,
+  "wear": 0.4
+ },
+ "Poster_Boxing": {
+  "kind": "sign",
+  "tex": "ad_boxing",
+  "color": "ffffff",
+  "rough": 0.5,
+  "lit": false,
+  "emit": 1.8
+ },
+ "Poster_Surf": {
+  "kind": "sign",
+  "tex": "ad_surf",
+  "color": "ffffff",
+  "rough": 0.5,
+  "lit": false,
+  "emit": 1.8
+ },
+ "Poster_Film": {
+  "kind": "sign",
+  "tex": "ad_film",
+  "color": "ffffff",
+  "rough": 0.5,
+  "lit": true,
+  "emit": 1.8
+ },
+ "Poster_Pulsar": {
+  "kind": "sign",
+  "tex": "ad_pulsar",
+  "color": "ffffff",
+  "rough": 0.5,
+  "lit": true,
+  "emit": 1.8
+ },
+ "Poster_Boat": {
+  "kind": "sign",
+  "tex": "ad_boat",
+  "color": "ffffff",
+  "rough": 0.5,
+  "lit": false,
+  "emit": 1.8
+ },
+ "Poster_Heladeria": {
+  "kind": "sign",
+  "tex": "ad_heladeria",
+  "color": "ffffff",
+  "rough": 0.5,
+  "lit": false,
+  "emit": 1.8
+ },
+ "Mural_Wave": {
+  "kind": "sign",
+  "tex": "ad_mural_wave",
+  "color": "ffffff",
+  "rough": 0.85,
+  "lit": false,
+  "wear": 1
+ },
+ "Decal_PaperBoxing": {"kind": "decal", "tex": "D_paper_boxing", "color": "ffffff", "rough": 0.62, "worn": 0.05},
+ "Decal_PaperSurf": {"kind": "decal", "tex": "D_paper_surf", "color": "ffffff", "rough": 0.62, "worn": 0.05},
+ "Decal_PaperFilm": {"kind": "decal", "tex": "D_paper_film", "color": "ffffff", "rough": 0.62, "worn": 0.05},
+ "Decal_PaperPulsar": {"kind": "decal", "tex": "D_paper_pulsar", "color": "ffffff", "rough": 0.62, "worn": 0.05},
+ "Decal_PaperBoat": {"kind": "decal", "tex": "D_paper_boat", "color": "ffffff", "rough": 0.62, "worn": 0.05},
+ "Decal_PaperHeladeria": {"kind": "decal", "tex": "D_paper_heladeria", "color": "ffffff", "rough": 0.62, "worn": 0.05},
+ "Decal_Mural": {"kind": "decal", "tex": "D_mural_wave", "color": "ffffff", "rough": 0.7, "worn": 0.12},
+ "Glow_Violet": {"kind": "emissive", "color": "8a4dff", "emit": 5, "rough": 0.25, "tex": null}
+}

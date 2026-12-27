@@ -1,0 +1,38 @@
+{
+ "id": "bike_aqua",
+ "team": "props",
+ "tris": 4640,
+ "size": [
+  1.79,
+  0.67,
+  1.03
+ ],
+ "min": [
+  -0.91,
+  -0.34,
+  -0.0
+ ],
+ "max": [
+  0.89,
+  0.34,
+  1.03
+ ],
+ "materials": [
+  "Leather_Brown",
+  "Plastic_Black",
+  "Plastic_Red",
+  "Rubber",
+  "Trim_Aqua",
+  "Trim_Chrome"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "box",
+ "what": "beach cruiser bicycle, aqua",
+ "breakable": true,
+ "instances": 14
+}

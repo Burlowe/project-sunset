@@ -1,0 +1,414 @@
+{
+ "prefix": "Image 1 is a bright green mannequin seen from behind. Image 2 shows the same mannequin from the front, wearing an outfit. Dress the mannequin of image 1 in exactly the outfit of image 2, seen from behind: ",
+ "suffix": ". Same garments, same colours, same fabric pattern, same lengths of sleeves, hems and trousers, same shoes seen from the heels, with the real back side of the garments: back seams, yoke, back pockets, no buttons and no opening on the back. Photorealistic matte fabric with soft folds, sharp detail, no shine. Back of the bald head, neck, hands and all bare skin stay uniform bright green plastic, no hair, no face. Keep exactly the pose, size, position and camera of image 1 and the plain light grey background, completely even diffuse light, no highlights, no cast shadow.",
+ "jobs": [
+  {
+   "id": "Teo_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Orlando_back.png",
+    "SourceArt/ComfyUI/people/Teo.png"
+   ],
+   "prompt": "an unbuttoned open short-sleeved shirt in faded teal blue cotton with small cream palm leaf pattern worn over a plain white ribbed tank top, slim dark indigo blue jeans with a brown leather belt, white low-top leather sneakers",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Teo_Beach_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Orlando_back.png",
+    "SourceArt/ComfyUI/people/Teo_Beach.png"
+   ],
+   "prompt": "only plain coral red knee-length swim shorts with a printed pattern of small dark blue sailboats, no stripes, and a drawstring, and brown leather flip-flop sandals, bare green chest and bare green arms and legs",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Teo_Racer_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Orlando_back.png",
+    "SourceArt/ComfyUI/people/Teo_Racer.png"
+   ],
+   "prompt": "a zipped motorsport racer jacket in black leather with cream and red stripes across the chest and sleeves and a stand-up collar, black jeans, black leather driving boots",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Teo_Suit_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Orlando_back.png",
+    "SourceArt/ComfyUI/people/Teo_Suit.png"
+   ],
+   "prompt": "a light beige linen suit with an open single-breasted jacket over a white open-collar linen shirt, matching beige linen trousers, brown leather loafers",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Lola_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Vivian_back.png",
+    "SourceArt/ComfyUI/people/Lola.png"
+   ],
+   "prompt": "a red bandana with white paisley pattern tied around the top of the bald head like a headband with the knot at the back, a navy blue mechanic work overall with its top part folded down and the sleeves tied around the waist, a fitted grey tank top stained with a little engine oil, brown leather work boots",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Nina_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Zuri_back.png",
+    "SourceArt/ComfyUI/people/Nina.png"
+   ],
+   "prompt": "an elegant sleeveless deep burgundy red satin jumpsuit with a deep neckline, wide straight trouser legs and a thin gold belt, flat gold strappy sandals",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Dex_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Lorenzo_back.png",
+    "SourceArt/ComfyUI/people/Dex.png"
+   ],
+   "prompt": "a loud short-sleeved camp collar silk shirt with big orange, pink and yellow tropical flowers on black, a thin gold chain, white chino trousers with a white belt, tan crocodile leather loafers",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Ruiz_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Walter_back.png",
+    "SourceArt/ComfyUI/people/Ruiz.png"
+   ],
+   "prompt": "a navy blue captain cap with a black visor and a small gold anchor badge on the head, a faded navy fisherman work shirt with rolled up sleeves over a cream crew neck undershirt, worn khaki canvas work trousers with suspenders, dark brown rubber deck boots",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Hale_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Bruce_back.png",
+    "SourceArt/ComfyUI/people/Hale.png"
+   ],
+   "prompt": "a white dress shirt with sleeves rolled up to the elbows, a loosened dark burgundy tie, a brown leather shoulder holster harness, grey pleated suit trousers with a black belt and a gold police badge on the belt, black leather shoes",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Crane_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Victor_back.png",
+    "SourceArt/ComfyUI/people/Crane.png"
+   ],
+   "prompt": "an expensive tailored charcoal black three-piece suit with a buttoned jacket, a white shirt, a dark silver silk tie and a white pocket square, polished black oxford shoes",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Benny_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Jorge_back.png",
+    "SourceArt/ComfyUI/people/Benny.png"
+   ],
+   "prompt": "a crumpled pale yellow short-sleeved office shirt with a brown tie hanging loose and two pens in the chest pocket, high-waisted brown pleated trousers with a worn brown belt, scuffed brown leather shoes",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Sorel_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Jelena_back.png",
+    "SourceArt/ComfyUI/people/Sorel.png"
+   ],
+   "prompt": "a tight all-black leather racing suit with dark grey knee and shoulder panels, a high collar and a silver front zip, black racing boots",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Police_M_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Kelvin_back.png",
+    "SourceArt/ComfyUI/people/Police_M.png"
+   ],
+   "prompt": "a dark navy blue police officer uniform with short sleeves, the back of the shirt is completely plain without any star, badge or text, shoulder patches on the sleeves, a black duty belt with radio and pouches, dark navy trousers, black boots",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Police_F_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Etta_back.png",
+    "SourceArt/ComfyUI/people/Police_F.png"
+   ],
+   "prompt": "a dark navy blue police officer uniform with short sleeves, a silver star badge on the chest, shoulder patches without text, a neat black duty belt with small closed pouches at the waist, nothing hanging on the legs, no keys, no cables, plain dark navy trousers, black boots",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Thug_A_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Jorge_back.png",
+    "SourceArt/ComfyUI/people/Thug_A.png"
+   ],
+   "prompt": "an oversized long black t-shirt that hangs loose and untucked down over the hips and covers the belt and the top of the back pockets, baggy dark grey cargo trousers, black high-top sneakers",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Thug_B_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Mikel_back.png",
+    "SourceArt/ComfyUI/people/Thug_B.png"
+   ],
+   "prompt": "an open plain red track jacket with one wide black band on each sleeve over a black tank top, completely plain unbranded black jogging trousers with one single wide red side band and no logo, no emblem and no text anywhere, plain white and red basketball sneakers",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_01_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Celeste_back.png",
+    "SourceArt/ComfyUI/people/Town_01.png"
+   ],
+   "prompt": "an opaque white cotton ruffled crop top with short puffed sleeves, high-waisted light blue denim shorts with frayed hems, tan leather flat sandals",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_02_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Aera_back.png",
+    "SourceArt/ComfyUI/people/Town_02.png"
+   ],
+   "prompt": "a knee-length yellow summer dress with thin straps and small white flowers, white canvas sneakers",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_03_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Mateo_back.png",
+    "SourceArt/ComfyUI/people/Town_03.png"
+   ],
+   "prompt": "only turquoise board shorts with a dark wave pattern, bare green chest and bare green arms, bare green feet, no shoes",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_04_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Bo_back.png",
+    "SourceArt/ComfyUI/people/Town_04.png"
+   ],
+   "prompt": "a red and white checked short-sleeved button-up shirt, beige cargo shorts, white socks and completely plain solid grey canvas slip-on shoes without any mark, a small black waist bag",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_05_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Grace_back.png",
+    "SourceArt/ComfyUI/people/Town_05.png"
+   ],
+   "prompt": "a loose lilac linen blouse with three-quarter sleeves, white cropped cotton trousers, comfortable beige walking shoes",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_06_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Omari_back.png",
+    "SourceArt/ComfyUI/people/Town_06.png"
+   ],
+   "prompt": "a loose sleeveless orange basketball jersey without text, black basketball shorts, black socks and completely plain solid white leather high-top sneakers without any mark, letter or stripe",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_07_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Sunita_back.png",
+    "SourceArt/ComfyUI/people/Town_07.png"
+   ],
+   "prompt": "a tailored light pink blazer over a white top, slim navy blue ankle trousers, nude pointed flat shoes",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_08_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Trey_back.png",
+    "SourceArt/ComfyUI/people/Town_08.png"
+   ],
+   "prompt": "a rust orange polo shirt, slim cream chino trousers with a brown belt, white sneakers",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_09_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Jelena_back.png",
+    "SourceArt/ComfyUI/people/Town_09.png"
+   ],
+   "prompt": "a cropped black band t-shirt with a faded abstract print without text, ripped black skinny jeans, black leather combat boots, a studded belt",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_10_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Aoi_back.png",
+    "SourceArt/ComfyUI/people/Town_10.png"
+   ],
+   "prompt": "an open faded blue Hawaiian shirt with white hibiscus flowers over a bare green chest, sand coloured linen shorts, brown leather sandals",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_11_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Asha_back.png",
+    "SourceArt/ComfyUI/people/Town_11.png"
+   ],
+   "prompt": "a coral pink sports bra top and matching high-waisted coral pink running leggings, white running shoes",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_12_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Dominic_back.png",
+    "SourceArt/ComfyUI/people/Town_12.png"
+   ],
+   "prompt": "a bright yellow safety vest with silver reflective stripes over a grey t-shirt, dusty blue work jeans, tan leather work boots",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_13_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Tuya_back.png",
+    "SourceArt/ComfyUI/people/Town_13.png"
+   ],
+   "prompt": "a red one-piece swimsuit with an opaque short turquoise cotton wrap skirt with white flowers tied around the hips, bare green legs and bare green feet, no shoes",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_14_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Isaiah_back.png",
+    "SourceArt/ComfyUI/people/Town_14.png"
+   ],
+   "prompt": "a light blue dress shirt with rolled up sleeves and open collar, slim navy suit trousers, a brown leather belt, brown leather dress shoes",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_15_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Sook-ja_back.png",
+    "SourceArt/ComfyUI/people/Town_15.png"
+   ],
+   "prompt": "a pastel peach floral blouse, beige knee-length walking shorts, a thin white cardigan, white orthopedic walking shoes with white socks",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_16_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Ada_back.png",
+    "SourceArt/ComfyUI/people/Town_16.png"
+   ],
+   "prompt": "a long flowing white and terracotta printed maxi dress with short sleeves and a waist tie, brown leather sandals",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_17_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Cameron_back.png",
+    "SourceArt/ComfyUI/people/Town_17.png"
+   ],
+   "prompt": "a cream oversized hoodie, light wash loose blue jeans, chunky white and blue sneakers",
+   "size": [
+    1536,
+    1536
+   ]
+  },
+  {
+   "id": "Town_18_back",
+   "image": [
+    "SourceArt/ComfyUI/people/body/Lani_back.png",
+    "SourceArt/ComfyUI/people/Town_18.png"
+   ],
+   "prompt": "a waiter outfit: a white long-sleeved shirt, a black waistcoat, a small black bow tie, a long black waist apron over black trousers, black leather shoes",
+   "size": [
+    1536,
+    1536
+   ]
+  }
+ ]
+}

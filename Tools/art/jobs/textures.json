@@ -1,0 +1,186 @@
+{
+ "prefix": "A seamless tileable texture of ",
+ "suffix": ", viewed from exactly 90 degrees directly overhead or straight on, flat orthographic view filling the whole square image edge to edge. Completely even, diffuse, shadowless light, neutral white balance, no objects, no text, no vignette, no perspective, uniform scale across the image, photographic surface scan, very sharp, high detail.",
+ "defaults": {
+  "out": "textures",
+  "tile": true,
+  "size": [
+   1536,
+   1536
+  ]
+ },
+ "jobs": [
+  {
+   "id": "asphalt_new",
+   "prompt": "fresh dark grey city asphalt, fine dense stone aggregate in black bitumen, very even, no cracks, no markings"
+  },
+  {
+   "id": "asphalt_worn",
+   "prompt": "old sun-bleached city asphalt, medium grey, exposed small aggregate, a few thin tar-filled cracks and faint oil stains, no markings"
+  },
+  {
+   "id": "concrete_slab",
+   "prompt": "light beige-grey brushed pavement concrete, fine parallel broom lines, tiny pores, a few small stains and chewing gum spots, no joints"
+  },
+  {
+   "id": "concrete_wall",
+   "prompt": "grey cast concrete wall with subtle board marks, small air holes and faint water streaks"
+  },
+  {
+   "id": "concrete_smooth",
+   "prompt": "smooth light grey polished architectural concrete, soft cloudy tone variation, tiny pinholes"
+  },
+  {
+   "id": "paving_coral",
+   "prompt": "small rectangular clay pavers in a herringbone pattern, sun-faded coral and salmon tones, sandy joints"
+  },
+  {
+   "id": "paving_deco",
+   "prompt": "square pale cream terrazzo promenade tiles, about four by four tiles in the picture, thin joints, small coral and turquoise stone chips"
+  },
+  {
+   "id": "tiles_luna",
+   "prompt": "patterned encaustic cement tiles in a Spanish style, cream, dusty terracotta and faded blue geometric flowers, four by four tiles, slightly worn"
+  },
+  {
+   "id": "stucco_fine",
+   "prompt": "fine white exterior wall stucco, subtle sandy grain, almost uniform off-white"
+  },
+  {
+   "id": "stucco_worn",
+   "prompt": "old white exterior wall stucco, fine grain, hairline cracks, slightly patchy repairs and faint dirt"
+  },
+  {
+   "id": "brick_red",
+   "prompt": "red-brown brick wall in running bond, light mortar joints, small colour differences between bricks, about eight bricks wide"
+  },
+  {
+   "id": "brick_white",
+   "prompt": "painted white brick wall in running bond, thick chipped paint with a little brick showing at some edges"
+  },
+  {
+   "id": "wood_deck",
+   "prompt": "silver-grey weathered boardwalk planks running vertically, narrow dark gaps, visible grain, small nail heads"
+  },
+  {
+   "id": "wood_painted",
+   "prompt": "white painted wooden siding boards running horizontally, thin shadow gaps, slightly peeling paint"
+  },
+  {
+   "id": "wood_teak",
+   "prompt": "warm oiled teak wood boards running vertically, fine straight grain, thin gaps"
+  },
+  {
+   "id": "metal_corrugated",
+   "prompt": "galvanised corrugated steel sheet, vertical waves, light scratches and faint rust at a few screws"
+  },
+  {
+   "id": "metal_brushed",
+   "prompt": "brushed stainless steel, fine horizontal brushing, very even"
+  },
+  {
+   "id": "metal_painted",
+   "prompt": "light grey painted steel sheet with small scratches, chips and a little grime"
+  },
+  {
+   "id": "metal_rust",
+   "prompt": "rusted steel plate, orange-brown and dark brown patches, flaking"
+  },
+  {
+   "id": "roof_terracotta",
+   "prompt": "terracotta barrel roof tiles in straight rows, sun-bleached orange and brown, seen from directly above"
+  },
+  {
+   "id": "roof_gravel",
+   "prompt": "flat roof covered with small light grey gravel stones"
+  },
+  {
+   "id": "roof_shingle",
+   "prompt": "grey asphalt roof shingles in regular rows"
+  },
+  {
+   "id": "sand_dry",
+   "prompt": "fine pale golden beach sand, dry, tiny shell pieces, soft shallow dimples"
+  },
+  {
+   "id": "sand_ripple",
+   "prompt": "fine pale beach sand with soft wind ripples"
+  },
+  {
+   "id": "sand_wet",
+   "prompt": "dark wet smooth beach sand near the water line with fine flow marks and tiny bubbles"
+  },
+  {
+   "id": "grass_lawn",
+   "prompt": "short well-kept green lawn, dense fine blades, slightly mixed greens"
+  },
+  {
+   "id": "grass_wild",
+   "prompt": "dry coastal grass and low weeds on sandy soil, green and straw colours"
+  },
+  {
+   "id": "soil",
+   "prompt": "dark brown garden soil with bark mulch"
+  },
+  {
+   "id": "rock_coral",
+   "prompt": "pale limestone and coral rock surface with small holes"
+  },
+  {
+   "id": "marble_white",
+   "prompt": "polished white marble with fine grey veins"
+  },
+  {
+   "id": "terrazzo_pink",
+   "prompt": "polished terrazzo floor, pale pink base with white, black and brass chips"
+  },
+  {
+   "id": "tile_white",
+   "prompt": "glossy white square ceramic wall tiles with thin grey joints, about eight by eight tiles"
+  },
+  {
+   "id": "tile_checker",
+   "prompt": "black and white checkerboard floor tiles, glossy, slightly worn, six by six tiles"
+  },
+  {
+   "id": "carpet_club",
+   "prompt": "dark purple commercial carpet with a subtle abstract pattern"
+  },
+  {
+   "id": "plaster_wall",
+   "prompt": "smooth painted interior plaster wall, off-white, very subtle roller texture"
+  },
+  {
+   "id": "floor_epoxy",
+   "prompt": "grey painted workshop concrete floor with tyre marks, small oil stains and scratches"
+  },
+  {
+   "id": "bark_palm",
+   "prompt": "trunk bark of a royal palm, pale grey with fine horizontal rings and vertical cracks"
+  },
+  {
+   "id": "bark_coconut",
+   "prompt": "trunk of a coconut palm, brown-grey with rough horizontal leaf scars"
+  },
+  {
+   "id": "hedge",
+   "prompt": "a dense clipped green hedge surface of small glossy ficus leaves"
+  },
+  {
+   "id": "pool_tiles",
+   "prompt": "small square turquoise and light blue mosaic pool tiles with white joints, about twenty by twenty tiles"
+  },
+  {
+   "id": "fabric_canvas",
+   "prompt": "plain off-white heavy canvas fabric, visible weave"
+  },
+  {
+   "id": "leather_grain",
+   "prompt": "fine grained black car seat leather"
+  },
+  {
+   "id": "gravel",
+   "prompt": "light beige crushed stone gravel"
+  }
+ ]
+}

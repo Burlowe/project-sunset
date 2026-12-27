@@ -1,0 +1,5 @@
+# a cold start, run it with -exe=cold1: the first forty seconds, then the town
+quality 2
+scene coast
+run start 40
+drive sunset 110 80

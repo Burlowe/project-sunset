@@ -1,0 +1,41 @@
+{
+ "id": "bike_rack",
+ "team": "props",
+ "tris": 16448,
+ "size": [
+  1.79,
+  2.7,
+  1.05
+ ],
+ "min": [
+  -0.84,
+  -1.35,
+  -0.0
+ ],
+ "max": [
+  0.96,
+  1.35,
+  1.05
+ ],
+ "materials": [
+  "Leather_Brown",
+  "Plastic_Black",
+  "Plastic_Red",
+  "Rubber",
+  "Trim_Aluminium",
+  "Trim_Aqua",
+  "Trim_Chrome",
+  "Trim_Pink",
+  "Trim_Yellow"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "mesh",
+ "what": "rack of four hoops with three bikes, 3 m along Y",
+ "breakable": false,
+ "instances": 16
+}

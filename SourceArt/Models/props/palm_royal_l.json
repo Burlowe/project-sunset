@@ -1,0 +1,35 @@
+{
+ "id": "palm_royal_l",
+ "team": "props",
+ "tris": 69772,
+ "size": [
+  8.3,
+  7.98,
+  16.77
+ ],
+ "min": [
+  -3.86,
+  -3.88,
+  -0.04
+ ],
+ "max": [
+  4.44,
+  4.1,
+  16.74
+ ],
+ "materials": [
+  "Bark_Royal",
+  "Foliage_Palm",
+  "Palm_Shaft"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "hull",
+ "what": "royal palm, tall (avenues, hotels)",
+ "breakable": false,
+ "instances": 60
+}

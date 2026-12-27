@@ -1,0 +1,39 @@
+{
+ "id": "signal_head",
+ "team": "props",
+ "tris": 2292,
+ "size": [
+  0.63,
+  0.62,
+  1.36
+ ],
+ "min": [
+  -0.1,
+  -0.31,
+  -0.68
+ ],
+ "max": [
+  0.53,
+  0.31,
+  0.68
+ ],
+ "materials": [
+  "Metal_Grey",
+  "Metal_Yellow",
+  "Plastic_Black",
+  "Pr_Reflector",
+  "Signal_Green",
+  "Signal_Red",
+  "Signal_Yellow"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "none",
+ "what": "traffic light, front to +X; origin on the axis of the arm or pole behind it. Lens materials Signal_Red, Signal_Yellow, Signal_Green",
+ "breakable": true,
+ "instances": 66
+}

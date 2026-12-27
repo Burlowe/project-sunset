@@ -1,0 +1,135 @@
+{
+ "id": "house_d",
+ "team": "homes",
+ "tris": 94641,
+ "size": [
+  14.34,
+  18.64,
+  5.7
+ ],
+ "min": [
+  -7.05,
+  -9.43,
+  -0.21
+ ],
+ "max": [
+  7.29,
+  9.21,
+  5.49
+ ],
+ "materials": [
+  "Concrete_Smooth",
+  "Glass_Window",
+  "Lamp_Warm",
+  "Leaf_Green",
+  "Leaf_Light",
+  "Metal_Dark",
+  "Metal_Grey",
+  "Paint_Coral",
+  "Rock_Coral",
+  "Roof_Gravel",
+  "Stucco_White",
+  "Trim_White",
+  "Wood_Teak"
+ ],
+ "points": {
+  "door": [
+   2.3,
+   -1.05,
+   0.06,
+   0.0
+  ],
+  "car_in": [
+   3.4,
+   6.2,
+   0.03,
+   0.0
+  ],
+  "seat_1": [
+   2.1,
+   2.35,
+   0.06,
+   0.0
+  ],
+  "back": [
+   -6.3,
+   -0.6,
+   0.06,
+   180.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    2.6,
+    6.1,
+    3.332
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 520,
+   "color": "ffe2b8",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    2.4,
+    0.5,
+    2.05
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 560,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    -5.92,
+    -3.9,
+    1.88
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 420,
+   "color": "ffc98a",
+   "radius": 7,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [],
+ "glass": false,
+ "problems": []
+}

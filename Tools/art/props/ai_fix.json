@@ -1,0 +1,88 @@
+{
+ "hydrant": {
+  "sink": 0.03
+ },
+ "vending_soda": {
+  "fit": [
+   0.78,
+   0.98
+  ]
+ },
+ "cafe_table": {
+  "keep": true,
+  "size": 1.47,
+  "lift": 0.42
+ },
+ "trash_bin": {
+  "drop": [
+   {
+    "x": [
+     0,
+     0.232
+    ],
+    "z": [
+     0,
+     0.4
+    ]
+   }
+  ],
+  "fit": [
+   0.6,
+   0.6
+  ],
+  "lift": 1.1,
+  "ao": 0.6
+ },
+ "surfboards": {
+  "yaw": 90
+ },
+ "bus_shelter": {
+  "ax": "h",
+  "size": 2.62,
+  "fit": [
+   1.6,
+   3.3
+  ]
+ },
+ "mailbox": {
+  "fit": [
+   0.62,
+   0.58
+  ]
+ },
+ "cone": {
+  "upright": false,
+  "fit": [
+   0.43,
+   0.43
+  ]
+ },
+ "barrier": {
+  "upright": false
+ },
+ "vending_snack": {
+  "fit": [
+   0.8,
+   0.95
+  ]
+ },
+ "kayak": {
+  "yaw": 90,
+  "upright": false,
+  "fit": [
+   3.3,
+   0.82
+  ]
+ },
+ "fountain": {
+  "reject": "stand-in has water and jets, this one is dry"
+ },
+ "bench_deco": {
+  "lift": 1.05,
+  "ao": 0.65
+ },
+ "planter_big": {
+  "lift": 1.0,
+  "ao": 0.65
+ }
+}

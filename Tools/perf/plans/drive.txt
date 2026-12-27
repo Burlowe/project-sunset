@@ -1,0 +1,8 @@
+# the player's first minutes: straight into the car at sunset, then the same town by night in rain
+quality 2
+scene coast
+wait 4
+drive sunset 110 110
+scene downtown
+wait 4
+drive night 110 110

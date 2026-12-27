@@ -1,0 +1,325 @@
+{
+ "id": "deco_miramar",
+ "team": "deco",
+ "tris": 163582,
+ "size": [
+  22.84,
+  26.14,
+  24.2
+ ],
+ "min": [
+  -10.87,
+  -13.07,
+  0.0
+ ],
+ "max": [
+  11.97,
+  13.07,
+  24.2
+ ],
+ "materials": [
+  "Deco_Leaf",
+  "Glass_Store",
+  "Glass_Window",
+  "Lamp_Warm",
+  "Marble_White",
+  "Metal_Dark",
+  "Metal_Grey",
+  "Neon_Blue",
+  "Neon_Cyan",
+  "Roof_Gravel",
+  "Stucco_SkyBlue",
+  "Stucco_White",
+  "Trim_Brass",
+  "Trim_White",
+  "Wood_Dark"
+ ],
+ "points": {
+  "seat_1": [
+   8.2,
+   -3.58,
+   0.92,
+   270.0
+  ],
+  "seat_2": [
+   8.2,
+   -5.22,
+   0.92,
+   450.0
+  ],
+  "seat_3": [
+   8.971,
+   -7.22,
+   0.92,
+   200.0
+  ],
+  "seat_4": [
+   7.572,
+   -6.973,
+   0.92,
+   320.0
+  ],
+  "seat_5": [
+   8.058,
+   -8.308,
+   0.92,
+   440.0
+  ],
+  "seat_6": [
+   8.2,
+   -9.78,
+   0.92,
+   270.0
+  ],
+  "seat_7": [
+   8.2,
+   -11.42,
+   0.92,
+   450.0
+  ],
+  "seat_8": [
+   8.2,
+   5.22,
+   0.92,
+   270.0
+  ],
+  "seat_9": [
+   8.2,
+   3.58,
+   0.92,
+   450.0
+  ],
+  "seat_10": [
+   8.971,
+   7.78,
+   0.92,
+   200.0
+  ],
+  "seat_11": [
+   7.572,
+   8.027,
+   0.92,
+   320.0
+  ],
+  "seat_12": [
+   8.058,
+   6.692,
+   0.92,
+   440.0
+  ],
+  "seat_13": [
+   8.2,
+   11.42,
+   0.92,
+   270.0
+  ],
+  "seat_14": [
+   8.2,
+   9.78,
+   0.92,
+   450.0
+  ],
+  "door": [
+   7.0,
+   0.0,
+   0.45,
+   0.0
+  ],
+  "terrace": [
+   9.2,
+   6.0,
+   0.45,
+   0.0
+  ],
+  "valet": [
+   11.6,
+   -3.9,
+   0.0,
+   0.0
+  ]
+ },
+ "lights": [
+  {
+   "kind": "point",
+   "p": [
+    8.4,
+    7.4,
+    3.5
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1100,
+   "color": "ffd9a0",
+   "radius": 9,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    8.4,
+    -7.4,
+    3.5
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1100,
+   "color": "ffd9a0",
+   "radius": 9,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "spot",
+   "p": [
+    8.6,
+    0.0,
+    4.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1300,
+   "color": "ffe2b0",
+   "radius": 8,
+   "cone": 65,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    3.8,
+    0.0,
+    3.4
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 1500,
+   "color": "ffcf90",
+   "radius": 10,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": false,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    9.2,
+    0.0,
+    13.4
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 900,
+   "color": "5f86ff",
+   "radius": 10,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  },
+  {
+   "kind": "point",
+   "p": [
+    4.7,
+    0.0,
+    21.6
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "lumens": 700,
+   "color": "ffd9a0",
+   "radius": 8,
+   "cone": 60,
+   "size": [
+    1,
+    0.1
+   ],
+   "night": true,
+   "flicker": 0.0
+  }
+ ],
+ "props": [
+  {
+   "mesh": "flowers_yellow",
+   "p": [
+    10.1,
+    -4.8,
+    0.83
+   ],
+   "yaw": 90.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "bin_wheelie_green",
+   "p": [
+    -10.3,
+    6.4,
+    0.0
+   ],
+   "yaw": 180.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "bin_wheelie_green",
+   "p": [
+    -10.3,
+    5.6,
+    0.0
+   ],
+   "yaw": 175.0,
+   "scale": 1.0
+  },
+  {
+   "mesh": "dumpster",
+   "p": [
+    -10.3,
+    11.3,
+    0.0
+   ],
+   "yaw": 180.0,
+   "scale": 1.0
+  }
+ ],
+ "glass": true,
+ "problems": []
+}

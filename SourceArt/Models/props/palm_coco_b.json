@@ -1,0 +1,35 @@
+{
+ "id": "palm_coco_b",
+ "team": "props",
+ "tris": 77340,
+ "size": [
+  8.13,
+  8.15,
+  11.19
+ ],
+ "min": [
+  -1.69,
+  -4.19,
+  -0.18
+ ],
+ "max": [
+  6.44,
+  3.96,
+  11.01
+ ],
+ "materials": [
+  "Bark_Coco",
+  "Foliage_Palm",
+  "Palm_Fibre"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": true,
+ "problems": [],
+ "collision": "hull",
+ "what": "coconut palm, 8 m, strong bow over the beach",
+ "breakable": false,
+ "instances": 45
+}

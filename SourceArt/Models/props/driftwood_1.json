@@ -1,0 +1,33 @@
+{
+ "id": "driftwood_1",
+ "team": "props",
+ "tris": 1334,
+ "size": [
+  2.66,
+  0.81,
+  0.81
+ ],
+ "min": [
+  -1.33,
+  -0.34,
+  -0.06
+ ],
+ "max": [
+  1.33,
+  0.47,
+  0.75
+ ],
+ "materials": [
+  "Pr_Driftwood"
+ ],
+ "points": {},
+ "lights": [],
+ "props": [],
+ "glass": false,
+ "wind": false,
+ "problems": [],
+ "collision": "hull",
+ "what": "bleached driftwood trunk, 2.6 m",
+ "breakable": false,
+ "instances": 30
+}
